@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T12:58:50.165Z",
+ "updated": "2026-11-29T21:15:10.670Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -27,6 +27,20 @@
   }
  ],
  "items": [
+  {
+   "src": "IT-Connect",
+   "title": "Azure API Management : une faille exploitée a exposé des secrets, Have I Been Pwned est concerné !",
+   "link": "https://www.it-connect.fr/azure-api-management-classic-faille-secrets-hibp/",
+   "description": "Une faille exploitée dans Azure API Management Classic a exposé des secrets, et Have I Been Pwned prévient ses abonnés. Voici ce qu'il faut savoir. Le post Azure API Management : une faille exploitée a exposé des secrets, Have I Been Pwned est concerné ! a été publié sur IT-Connect .",
+   "date": "2026-11-29T13:15:25.000Z"
+  },
+  {
+   "src": "01net",
+   "title": "Firefox consacre un quart de ses efforts aux failles, sept mois après les 271 trouvées par Mythos",
+   "link": "https://www.01net.com/actualites/firefox-consacre-un-quart-de-ses-efforts-aux-failles-sept-mois-apres-les-271-trouvees-par-mythos.html",
+   "description": "Les modèles d'Anthropic et d'OpenAI déterrent les failles de Firefox par centaines. Résultat, la chasse aux bugs dévore une part record du temps de ses développeurs, et le patron du navigateur s'en félicite.",
+   "date": "2026-11-29T13:06:51.000Z"
+  },
   {
    "src": "01net",
    "title": "« Compromis avant même d’être branché » : le botnet BADBOX est de retour, plus redoutable que jamais",
@@ -238,13 +252,6 @@
    "date": "2026-11-25T14:00:17.000Z"
   },
   {
-   "src": "01net",
-   "title": "Vous cherchez une PS5 ? Attention, ces annonces Vinted cachent une mauvaise surprise",
-   "link": "https://www.01net.com/actualites/vous-cherchez-une-ps5-attention-ces-annonces-vinted-cachent-une-mauvaise-surprise.html",
-   "description": "Profitant de la pénurie de PS5, certains vendeurs publient sur Vinted des annonces qui semblent proposer une véritable console, mais ne vendent en réalité qu'une photo ou un dessin de cette dernière. Voici comment repérer ces annonces trompeuses et éviter de tomber dans le piège.",
-   "date": "2026-11-25T13:00:47.000Z"
-  },
-  {
    "src": "ZATAZ",
    "title": "Skimming en Alsace, des cartes bancaires piégées à la pompe",
    "link": "https://www.zataz.com/skimming-en-alsace-des-cartes-bancaires-piegees-a-la-pompe/",
@@ -299,13 +306,6 @@
    "link": "https://www.undernews.fr/reseau-securite/shadow-ai-quand-la-fuite-de-donnees-passe-par-un-copier-coller.html",
    "description": "Dans beaucoup de PME, les informations sensibles ne quittent plus l’entreprise par une clé USB ou une pièce jointe, mais par une fenêtre de conversation. Pour un RSSI ou un DSI, l’IA générative est devenue un sujet de sécurité à part entière : ce que l’on y colle, où le modèle s’exécute, qui peut y […] The post Shadow AI : quand la fuite de données passe par un copier-coller first appeared on Unde",
    "date": "2026-11-24T14:14:10.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "Google Chrome : une seule faille corrigée, mais elle est critique (CVE-2026-134401)",
-   "link": "https://www.it-connect.fr/cve-2026-134401-faille-critique-chrome/",
-   "description": "Google a publié Chrome 158.0.8127.88 pour corriger la CVE-2026-134401, une faille critique qui permettrait de sortir de la sandbox : voici ce qu'il faut savoir. Le post Google Chrome : une seule faille corrigée, mais elle est critique (CVE-2026-134401) a été publié sur IT-Connect .",
-   "date": "2026-11-24T10:33:39.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
