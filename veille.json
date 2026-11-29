@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:30:59.097Z",
+ "updated": "2026-11-29T12:58:50.165Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -27,6 +27,13 @@
   }
  ],
  "items": [
+  {
+   "src": "01net",
+   "title": "« Compromis avant même d’être branché » : le botnet BADBOX est de retour, plus redoutable que jamais",
+   "link": "https://www.01net.com/actualites/compromis-avant-meme-detre-branche-le-botnet-badbox-est-de-retour-plus-redoutable-que-jamais.html",
+   "description": "Le botnet BADBOX est à nouveau de retour en force. La troisième version du botnet a infecté des millions de box TV Android à prix cassé pour diffuser des publicités invisibles. Il s’agit de la plus grande fraude publicitaire jamais révélée, estiment des chercheurs en cybersécurité.",
+   "date": "2026-11-29T07:05:55.000Z"
+  },
   {
    "src": "01net",
    "title": "Fuite géante de 2 milliards de mots de passe : le chercheur alerte les Français, « une cible plus rentable » pour les pirates",
@@ -243,13 +250,6 @@
    "link": "https://www.zataz.com/skimming-en-alsace-des-cartes-bancaires-piegees-a-la-pompe/",
    "description": "Skimming ? En Alsace, des retraits de 500 à 1 000 euros après un plein alertent les gendarmes. Comment réagir face à la fraude.",
    "date": "2026-11-25T11:40:44.000Z"
-  },
-  {
-   "src": "01net",
-   "title": "« La plus grande collection d’identifiants que j’ai découverte » : 2 milliards de mots de passe Gmail, Facebook et Netflix ont été exposés sur Internet",
-   "link": "https://www.01net.com/actualites/la-plus-grande-collection-didentifiants-que-jai-decouverte-2-milliards-de-mots-de-passe-gmail-facebook-et-netflix-ont-ete-exposes-sur-internet.html",
-   "description": "Un chercheur a découvert une base de données contenant près de 2 milliards d’identifiants, totalement exposée sur Internet. Ce répertoire, dénué de protections, renferme des mots de passe Gmail, Facebook, Netflix ou PayPal, mais aussi des cookies et des identifiants pour des comptes issus de sites du dark web. Ces données sensibles ont vraisemblablement été volées par des logiciels malveillants, e",
-   "date": "2026-11-25T11:30:37.000Z"
   },
   {
    "src": "ZATAZ",
