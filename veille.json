@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T03:10:10.055Z",
+ "updated": "2026-11-30T14:57:11.118Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -27,6 +27,125 @@
   }
  ],
  "items": [
+  {
+   "src": "Le Monde Informatique",
+   "title": "pCloud Pass victime d'une cyberattaque, des données utilisateurs exposées",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pcloud-pass-victime-d-une-cyberattaque-des-donnees-utilisateurs-exposees",
+   "description": "L'éditeur suisse pCloud a confirmé une intrusion visant son gestionnaire de mots de passe, après des alertes de connexions inhabituelles reçues par plusieurs utilisateurs. Si les adresses e-mail ont été exposées, l'entreprise assure que les coffres-forts numériques n'ont pas été compromis. L'incident ravive les interrogations sur la sécurité des services centralisant les identifiants.",
+   "date": "2026-11-30T14:28:18.000Z"
+  },
+  {
+   "src": "Le Monde Informatique",
+   "title": "Cyberattaque au CHU de Bordeaux : 30 Go de données volés",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-au-chu-de-bordeaux-30-go-de-donnees-voles",
+   "description": "Le CHU de Bordeaux a été victime d'une intrusion informatique détectée le 23 novembre. Selon les premières investigations, près de 30 Go de données ont été consultés et exfiltrés, dont une partie provient du dossier patient informatisé.",
+   "date": "2026-11-30T14:09:17.000Z"
+  },
+  {
+   "src": "UnderNews",
+   "title": "AI Act : l’ISO 42001 ne suffit pas, mais elle vous fait gagner un an",
+   "link": "https://www.undernews.fr/lois-justice/ai-act-liso-42001-ne-suffit-pas-mais-elle-vous-fait-gagner-un-an.html",
+   "description": "Le report était attendu, il est désormais acté. Avec le « Digital Omnibus » sur l’IA, publié au Journal officiel de l’Union européenne le 24 juillet 2026, les dates d’application des obligations de l’AI Act relatives aux systèmes d’IA à haut risque sont décalées. Les autres obligations, notamment de transparence, n’ont pas toutes été reportées. […] The post AI Act : l’ISO 42001 ne suffit pas, mais",
+   "date": "2026-11-30T13:51:34.000Z"
+  },
+  {
+   "src": "UnderNews",
+   "title": "Frigos piratés : quand le risque cyber devient un risque physique",
+   "link": "https://www.undernews.fr/hacking-hacktivisme/frigos-pirates-quand-le-risque-cyber-devient-un-risque-physique.html",
+   "description": "Dans la nuit du 11 au 12 octobre, plusieurs centaines de supermarchés français se sont retrouvés confrontés à des systèmes de réfrigération défaillants, des rayons à vider et des tonnes de marchandises à jeter. Selon les premières informations rendues publiques, les attaquants n’ont ni chiffré les données ni paralysé les caisses : ils auraient simplement […] The post Frigos piratés : quand le risq",
+   "date": "2026-11-30T13:44:49.000Z"
+  },
+  {
+   "src": "UnderNews",
+   "title": "Kaspersky met en garde contre sept risques liés à la supply chain pour 2027",
+   "link": "https://www.undernews.fr/reseau-securite/kaspersky-met-en-garde-contre-sept-risques-lies-a-la-supply-chain-pour-2027.html",
+   "description": "Selon les dernières prévisions de Kaspersky, les composants open source, les pipelines de compilation, les modèles d’IA et les agents d’IA constitueront les principaux vecteurs attaques contre la supply chain en 2027. Publiées dans le cadre du Kaspersky Security Bulletin annuel, ces prévisions identifient également le vol d’identifiants et le cyberespionnage comme les principales motivations […] T",
+   "date": "2026-11-30T13:33:58.000Z"
+  },
+  {
+   "src": "01net",
+   "title": "Des sites risquent de ne plus fonctionner sur iPhone et Mac dès aujourd’hui",
+   "link": "https://www.01net.com/actualites/des-sites-risquent-de-ne-plus-fonctionner-sur-iphone-et-mac-des-aujourdhui.html",
+   "description": "Une clé de chiffrement censée compter une centaine de chiffres valait exactement 4. Ce lundi 30 novembre, les appareils Apple s’apprêtent à tourner le dos à toute une autorité de certification, et les sites à la traîne s’afficheront en erreur.",
+   "date": "2026-11-30T13:02:32.000Z"
+  },
+  {
+   "src": "Le Monde Informatique",
+   "title": "Identité numérique : Docaposte lance Wallet Ready",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/identite-numerique-docaposte-lance-wallet-ready",
+   "description": "Disponible dès maintenant, cette plateforme permet de vérifier et d'émettre des attestations certifiées, en prévision de l'entrée en vigueur des nouvelles obligations européennes à partir de décembre 2026.",
+   "date": "2026-11-30T12:52:19.000Z"
+  },
+  {
+   "src": "UnderNews",
+   "title": "Comment l’IA va transformer le quotidien des juristes d’entreprise en 2027 ?",
+   "link": "https://www.undernews.fr/lois-justice/comment-lia-va-transformer-le-quotidien-des-juristes-dentreprise-en-2027.html",
+   "description": "L’intelligence artificielle occupe déjà une place croissante dans les directions juridiques. D’ici 2027, son rôle devrait s’affirmer davantage, non pas comme un substitut à l’expertise humaine, mais comme un outil d’assistance capable d’automatiser certaines tâches répétitives et d’accélérer le traitement de l’information. Pour les juristes d’entreprise, cette évolution pourrait modifier en profon",
+   "date": "2026-11-30T10:01:52.000Z"
+  },
+  {
+   "src": "01net",
+   "title": "« Toutes vos données sont en danger » : Telegram alerte les utilisateurs d’iPhone qui n’ont pas mis à jour iOS",
+   "link": "https://www.01net.com/actualites/toutes-vos-donnees-danger-telegram-alerte-utilisateurs-diphone-qui-nont-pas-mis-a-jour-ios.html",
+   "description": "Pavel Durov, le fondateur de Telegram, alerte les utilisateurs d’iPhone. Selon lui, toutes les personnes qui utilisent une ancienne version d’iOS sont actuellement « piratées à grande échelle ». C'est le moment de mettre à jour votre iPhone pour vous protéger.",
+   "date": "2026-11-30T09:01:17.000Z"
+  },
+  {
+   "src": "01net",
+   "title": "pCloud Pass a été piraté : les données de certains utilisateurs du gestionnaire de mots de passe compromises",
+   "link": "https://www.01net.com/actualites/gestionnaire-mots-passe-pcloud-pass-victime-cyberattaque.html",
+   "description": "pCloud Pass a confirmé avoir été victime d’une cyberattaque ayant entraîné l’exposition des adresses mail de certains utilisateurs, tout en assurant que les mots de passe et les données stockées n’ont pas été compromis. Plusieurs zones d’ombre subsistent néanmoins, notamment concernant les alertes de connexion signalées par des utilisateurs.",
+   "date": "2026-11-30T08:00:41.000Z"
+  },
+  {
+   "src": "Le Monde Informatique",
+   "title": "Cybersecurity Act : l’UE renoncerait à classer la Chine parmi les pays à risque",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurity-act-l-ue-renoncerait-a-classer-la-chine-parmi-les-pays-a-risque",
+   "description": "Les États membres de l’Union européenne auraient renoncé à désigner des pays tiers présentant un risque pour la cybersécurité dans le cadre de la révision du Cybersecurity Act. Les équipementiers chinois, dont Huawei, resteraient toutefois exposés à des restrictions sur les infrastructures critiques.",
+   "date": "2026-11-30T08:00:00.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "Cryptographie vs IA : 21 experts s’organisent face à d’éventuelles attaques contre le chiffrement",
+   "link": "https://www.it-connect.fr/rsa-casse-ia-rumeurs-cirg-cryptographie/",
+   "description": "RSA cassé par l'IA ? 21 cryptographes lancent un groupe chargé de conseiller sur la divulgation d'informations en cas de cassage d'un algorithme de chiffrement. Le post Cryptographie vs IA : 21 experts s’organisent face à d’éventuelles attaques contre le chiffrement a été publié sur IT-Connect .",
+   "date": "2026-11-30T07:44:14.000Z"
+  },
+  {
+   "src": "Le Monde Informatique",
+   "title": "Artex : 8 choses à savoir sur l'IA agentique qui accélère les cyberattaques",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-8-choses-a-savoir-sur-l-ia-agentique-qui-accelere-les-cyberattaques",
+   "description": "Moins de trois heures pour obtenir des privilèges élevés, jusqu'à 1 500 dollars de frais d'IA pour certaines campagnes : le framework open source Artex accélère les opérations offensives. Initialement conçu pour les tests d'intrusion, il est désormais utilisé par plusieurs groupes de cyberattaquants. Huit points pour mesurer la portée de cette évolution et ses conséquences pour les entreprises.",
+   "date": "2026-11-30T07:30:00.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "4HTTP2SHELL : une faille zero-day dans Cacti permet d’exécuter des commandes sans authentification",
+   "link": "https://www.it-connect.fr/4http2shell-cacti-faille-zero-day/",
+   "description": "Une faille zero-day surnommée 4HTTP2SHELL permet d'exécuter des commandes sur un serveur Cacti via le compte invité, sans authentification. Voici l'essentiel. Le post 4HTTP2SHELL : une faille zero-day dans Cacti permet d’exécuter des commandes sans authentification a été publié sur IT-Connect .",
+   "date": "2026-11-30T07:20:04.000Z"
+  },
+  {
+   "src": "01net",
+   "title": "« Paiement accepté » : attention à ce SMS ou ce mail, c’est peut-être une arnaque",
+   "link": "https://www.01net.com/actualites/paiement-accepte-attention-a-ce-sms-ou-ce-mail-cest-peut-etre-une-arnaque.html",
+   "description": "Une nouvelle campagne de phishing se propage par SMS et par mail. Son principe ? Les arnaqueurs font croire aux victimes qu’elles ont effectué un paiement en ligne, parfois en joignant une fausse facture. L’objectif : les inciter à cliquer sur un lien frauduleux ou à appeler un numéro de téléphone, qui n'est autre que celui de l'arnaqueur.",
+   "date": "2026-11-30T06:30:59.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "WP Rocket : cette faille critique (CVE-2026-125812) est exploitée pour pirater des sites WordPress",
+   "link": "https://www.it-connect.fr/wp-rocket-cve-2026-125812-faille-rce-exploitee/",
+   "description": "CVE-2026-125812 : une faille critique dans WP Rocket permet d'exécuter du code PHP sans authentification. Elle est déjà exploitée, voici ce qu'il faut savoir. Le post WP Rocket : cette faille critique (CVE-2026-125812) est exploitée pour pirater des sites WordPress a été publié sur IT-Connect .",
+   "date": "2026-11-30T06:27:00.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "Le gestionnaire de mots de passe pCloud Pass victime d’une cyberattaque",
+   "link": "https://www.it-connect.fr/pcloud-pass-cyberattaque-gestionnaire-mots-de-passe/",
+   "description": "pCloud confirme une cyberattaque contre pCloud Pass : des adresses e-mail exposées et des alertes de connexion suspectes, même avec la 2FA. Voici l'essentiel. Le post Le gestionnaire de mots de passe pCloud Pass victime d’une cyberattaque a été publié sur IT-Connect .",
+   "date": "2026-11-30T06:02:58.000Z"
+  },
   {
    "src": "IT-Connect",
    "title": "Azure API Management : une faille exploitée a exposé des secrets, Have I Been Pwned est concerné !",
@@ -140,20 +259,6 @@
    "date": "2026-11-27T09:08:03.000Z"
   },
   {
-   "src": "Le Monde Informatique",
-   "title": "Cyberattaque contre l'AFP : la plateforme AFP Forum mise hors ligne",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-contre-l-afp-la-plateforme-afp-forum-mise-hors-ligne",
-   "description": "L'Agence France-Presse (AFP) a été victime d'une cyberattaque dans la nuit du 25 au 26 novembre 2026. L'intrusion a conduit l'agence à suspendre temporairement l'accès à AFP Forum, une plateforme utilisée par ses clients pour consulter et télécharger ses contenus. Des solutions de secours ont été proposées aux abonnés, tandis que des investigations sont menées avec l'appui d'experts extérieurs. L'",
-   "date": "2026-11-27T08:27:48.000Z"
-  },
-  {
-   "src": "Le Monde Informatique",
-   "title": "MiniMax visé par des soupçons d'exposition de données, Apple retire Talkie de l'App Store",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/minimax-vise-par-des-soupcons-d-exposition-de-donnees-apple-retire-talkie-de-l-app-store",
-   "description": "Le groupe chinois MiniMax fait face à deux affaires distinctes. Selon une enquête de Dragos révélée par Reuters le 26 novembre 2026, des liens confidentiels transmis à ses modèles d'intelligence artificielle auraient été consultés par des parties non identifiées, malgré des demandes de non-conservation des données. Parallèlement, Apple a retiré l'application de compagnons virtuels Talkie de son Ap",
-   "date": "2026-11-27T08:00:00.000Z"
-  },
-  {
    "src": "IT-Connect",
    "title": "Drupal : après Fail2Install, une nouvelle faille critique déjà exploitée (CVE-2026-136716)",
    "link": "https://www.it-connect.fr/drupal-fail2install-cve-2026-136716-faille-exploitee/",
@@ -166,20 +271,6 @@
    "link": "https://www.undernews.fr/reseau-securite/phishing-hoax/black-friday-sous-alerte-kaspersky-detecte-3-fois-plus-dattaques-de-phishing-ciblant-les-acheteurs-en-ligne-sur-un-an.html",
    "description": "Kaspersky a bloqué plus de 19 millions d’attaques de phishing visant les acheteurs en ligne ainsi que les utilisateurs de services bancaires au cours des dix premiers mois de 2026, soit près du triple par rapport à l’année précédente. Cette année encore, les hackers ont multiplié les fausses bonnes affaires, les spams et les logiciels […] The post Black Friday sous alerte : Kaspersky détecte 3 foi",
    "date": "2026-11-26T17:29:43.000Z"
-  },
-  {
-   "src": "01net",
-   "title": "La FIFA a été piratée : des données personnelles et professionnelles ont été compromises",
-   "link": "https://www.01net.com/actualites/la-fifa-a-ete-piratee-des-donnees-personnelles-et-professionnelles-ont-ete-compromises.html",
-   "description": "La FIFA confirme avoir été victime d’une cyberattaque. Les pirates ont eu accès à une foule de données personnelles et professionnelles à la suite de l'intrusion. Un nouveau gang spécialisé dans les attaques par ransomware, le Handsome Boys Hacking Club, revendique la cyberattaque.",
-   "date": "2026-11-26T16:31:05.000Z"
-  },
-  {
-   "src": "Le Monde Informatique",
-   "title": "Les lunettes Meta dans le viseur de la justice néerlandaise",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-lunettes-meta-dans-le-viseur-de-la-justice-neerlandaise",
-   "description": "Deux associations néerlandaises demandent à la justice de suspendre la commercialisation des lunettes connectées de Meta et Ray-Ban. Elles dénoncent un dispositif qui permet de filmer des personnes à leur insu, en contradiction avec les règles européennes sur la protection de la vie privée.",
-   "date": "2026-11-26T16:18:59.000Z"
   },
   {
    "src": "IT-Connect",
@@ -196,60 +287,11 @@
    "date": "2026-11-26T15:22:58.000Z"
   },
   {
-   "src": "Le Monde Informatique",
-   "title": "RGPD : le registre allégé pour les entreprises de moins de 1 000 salariés",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/rgpd-le-registre-allege-pour-les-entreprises-de-moins-de-1-000-salaries",
-   "description": "Les eurodéputés ont adopté une mesure de simplification qui dispense certaines entreprises de tenir un registre exhaustif de leurs traitements de données personnelles. Cette évolution du RGPD, intégrée au règlement Omnibus IV, maintient toutefois des obligations pour les activités présentant des risques élevés.",
-   "date": "2026-11-26T14:39:32.000Z"
-  },
-  {
-   "src": "Le Monde Informatique",
-   "title": "Cyberattaque : la FIFA confirme le vol de données personnelles et professionnelles",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-la-fifa-confirme-le-vol-de-donnees-personnelles-et-professionnelles",
-   "description": "La Fédération internationale de football (FIFA) a été victime d'une cyberattaque ayant permis à des pirates d'accéder à des informations personnelles et professionnelles. l'organisation assure que les documents liés à son projet controversé de cession d'une partie de ses activités commerciales n'ont pas été touchés.",
-   "date": "2026-11-26T13:46:15.000Z"
-  },
-  {
-   "src": "01net",
-   "title": "Fuite de données chez 1Password : faut-il changer vos mots de passe de toute urgence ?",
-   "link": "https://www.01net.com/actualites/fuite-de-donnees-chez-1password-faut-il-changer-vos-mots-de-passe-de-toute-urgence.html",
-   "description": "Des pirates se sont introduits dans les systèmes de 1Password. Une fois à l'intérieur, ils ont dérobé les noms, les adresses e-mail et d’autres informations liées aux comptes de clients du gestionnaire de mots de passe. À la suite de cette cyberattaque, faut-il changer tous vos mots de passe ? On répond à toutes vos questions.",
-   "date": "2026-11-26T08:33:18.000Z"
-  },
-  {
-   "src": "01net",
-   "title": "ARTEX a encore frappé : l’IA est soupçonnée d’avoir piraté un réseau de la CIA",
-   "link": "https://www.01net.com/actualites/artex-encore-frappe-ia-soupconnee-avoir-pirate-un-reseau-de-la-cia.html",
-   "description": "Un réseau informatique de la CIA a été piraté. Selon le New York Times, les pirates se sont servis d’ARTEX, un outil de piratage dopé à l’IA. C'est le même outil qui est impliqué dans la cyberattaque contre la Commission européenne.",
-   "date": "2026-11-26T05:54:52.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "Cyberattaque 1Password : devez-vous vous inquiéter pour vos mots de passe ?",
-   "link": "https://www.it-connect.fr/cyberattaque-1password-novembre-2026/",
-   "description": "1Password confirme une cyberattaque : des données clients volées sur des serveurs suite à la compromission du compte GitHub d'un salarié. Le post Cyberattaque 1Password : devez-vous vous inquiéter pour vos mots de passe ? a été publié sur IT-Connect .",
-   "date": "2026-11-26T05:51:00.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "Signature NTLM : les mises à jour de novembre 2026 perturbent l’authentification sur Windows",
-   "link": "https://www.it-connect.fr/windows-novembre-2026-echec-authentification-ntlm-proxy-sso/",
-   "description": "Depuis les mises à jour Windows de novembre 2026, l'authentification NTLM peut échouer dans certains cas, notamment avec les proxys et certains SSO. Le post Signature NTLM : les mises à jour de novembre 2026 perturbent l’authentification sur Windows a été publié sur IT-Connect .",
-   "date": "2026-11-26T05:17:49.000Z"
-  },
-  {
    "src": "UnderNews",
    "title": "Le détournement d’ARTEX pour pirater la Commission Européenne ou la CIA, illustre la montée en puissance de l’IA agentique offensive",
    "link": "https://www.undernews.fr/hacking-hacktivisme/le-detournement-dartex-pour-pirater-la-commission-europeenne-ou-la-cia-illustre-la-montee-en-puissance-de-lia-agentique-offensive.html",
    "description": "Selon des rapports publiés en novembre 2026 par le FBI, Microsoft, CrowdStrike ou encore Google Threat Intelligence, ARTEX l’outil de pentest automatisé open source, piloté par l’IA, a été détourné par plusieurs groupes de cybercriminels et groupes d’espionnage pour mener des intrusions à grande échelle, notamment dans des systèmes de grandes institutions telles que la […] The post Le détournement",
    "date": "2026-11-25T14:18:08.000Z"
-  },
-  {
-   "src": "01net",
-   "title": "« Code rouge » : après la panne historique d’Outlook, Microsoft déclenche l’alerte maximale",
-   "link": "https://www.01net.com/actualites/code-rouge-apres-panne-historique-outlook-microsoft-declenche-alerte-maximale.html",
-   "description": "Microsoft a déclenché un « code rouge » en interne après la panne mondiale d’Outlook, de Teams et de Copilot. C’est le niveau d’alerte le plus élevé chez le géant américain. Cette mesure d'urgence doit permettre à l'éditeur de revoir en profondeur la façon dont il gère les pannes, en vue d'éviter de nouveaux incidents.",
-   "date": "2026-11-25T14:00:17.000Z"
   },
   {
    "src": "ZATAZ",
@@ -280,32 +322,11 @@
    "date": "2026-11-25T07:40:26.000Z"
   },
   {
-   "src": "IT-Connect",
-   "title": "Cyberattaque Commission européenne : les noms et adresses e-mail des utilisateurs d’EU Academy ont fuité",
-   "link": "https://www.it-connect.fr/eu-academy-fuite-donnees-cyberattaque-commission-europeenne/",
-   "description": "La Commission européenne confirme que la cyberattaque assistée par l'IA a touché EU Academy : noms et e-mails des utilisateurs ont fuité. Le post Cyberattaque Commission européenne : les noms et adresses e-mail des utilisateurs d’EU Academy ont fuité a été publié sur IT-Connect .",
-   "date": "2026-11-25T06:31:00.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "VMware vCenter et ESX : trois nouvelles failles critiques, cinq jours après la faille zero-day",
-   "link": "https://www.it-connect.fr/vmware-vcenter-esx-cve-2026-123903-failles-novembre/",
-   "description": "Cinq jours après la zero-day CVE-2026-123890, Broadcom corrige 23 failles VMware, dont la CVE-2026-123903 dans vCenter et deux failles critiques dans ESX. Le post VMware vCenter et ESX : trois nouvelles failles critiques, cinq jours après la faille zero-day a été publié sur IT-Connect .",
-   "date": "2026-11-25T06:05:00.000Z"
-  },
-  {
    "src": "UnderNews",
    "title": "Le non-respect des normes de sécurité informatique entraîne la perte de contrats pour 1/4 des PME françaises",
    "link": "https://www.undernews.fr/reseau-securite/le-non-respect-des-normes-de-securite-informatique-entraine-la-perte-de-contrats-pour-1-4-des-pme-francaises.html",
    "description": "Une nouvelle étude Kaspersky révèle que la cybersécurité devient un impératif commercial pour les PME. Par ailleurs, 62% des entreprises françaises intégrées à une chaîne d’approvisionnement ne satisfont pas à l’ensemble des normes de sécurité informatique fixées par leurs partenaires. Ce défaut de conformité entraîne, pour la grande majorité d’entre elles, de lourdes conséquences : […] The post L",
    "date": "2026-11-24T14:16:37.000Z"
-  },
-  {
-   "src": "UnderNews",
-   "title": "Shadow AI : quand la fuite de données passe par un copier-coller",
-   "link": "https://www.undernews.fr/reseau-securite/shadow-ai-quand-la-fuite-de-donnees-passe-par-un-copier-coller.html",
-   "description": "Dans beaucoup de PME, les informations sensibles ne quittent plus l’entreprise par une clé USB ou une pièce jointe, mais par une fenêtre de conversation. Pour un RSSI ou un DSI, l’IA générative est devenue un sujet de sécurité à part entière : ce que l’on y colle, où le modèle s’exécute, qui peut y […] The post Shadow AI : quand la fuite de données passe par un copier-coller first appeared on Unde",
-   "date": "2026-11-24T14:14:10.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
@@ -336,13 +357,6 @@
    "date": "2026-11-24T00:00:00.000Z"
   },
   {
-   "src": "UnderNews",
-   "title": "Cyberviolences : selon Kaspersky, plus de 6 femmes sur 10 (62 %) ressentent un sentiment d’insécurité en ligne",
-   "link": "https://www.undernews.fr/culture-web-emploi/cyberviolences-selon-kaspersky-plus-de-6-femmes-sur-10-62-ressentent-un-sentiment-dinsecurite-en-ligne.html",
-   "description": "À l’occasion de la Journée internationale pour l’élimination de la violence à l’égard des femmes, Kaspersky revient sur les résultats d’une étude* sur les cyberviolences et les abus facilités par la technologie, réalisée auprès de 7 600 personnes. Il en ressort notamment que près de la moitié des victimes (50 %) désignent une personne de […] The post Cyberviolences : selon Kaspersky, plus de 6 fem",
-   "date": "2026-11-23T16:24:51.000Z"
-  },
-  {
    "src": "ZATAZ",
    "title": "Courtiers en or piratés, dix personnes mises en examen",
    "link": "https://www.zataz.com/courtiers-en-or-pirates-dix-personnes-mises-en-examen/",
@@ -369,13 +383,6 @@
    "link": "https://www.zataz.com/cleverbridge-confirme-un-vol-de-donnees-bancaires/",
    "description": "Cleverbridge confirme un vol de données de cartes bancaires. Une notification détaille les numéros, dates et CVV.",
    "date": "2026-11-23T10:51:12.000Z"
-  },
-  {
-   "src": "UnderNews",
-   "title": "Black Friday / Cyber Monday : les commentaires de Filigran",
-   "link": "https://www.undernews.fr/culture-web-emploi/evenements/black-friday-cyber-monday-les-commentaires-de-filigran.html",
-   "description": "À l’approche du Black Friday et du Cyber Monday, vous trouverez ci-dessous les commentaires des experts de Filigran sur la montée en puissance des fausses boutiques en ligne, ainsi que leurs conseils pour s’en protéger. Tribune Filigran. « Les consommateurs trouvent les meilleures offres dans les groupes de discussion. Les professionnels de la cybersécurité trouvent les […] The post Black Friday /",
-   "date": "2026-11-23T10:50:48.000Z"
   },
   {
    "src": "ZATAZ",
@@ -432,13 +439,6 @@
    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1605/",
    "description": "Une vulnérabilité a été découverte dans Mattermost Server. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
    "date": "2026-11-23T00:00:00.000Z"
-  },
-  {
-   "src": "UnderNews",
-   "title": "Cyberattaque contre la Commission européenne",
-   "link": "https://www.undernews.fr/alertes-securite/cyberattaque-contre-la-commission-europeenne.html",
-   "description": "La Commission européenne a confirmé aujourd’hui avoir été la cible d’une cyberattaque menée à l’aide d’outils d’intelligence artificielle. Selon les premières informations publiées par Politico, plusieurs systèmes informatiques ont été perturbés pendant une dizaine de jours, tandis que l’ampleur d’une éventuelle compromission des données reste à déterminer. Tribune – À la suite de cette attaque, [",
-   "date": "2026-11-20T08:15:13.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
