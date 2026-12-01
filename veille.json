@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:57:11.118Z",
+ "updated": "2026-12-01T05:38:44.666Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -27,6 +27,55 @@
   }
  ],
  "items": [
+  {
+   "src": "ZATAZ",
+   "title": "Grenoble : un accès à un pare-feu Fortinet mis en vente",
+   "link": "https://www.zataz.com/grenoble-un-acces-a-un-pare-feu-fortinet-mis-en-vente/",
+   "description": "Un pirate informatique vend des accès Fortinet et revendique plusieurs intrusions, dont deux entreprises françaises.",
+   "date": "2026-11-30T19:43:35.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Cyberattaque en Tchéquie : trois services publics suspendus",
+   "link": "https://www.zataz.com/cyberattaque-en-tchequie-trois-services-publics-suspendus/",
+   "description": "Cyberattaque : trois services publics suspendus et une mystérieuse revendication signée Gothic Panda.",
+   "date": "2026-11-30T19:07:09.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "CHU de Bordeaux : le pirate diffuse les données volées",
+   "link": "https://www.zataz.com/chu-de-bordeaux-le-pirate-diffuse-les-donnees-volees/",
+   "description": "ScarlettGroup annonce la divulgation des données dérobées au CHU de Bordeaux. Le pirate revendique près de quatre millions de fiches patients et conteste le bilan officiel. La cyberattaque contre le Centre hospitalier universitaire de Bordeaux prend une nouvelle dimension ce 30 novembre 2026. Alors que l’établissement confirme l’exfiltration de 30 Go de données administratives et […]",
+   "date": "2026-11-30T18:39:56.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Cyberattaque à la DSAC, fuite de données de paiement",
+   "link": "https://www.zataz.com/cyberattaque-a-la-dsac-fuite-de-donnees-de-paiement/",
+   "description": "Cyberattaque du portail DSAC en novembre 2026. Des données d’usagers, de commandes et de cartes partielles ont fuité.",
+   "date": "2026-11-30T18:20:08.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Alabama, le portail des retraites coupé par précaution",
+   "link": "https://www.zataz.com/alabama-le-portail-des-retraites-coupe-par-precaution/",
+   "description": "Après une tentative de cyberattaque, le régime de retraite suspend son portail et alerte ses affiliés.",
+   "date": "2026-11-30T18:00:12.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Identité numérique : l’atelier ZATAZ avec 3 600 élèves",
+   "link": "https://www.zataz.com/identite-numerique-latelier-zataz-avec-3-600-eleves/",
+   "description": "Un cadeau dans un jeu vidéo, une vidéo virale, un compte piraté. Avec plus de 3 600 élèves, ZATAZ a travaillé sur les décisions qui changent la suite. Du 14 septembre au 27 novembre 2026, j’ai rencontré un peu plus de 3 600 élèves de 11 à 17 ans dans plusieurs dizaines de collèges et […]",
+   "date": "2026-11-30T17:39:36.000Z"
+  },
+  {
+   "src": "Le Monde Informatique",
+   "title": "Meta simplifie le signalement de contenus illégaux pour échapper à une sanction européenne",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/meta-simplifie-le-signalement-de-contenus-illegaux-pour-echapper-a-une-sanction-europeenne",
+   "description": "Facebook et Instagram vont réduire à deux clics l'accès aux outils de signalement de contenus illicites dans l'Union européenne. Meta s'engage également à améliorer les recours contre les décisions de modération, après des manquements relevés par Bruxelles au titre du Digital Services Act.",
+   "date": "2026-11-30T16:06:08.000Z"
+  },
   {
    "src": "Le Monde Informatique",
    "title": "pCloud Pass victime d'une cyberattaque, des données utilisateurs exposées",
@@ -252,13 +301,6 @@
    "date": "2026-11-27T09:36:00.000Z"
   },
   {
-   "src": "Le Monde Informatique",
-   "title": "Cyberattaque chez SAP : des soupçons d'accès au code source sur GitHub",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-chez-sap-des-soupcons-d-acces-au-code-source-sur-github",
-   "description": "SAP a confirmé, le 27 novembre 2026, avoir détecté des activités suspectes dans son environnement informatique. Selon plusieurs médias allemands, des attaquants auraient utilisé des jetons d'authentification dérobés à des employés pour accéder à du code source sur GitHub. L'incident, désigné en interne sous le nom de « Project Granite », fait toujours l'objet d'investigations. L'éditeur assure tou",
-   "date": "2026-11-27T09:08:03.000Z"
-  },
-  {
    "src": "IT-Connect",
    "title": "Drupal : après Fail2Install, une nouvelle faille critique déjà exploitée (CVE-2026-136716)",
    "link": "https://www.it-connect.fr/drupal-fail2install-cve-2026-136716-faille-exploitee/",
@@ -322,6 +364,34 @@
    "date": "2026-11-25T07:40:26.000Z"
   },
   {
+   "src": "CERT-FR (ANSSI)",
+   "title": "Recommandations de sécurisation des liaisons inter-sites (25 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/dur/CERTFR-2026-DUR-001/",
+   "description": "Objet : Recommandations de sécurisation des liaisons inter-sites, à destination des clients de ces offres. Annexe : Liens et références Depuis plusieurs années, l’Agence nationale de la sécurité des systèmes d'information (ANSSI) a constaté de multiples compromissions de réseaux de...",
+   "date": "2026-11-25T00:00:00.000Z"
+  },
+  {
+   "src": "CERT-FR (ANSSI)",
+   "title": "Multiples vulnérabilités dans les produits Mozilla (25 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1616/",
+   "description": "De multiples vulnérabilités ont été découvertes dans les produits Mozilla. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une élévation de privilèges et une atteinte à la confidentialité des données.",
+   "date": "2026-11-25T00:00:00.000Z"
+  },
+  {
+   "src": "CERT-FR (ANSSI)",
+   "title": "Vulnérabilité dans Microsoft Office (25 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1620/",
+   "description": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "date": "2026-11-25T00:00:00.000Z"
+  },
+  {
+   "src": "CERT-FR (ANSSI)",
+   "title": "Multiples vulnérabilités dans les produits VMware (25 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/",
+   "description": "De multiples vulnérabilités ont été découvertes dans les produits VMware. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+   "date": "2026-11-25T00:00:00.000Z"
+  },
+  {
    "src": "UnderNews",
    "title": "Le non-respect des normes de sécurité informatique entraîne la perte de contrats pour 1/4 des PME françaises",
    "link": "https://www.undernews.fr/reseau-securite/le-non-respect-des-normes-de-securite-informatique-entraine-la-perte-de-contrats-pour-1-4-des-pme-francaises.html",
@@ -337,13 +407,6 @@
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Vulnérabilité dans Laravel (24 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1609/",
-   "description": "Une vulnérabilité a été découverte dans Laravel. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
-   "date": "2026-11-24T00:00:00.000Z"
-  },
-  {
-   "src": "CERT-FR (ANSSI)",
    "title": "Multiples vulnérabilités dans les produits Elastic (24 novembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1614/",
    "description": "De multiples vulnérabilités ont été découvertes dans les produits Elastic. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
@@ -351,9 +414,23 @@
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Vulnérabilité dans Google Chrome (24 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1608/",
-   "description": "Une vulnérabilité a été découverte dans Google Chrome. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un contournement de la politique de sécurité.",
+   "title": "Multiples vulnérabilités dans OpenSSL (24 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1613/",
+   "description": "De multiples vulnérabilités ont été découvertes dans OpenSSL. Elles permettent à un attaquant de provoquer un déni de service à distance.",
+   "date": "2026-11-24T00:00:00.000Z"
+  },
+  {
+   "src": "CERT-FR (ANSSI)",
+   "title": "Vulnérabilité dans les produits F5 (24 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1612/",
+   "description": "Une vulnérabilité a été découverte dans les produits F5. Elle permet à un attaquant de provoquer un déni de service à distance.",
+   "date": "2026-11-24T00:00:00.000Z"
+  },
+  {
+   "src": "CERT-FR (ANSSI)",
+   "title": "Multiples vulnérabilités dans Traefik (24 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1611/",
+   "description": "De multiples vulnérabilités ont été découvertes dans Traefik. Elle permet à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
    "date": "2026-11-24T00:00:00.000Z"
   },
   {
@@ -362,83 +439,6 @@
    "link": "https://www.zataz.com/courtiers-en-or-pirates-dix-personnes-mises-en-examen/",
    "description": "Trois courtiers en métaux précieux piratés, des clients ciblés par de faux policiers et dix personnes mises en examen.",
    "date": "2026-11-23T12:05:22.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "L’aquaponey, un drôle de cadeau de Noël qui fait réfléchir !",
-   "link": "https://www.zataz.com/laquaponey-un-drole-de-cadeau-de-noel-qui-fait-reflechir/",
-   "description": "Un poney sous le sapin pour comprendre comment les algorithmes et l’IA donnent du crédit aux fausses informations.",
-   "date": "2026-11-23T11:53:31.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Cyberespionnage en Bulgarie, 62 millions de pages volées",
-   "link": "https://www.zataz.com/cyberespionnage-en-bulgarie-62-millions-de-pages-volees/",
-   "description": "La Bulgarie révèle cinq ans de cyberespionnage et le vol d’au moins 62 millions de pages.",
-   "date": "2026-11-23T10:59:22.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Cleverbridge confirme un vol de données bancaires",
-   "link": "https://www.zataz.com/cleverbridge-confirme-un-vol-de-donnees-bancaires/",
-   "description": "Cleverbridge confirme un vol de données de cartes bancaires. Une notification détaille les numéros, dates et CVV.",
-   "date": "2026-11-23T10:51:12.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "BlackHat Sector : une IA offensive à louer pour 500 €",
-   "link": "https://www.zataz.com/blackhat-sector-une-ia-offensive-a-louer-pour-500-e/",
-   "description": "BlackHat Sector commercialise une IA offensive après des cyberattaques revendiquées contre des sociétés françaises.",
-   "date": "2026-11-23T10:29:10.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Cyberattaque contre AAAEP : 585 000 personnes exposées ?",
-   "link": "https://www.zataz.com/cyberattaque-contre-aaaep-585-000-personnes-exposees/",
-   "description": "AAAEP visée par BlackHatSect0r : 585 000 personnes potentiellement concernées, données psychotechniques et appels exposés.",
-   "date": "2026-11-23T10:19:58.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "BlackHatSect0r : phishing bancaire, extorsion et industrie",
-   "link": "https://www.zataz.com/blackhatsect0r-phishing-bancaire-extorsion-et-industrie/",
-   "description": "BlackHatSect0r associe phishing bancaire, extorsion, destruction de sauvegardes et interfaces industrielles exposées.",
-   "date": "2026-11-23T09:51:37.000Z"
-  },
-  {
-   "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans MongoDB (23 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1606/",
-   "description": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-   "date": "2026-11-23T00:00:00.000Z"
-  },
-  {
-   "src": "CERT-FR (ANSSI)",
-   "title": "Vulnérabilité dans Microsoft Office (23 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1604/",
-   "description": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-   "date": "2026-11-23T00:00:00.000Z"
-  },
-  {
-   "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans Microsoft Edge (23 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1603/",
-   "description": "De multiples vulnérabilités ont été découvertes dans Microsoft Edge. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-   "date": "2026-11-23T00:00:00.000Z"
-  },
-  {
-   "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans les produits Synology (23 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1607/",
-   "description": "De multiples vulnérabilités ont été découvertes dans les produits Synology. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
-   "date": "2026-11-23T00:00:00.000Z"
-  },
-  {
-   "src": "CERT-FR (ANSSI)",
-   "title": "Vulnérabilité dans Mattermost Server (23 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1605/",
-   "description": "Une vulnérabilité a été découverte dans Mattermost Server. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
-   "date": "2026-11-23T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
