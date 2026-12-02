@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T05:38:44.666Z",
+ "updated": "2026-12-02T01:25:35.440Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -27,6 +27,97 @@
   }
  ],
  "items": [
+  {
+   "src": "01net",
+   "title": "Le Canada piraté : les cyberattaques IA frappent désormais les gouvernements",
+   "link": "https://www.01net.com/actualites/le-canada-pirate-les-cyberattaques-ia-frappent-desormais-les-gouvernements.html",
+   "description": "Le Canada a été victime d’une cyberattaque. Selon Ottawa, les pirates auraient utilisé des outils assistés par l’intelligence artificielle pour compromettre le portail de permis d’exportation. En Suisse et en France, d’autres signalements montrent que les cyberattaques animées par l'IA se multiplient.",
+   "date": "2026-12-01T18:00:03.000Z"
+  },
+  {
+   "src": "UnderNews",
+   "title": "Menace quantique : un rapport Keyfactor révèle que les entreprises sont conscientes du risque mais encore loin d’être prêtes",
+   "link": "https://www.undernews.fr/reseau-securite/menace-quantique-un-rapport-keyfactor-revele-que-les-entreprises-sont-conscientes-du-risque-mais-encore-loin-detre-pretes.html",
+   "description": "40 % des RSSI interrogés ne perçoivent pas l’urgence d’engager une transition vers la cryptographie post-quantique (PQC) et ne disposent d’aucun financement dédié. Un constat qui souligne que le manque de mobilisation des dirigeants, l’absence de gouvernance et d’investissement freinent le passage à l’action. Tribune – Keyfactor, spécialiste des infrastructures de confiance à l’ère de […] The post",
+   "date": "2026-12-01T17:47:37.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "Tor Browser : deux failles enchaînées pouvaient révéler votre véritable adresse IP en un clic",
+   "link": "https://www.it-connect.fr/tor-browser-faille-adresse-ip-cve-2026-92027/",
+   "description": "Deux failles enchaînées dans Tor Browser permettaient à un site piégé de révéler votre adresse IP en un seul clic. Voici l'essentiel à retenir. Le post Tor Browser : deux failles enchaînées pouvaient révéler votre véritable adresse IP en un clic a été publié sur IT-Connect .",
+   "date": "2026-12-01T14:40:24.000Z"
+  },
+  {
+   "src": "Le Monde Informatique",
+   "title": "Microsoft Agent Framework : deux versions piégées sur PyPI",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-agent-framework-deux-versions-piegees-sur-pypi",
+   "description": "Deux versions compromises de Microsoft Agent Framework ont été distribuées sur le registre de paquets Python PyPI. Conçues pour dérober des identifiants, elles visaient notamment les environnements cloud et les chaînes d'intégration et de déploiement continus. Microsoft recommande de reconstruire les environnements touchés et de renouveler les identifiants susceptibles d'avoir été exposés.",
+   "date": "2026-12-01T10:39:25.000Z"
+  },
+  {
+   "src": "UnderNews",
+   "title": "Cyberattaques : pourquoi des failles vieilles de 13 ans menacent encore les entreprises",
+   "link": "https://www.undernews.fr/reseau-securite/cyberattaques-pourquoi-des-failles-vieilles-de-13-ans-menacent-encore-les-entreprises.html",
+   "description": "À l’heure où l’intelligence artificielle accélère et sophistique les cyberattaques, les cybercriminels n’ont pas toujours besoin d’innover pour parvenir à leurs fins. Tribune Zscaler – Dans une nouvelle étude, les chercheurs de ThreatLabz, le laboratoire de recherche de Zscaler, révèlent que des vulnérabilités connues depuis plus de dix ans continuent de faire l’objet de tentatives […] The post Cy",
+   "date": "2026-12-01T10:32:14.000Z"
+  },
+  {
+   "src": "UnderNews",
+   "title": "Zimperium alerte sur la montée des attaques mobiles assistées par l’IA, du vol d’identifiants d’entreprise et des fraudes aux paiements",
+   "link": "https://www.undernews.fr/alertes-securite/zimperium-alerte-sur-la-montee-des-attaques-mobiles-assistees-par-lia-du-vol-didentifiants-dentreprise-et-des-fraudes-aux-paiements.html",
+   "description": "zLabs Year in Review 2026 : Ce bilan met en lumière la manière dont les cybercriminels associent l’utilisation de l’IA, le contrôle persistant des appareils et l’exploitation des failles iOS pour cibler les appareils et les applications mobiles. Tribune – Zimperium, spécialiste de la sécurité mobile basée sur l’IA, publie son rapport « zLabs Year […] The post Zimperium alerte sur la montée des att",
+   "date": "2026-12-01T10:28:39.000Z"
+  },
+  {
+   "src": "UnderNews",
+   "title": "Les comptes qui ouvrent tout, et les identifiants déjà en circulation",
+   "link": "https://www.undernews.fr/undernews/les-comptes-qui-ouvrent-tout-et-les-identifiants-deja-en-circulation.html",
+   "description": "L’IA n’invente pas le vol d’identifiants ni le balayage des services exposés, elle les accélère. Le délai entre une faiblesse qui apparaît et une première sonde se réduit. Pour une petite équipe, le sujet n’est pas le label « IA » sur un produit. Ce sont les comptes qui ouvrent tout, et les identifiants déjà […] The post Les comptes qui ouvrent tout, et les identifiants déjà en circulation first a",
+   "date": "2026-12-01T10:25:36.000Z"
+  },
+  {
+   "src": "UnderNews",
+   "title": "Vérification d’identité numérique : ce que l’IA change aux risques de sécurité",
+   "link": "https://www.undernews.fr/authentification-biometrie/verification-didentite-numerique-ce-que-lia-change-aux-risques-de-securite.html",
+   "description": "L’identité numérique est devenue la porte d’entrée de la plupart des services en ligne : ouverture d’un compte bancaire, accès à une démarche administrative, signature d’un contrat. Or les outils d’intelligence artificielle générative abaissent le coût de fabrication de faux visages, de fausses voix et de faux messages crédibles. Voici où en sont les menaces, […] The post Vérification d’identité n",
+   "date": "2026-12-01T10:22:12.000Z"
+  },
+  {
+   "src": "Le Monde Informatique",
+   "title": "Cryptographie post-quantique : Anthropic explore de nouvelles pistes d’attaque avec Claude",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-anthropic-explore-de-nouvelles-pistes-d-attaque-avec-claude",
+   "description": "Après plusieurs jours de spéculations autour d’une possible compromission de RSA-2048, Anthropic a dévoilé, le 30 novembre, quatre travaux de recherche consacrés à la cryptographie sur réseaux euclidiens. Réalisées à l’aide d’un modèle Claude encore inédit, ces découvertes soulèvent des interrogations sur la robustesse à long terme de certains standards post-quantiques, sans remettre en cause la s",
+   "date": "2026-12-01T09:49:16.000Z"
+  },
+  {
+   "src": "01net",
+   "title": "« Un territoire inconfortable et largement nouveau » : Anthropic découvre une faille dans le chiffrement qui doit résister aux ordinateurs quantiques",
+   "link": "https://www.01net.com/actualites/un-territoire-inconfortable-et-largement-nouveau-anthropic-decouvre-une-faille-dans-le-chiffrement-qui-doit-resister-aux-ordinateurs-quantiques.html",
+   "description": "Après plusieurs jours de rumeurs alarmistes, Anthropic a publié quatre études sur la cryptographie. L’entreprise à l'origine de Claude a utilisé l'IA pour trouver une faiblesse théorique dans deux standards post-quantiques. Selon les experts, ces travaux ne compromettent pas les protections utilisées aujourd’hui pour protéger Internet.",
+   "date": "2026-12-01T09:00:41.000Z"
+  },
+  {
+   "src": "Le Monde Informatique",
+   "title": "Anthropic ralentit le développement de ses IA et prépare une annonce sur la cryptographie",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-ralentit-le-developpement-de-ses-ia-et-prepare-une-annonce-sur-la-cryptographie",
+   "description": "Anthropic reporte d'au moins six semaines le préentraînement de son prochain modèle d'intelligence artificielle et instaure un délai de sécurité pour encadrer l'utilisation de ses systèmes les plus avancés dans le développement de leurs successeurs. En parallèle, selon Reuters, le spécialiste de l'IA prépare une annonce concernant la sécurité de la cryptographie post-quantique.",
+   "date": "2026-12-01T07:30:00.000Z"
+  },
+  {
+   "src": "01net",
+   "title": "Cyberattaque au CHU de Bordeaux : les données de patients ont été dérobées, la série noire continue",
+   "link": "https://www.01net.com/actualites/cyberattaque-chu-bordeaux-donnees-patients-derobees-serie-noire-continue.html",
+   "description": "Le CHU de Bordeaux a été victime d'une cyberattaque. Des pirates ont dérobé environ 30 Go de données, dont 2 Go d'informations issues du dossier patient informatisé. L'hôpital ignore encore combien de personnes sont concernées. Une semaine plus tôt, le CHU de la Guadeloupe avait lui aussi été pris pour cible par des cybercriminels.",
+   "date": "2026-12-01T06:03:08.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "React2Keys : une campagne automatisée exploite React2Shell pour voler plus de 50 000 secrets",
+   "link": "https://www.it-connect.fr/react2keys-react2shell-vol-secrets/",
+   "description": "La campagne React2Keys exploite la faille React2Shell dans Next.js : plus de 50 000 clés cloud, d'IA et de bases de données volées. Voici l'essentiel à savoir. Le post React2Keys : une campagne automatisée exploite React2Shell pour voler plus de 50 000 secrets a été publié sur IT-Connect .",
+   "date": "2026-12-01T05:57:43.000Z"
+  },
   {
    "src": "ZATAZ",
    "title": "Grenoble : un accès à un pare-feu Fortinet mis en vente",
@@ -224,25 +315,11 @@
    "date": "2026-11-28T11:11:21.000Z"
   },
   {
-   "src": "01net",
-   "title": "« Une fraude à double victime » : une nouvelle arnaque par mail déferle sur la France",
-   "link": "https://www.01net.com/actualites/une-fraude-a-double-victime-une-nouvelle-arnaque-par-mail-deferle-sur-la-france.html",
-   "description": "Une nouvelle arnaque par mail fait des ravages dans le monde. Intitulée CheckoutSwitch, cette arnaque déferle actuellement sur la France. Pour arriver à leurs fins, les escrocs se font passer pour DHL ou Amazon. Après avoir collecté des petites sommes, ils redirigent l’argent vers de véritables boutiques en ligne pour toucher une commission. C'est pourquoi on parle d'une « fraude à double victime ",
-   "date": "2026-11-28T07:02:03.000Z"
-  },
-  {
    "src": "IT-Connect",
    "title": "VMware ESXi et Proxmox VE : des ransomwares déployés avec des identifiants mal protégés",
    "link": "https://www.it-connect.fr/blacknevas-ransomware-vmware-esxi-vcenter/",
    "description": "BlackNevas et The Gentlemen ont frappé des hyperviseurs VMware ESXi et Proxmox VE avec de simples identifiants volés ou stockés au mauvais endroit. Le post VMware ESXi et Proxmox VE : des ransomwares déployés avec des identifiants mal protégés a été publié sur IT-Connect .",
    "date": "2026-11-27T19:45:50.000Z"
-  },
-  {
-   "src": "01net",
-   "title": "Anthropic a trouvé le moyen de piéger un Claude désobéissant",
-   "link": "https://www.01net.com/actualites/anthropic-a-trouve-le-moyen-de-pieger-un-claude-desobeissant.html",
-   "description": "Anthropic a conçu Siren, un piège destiné à ses propres IA, en cas de problème. L'outil doit venir vérifier si un agent IA, comme Claude, est tenté d’enfreindre ses propres règles quand l'occasion se présente.",
-   "date": "2026-11-27T16:00:19.000Z"
   },
   {
    "src": "Le Monde Informatique",
@@ -252,46 +329,11 @@
    "date": "2026-11-27T15:24:08.000Z"
   },
   {
-   "src": "Le Monde Informatique",
-   "title": "Le Royaume-Uni rejette une pétition réclamant l’interdiction de nouveaux datacenters dédiés à l'IA",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-royaume-uni-rejette-une-petition-reclamant-l-interdiction-de-nouveaux-datacenters-dedies-a-l-ia",
-   "description": "Le gouvernement britannique a déclaré qu’il n’a “aucune intention” d'interdire la construction de nouveaux centres de données destinés à l'IA, malgré une pétition parlementaire dénonçant leur consommation de ressources et leurs conséquences environnementales. Les autorités privilégient un examen au cas par cas des projets, au nom de la souveraineté numérique et du développement de l'économie numér",
-   "date": "2026-11-27T14:50:50.000Z"
-  },
-  {
-   "src": "Le Monde Informatique",
-   "title": "Binance rétablit les retraits après le piratage de 6,3 Md$ de crypto-actifs",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/binance-retablit-les-retraits-apres-le-piratage-de-6-3-md-de-crypto-actifs",
-   "description": "Près d’un mois après le vol de crypto-actifs survenu le 29 octobre, Binance annonce avoir achevé la remise en service des retraits sur sa plateforme. L’exchange avait suspendu cette fonctionnalité pour contenir l’incident et sécuriser ses infrastructures, après la compromission de plusieurs portefeuilles.",
-   "date": "2026-11-27T14:39:12.000Z"
-  },
-  {
    "src": "UnderNews",
    "title": "Intelligence artificielle et épargne : 37 % des Français ont déjà utilisé l’IA pour leurs placements financiers",
    "link": "https://www.undernews.fr/banque-cartes-bancaires/intelligence-artificielle-et-epargne-37-des-francais-ont-deja-utilise-lia-pour-leurs-placements-financiers.html",
    "description": "Ipsos bva réalisé à l’occasion de son partenariat avec Investir Day 2026, une étude consacrée à la place de l’intelligence artificielle dans les pratiques d’épargne et d’investissement des Français. Alors que 37 % d’entre eux ont déjà eu recours à l’IA pour s’informer ou prendre des décisions en matière financière, son adoption soulève encore des […] The post Intelligence artificielle et épargne :",
    "date": "2026-11-27T12:47:21.000Z"
-  },
-  {
-   "src": "UnderNews",
-   "title": "Éducation : les attaques de phishing bondissaient de 208 % à l’approche de la rentrée, selon KnowBe4",
-   "link": "https://www.undernews.fr/reseau-securite/phishing-hoax/education-les-attaques-de-phishing-bondissaient-de-208-a-lapproche-de-la-rentree-selon-knowbe4.html",
-   "description": "Une nouvelle analyse de KnowBe4 Threat Labs révèle comment les cybercriminels exploitent le calendrier universitaire, les préoccupations financières des étudiants et la confiance au sein des établissements d’enseignement pour mener leurs attaques. Tribune – KnowBe4, spécialiste de la sécurité des collaborateurs à l’ère numérique, protégeant à la fois les humains et les agents d’IA, dévoile […] The",
-   "date": "2026-11-27T12:37:52.000Z"
-  },
-  {
-   "src": "01net",
-   "title": "Victime d’une cyberattaque, l’AFP bloque une plateforme pour contrer les pirates",
-   "link": "https://www.01net.com/actualites/victime-dune-cyberattaque-lafp-bloque-une-plateforme-pour-contrer-les-pirates.html",
-   "description": "L’Agence France-Presse a été visée par une cyberattaque. Dos au mur, l'AFP a coupé sa plateforme AFP Forum, utilisée par les médias pour consulter et télécharger ses contenus. Celle-ci est toujours inaccessible.",
-   "date": "2026-11-27T10:11:14.000Z"
-  },
-  {
-   "src": "Le Monde Informatique",
-   "title": "Cybersécurité : les agents IA prennent le contrôle du cloud plus vite que les entreprises ne sécurisent leurs accès",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-les-agents-ia-prennent-le-controle-du-cloud-plus-vite-que-les-entreprises-ne-securisent-leurs-acces",
-   "description": "99 % des entreprises utilisent des agents IA dans leurs chaînes de développement. Mais leur capacité à modifier du codeet à intervenir en production progresse plus vite que les dispositifs de sécurité, selon une étude de Palo Alto Networks.",
-   "date": "2026-11-27T09:56:54.000Z"
   },
   {
    "src": "IT-Connect",
@@ -308,34 +350,6 @@
    "date": "2026-11-27T07:52:44.000Z"
   },
   {
-   "src": "UnderNews",
-   "title": "Black Friday sous alerte : Kaspersky détecte 3 fois plus d’attaques de phishing ciblant les acheteurs en ligne sur un an",
-   "link": "https://www.undernews.fr/reseau-securite/phishing-hoax/black-friday-sous-alerte-kaspersky-detecte-3-fois-plus-dattaques-de-phishing-ciblant-les-acheteurs-en-ligne-sur-un-an.html",
-   "description": "Kaspersky a bloqué plus de 19 millions d’attaques de phishing visant les acheteurs en ligne ainsi que les utilisateurs de services bancaires au cours des dix premiers mois de 2026, soit près du triple par rapport à l’année précédente. Cette année encore, les hackers ont multiplié les fausses bonnes affaires, les spams et les logiciels […] The post Black Friday sous alerte : Kaspersky détecte 3 foi",
-   "date": "2026-11-26T17:29:43.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "Jusqu’à 50 navires piratés via des failles FortiGate : l’Iran soupçonné par les États-Unis",
-   "link": "https://www.it-connect.fr/navires-pirates-iran-fortigate/",
-   "description": "Pétroliers, méthanier : jusqu'à 50 navires auraient subi une cyberattaque via des pare-feu FortiGate non patchés. Washington soupçonne l'Iran. Le post Jusqu’à 50 navires piratés via des failles FortiGate : l’Iran soupçonné par les États-Unis a été publié sur IT-Connect .",
-   "date": "2026-11-26T16:14:00.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "La FIFA confirme une cyberattaque : le Handsome Boy Hacking Club revendique le vol de données",
-   "link": "https://www.it-connect.fr/fifa-cyberattaque-handsome-boy-hacking-club-fuite-donnees/",
-   "description": "La FIFA confirme un vol de données personnelles et professionnelles, revendiqué par le Handsome Boy Hacking Club : voici ce que l'on sait. Le post La FIFA confirme une cyberattaque : le Handsome Boy Hacking Club revendique le vol de données a été publié sur IT-Connect .",
-   "date": "2026-11-26T15:22:58.000Z"
-  },
-  {
-   "src": "UnderNews",
-   "title": "Le détournement d’ARTEX pour pirater la Commission Européenne ou la CIA, illustre la montée en puissance de l’IA agentique offensive",
-   "link": "https://www.undernews.fr/hacking-hacktivisme/le-detournement-dartex-pour-pirater-la-commission-europeenne-ou-la-cia-illustre-la-montee-en-puissance-de-lia-agentique-offensive.html",
-   "description": "Selon des rapports publiés en novembre 2026 par le FBI, Microsoft, CrowdStrike ou encore Google Threat Intelligence, ARTEX l’outil de pentest automatisé open source, piloté par l’IA, a été détourné par plusieurs groupes de cybercriminels et groupes d’espionnage pour mener des intrusions à grande échelle, notamment dans des systèmes de grandes institutions telles que la […] The post Le détournement",
-   "date": "2026-11-25T14:18:08.000Z"
-  },
-  {
    "src": "ZATAZ",
    "title": "Skimming en Alsace, des cartes bancaires piégées à la pompe",
    "link": "https://www.zataz.com/skimming-en-alsace-des-cartes-bancaires-piegees-a-la-pompe/",
@@ -350,25 +364,11 @@
    "date": "2026-11-25T10:46:52.000Z"
   },
   {
-   "src": "UnderNews",
-   "title": "Cybersécurité 2027 : l’IA, la cryptographie post-quantique et l’automatisation de la confiance numérique au cœur des priorités des entreprises",
-   "link": "https://www.undernews.fr/reseau-securite/cybersecurite-2027-lia-la-cryptographie-post-quantique-et-lautomatisation-de-la-confiance-numerique-au-coeur-des-priorites-des-entreprises.html",
-   "description": "Entre montée en puissance de l’IA, transition post-quantique et automatisation de la gestion des certificats, Keyfactor, leader des infrastructures de confiance à l’ère de l’IA et de l’informatique quantique, identifie les grandes tendances qui redéfiniront la cybersécurité des entreprises en 2027. Chris Hickman, Chief Security Officer, et Ellen Boehm, SVP Strategy & AI Innovation, livrent […] The",
-   "date": "2026-11-25T10:39:38.000Z"
-  },
-  {
    "src": "ZATAZ",
    "title": "CHU de Bordeaux et SIG Sauer ciblés par ScarlettGroup",
    "link": "https://www.zataz.com/chu-de-bordeaux-et-sig-sauer-cibles-par-scarlettgroup/",
    "description": "Le CHU de Bordeaux confirme une intrusion. ScarlettGroup menace de publier des données et revendique aussi SIG Sauer.",
    "date": "2026-11-25T07:40:26.000Z"
-  },
-  {
-   "src": "CERT-FR (ANSSI)",
-   "title": "Recommandations de sécurisation des liaisons inter-sites (25 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/dur/CERTFR-2026-DUR-001/",
-   "description": "Objet : Recommandations de sécurisation des liaisons inter-sites, à destination des clients de ces offres. Annexe : Liens et références Depuis plusieurs années, l’Agence nationale de la sécurité des systèmes d'information (ANSSI) a constaté de multiples compromissions de réseaux de...",
-   "date": "2026-11-25T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
@@ -392,46 +392,39 @@
    "date": "2026-11-25T00:00:00.000Z"
   },
   {
-   "src": "UnderNews",
-   "title": "Le non-respect des normes de sécurité informatique entraîne la perte de contrats pour 1/4 des PME françaises",
-   "link": "https://www.undernews.fr/reseau-securite/le-non-respect-des-normes-de-securite-informatique-entraine-la-perte-de-contrats-pour-1-4-des-pme-francaises.html",
-   "description": "Une nouvelle étude Kaspersky révèle que la cybersécurité devient un impératif commercial pour les PME. Par ailleurs, 62% des entreprises françaises intégrées à une chaîne d’approvisionnement ne satisfont pas à l’ensemble des normes de sécurité informatique fixées par leurs partenaires. Ce défaut de conformité entraîne, pour la grande majorité d’entre elles, de lourdes conséquences : […] The post L",
-   "date": "2026-11-24T14:16:37.000Z"
+   "src": "CERT-FR (ANSSI)",
+   "title": "Vulnérabilité dans les produits Schneider Electric (25 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1618/",
+   "description": "Une vulnérabilité a été découverte dans les produits Schneider Electric. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+   "date": "2026-11-25T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans Postfix (24 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1610/",
-   "description": "De multiples vulnérabilités ont été découvertes dans Postfix. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à la confidentialité des données.",
-   "date": "2026-11-24T00:00:00.000Z"
+   "title": "Multiples vulnérabilités dans Symfony (25 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1619/",
+   "description": "De multiples vulnérabilités ont été découvertes dans Symfony. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
+   "date": "2026-11-25T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans les produits Elastic (24 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1614/",
-   "description": "De multiples vulnérabilités ont été découvertes dans les produits Elastic. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-   "date": "2026-11-24T00:00:00.000Z"
+   "title": "Vulnérabilité dans Palo Alto Networks PAN-OS (25 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1621/",
+   "description": "Une vulnérabilité a été découverte dans Palo Alto Networks PAN-OS. Elle permet à un attaquant de provoquer une élévation de privilèges. Palo Alto Networks indique que la vulnérabilité CVE-2026-43600 est activement exploitée.",
+   "date": "2026-11-25T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans OpenSSL (24 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1613/",
-   "description": "De multiples vulnérabilités ont été découvertes dans OpenSSL. Elles permettent à un attaquant de provoquer un déni de service à distance.",
-   "date": "2026-11-24T00:00:00.000Z"
+   "title": "Multiples vulnérabilités dans Tenable Enclave Security (25 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1615/",
+   "description": "De multiples vulnérabilités ont été découvertes dans Tenable Enclave Security. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+   "date": "2026-11-25T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Vulnérabilité dans les produits F5 (24 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1612/",
-   "description": "Une vulnérabilité a été découverte dans les produits F5. Elle permet à un attaquant de provoquer un déni de service à distance.",
-   "date": "2026-11-24T00:00:00.000Z"
-  },
-  {
-   "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans Traefik (24 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1611/",
-   "description": "De multiples vulnérabilités ont été découvertes dans Traefik. Elle permet à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
-   "date": "2026-11-24T00:00:00.000Z"
+   "title": "Vulnérabilité dans Laravel (25 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
+   "description": "Une vulnérabilité a été découverte dans Laravel. Elle permet à un attaquant de provoquer un déni de service à distance.",
+   "date": "2026-11-25T00:00:00.000Z"
   },
   {
    "src": "ZATAZ",
@@ -446,6 +439,13 @@
    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1547/",
    "description": "De multiples vulnérabilités ont été découvertes dans Mitel MiCollab. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
    "date": "2026-11-17T00:00:00.000Z"
+  },
+  {
+   "src": "CERT-FR (ANSSI)",
+   "title": "Incident de sécurité ciblant les contrôleurs à distance des installations de réfrigération (12 octobre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-012/",
+   "description": "Le CERT-FR a connaissance de nombreuses compromissions des controleurs à distance d'installation de réfrigération Danfoss série AK-SM, AK-SC ainsi que Copeland xweb et Dixell xweb. De manière générale l'exposition d'une interface de gestion sur Internet est contraire aux bonnes pratiques.",
+   "date": "2026-10-12T00:00:00.000Z"
   }
  ]
 }
