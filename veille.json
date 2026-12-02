@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T01:25:35.440Z",
+ "updated": "2026-12-02T23:56:40.907Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -27,6 +27,125 @@
   }
  ],
  "items": [
+  {
+   "src": "ZATAZ",
+   "title": "Mattel visé par une revendication de cyberextorsion",
+   "link": "https://www.zataz.com/mattel-vise-par-une-revendication-de-cyberextorsion/",
+   "description": "n0n revendique des données de 29 salariés de Mattel. ZATAZ retrace les annonces et analyse 317 victimes de cyberextorsion.",
+   "date": "2026-12-02T21:23:06.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "BDL, la vitrine d’extorsion de Silent Ransom Group",
+   "link": "https://www.zataz.com/bld-la-vitrine-dextorsion-de-silent-ransom-group/",
+   "description": "Un site diffuse des centaines de fuites de données de Silent Ransom Group. ZATAZ décrypte 142 victimes et le calcul des 85 milliards d’euros de revenus.",
+   "date": "2026-12-02T20:43:11.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "Shadow à l’arrêt depuis dimanche : une attaque attribuée à des agents IA visait ses GPU",
+   "link": "https://www.it-connect.fr/shadow-pc-cyberattaque-agents-ia/",
+   "description": "Shadow a coupé ses services après une cyberattaque visant ses GPU, attribuée à des agents IA. Données, retour du service : voici ce que l'on sait. Le post Shadow à l’arrêt depuis dimanche : une attaque attribuée à des agents IA visait ses GPU a été publié sur IT-Connect .",
+   "date": "2026-12-02T20:27:58.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Paramount : des pirates pakistanais revendiquent un vol de données",
+   "link": "https://www.zataz.com/paramount-des-pirates-pakistanais-revendiquent-un-vol-de-donnees/",
+   "description": "Des pirates pakistanais revendiquent le vol de 20 Go de données de Paramount et ciblent des entreprises françaises.",
+   "date": "2026-12-02T17:58:25.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Supermarchés : les pirates s’entraînent sur les frigos ?",
+   "link": "https://www.zataz.com/supermarches-les-pirates-sentrainent-sur-les-frigos/",
+   "description": "Des pirates communiquent sur des équipements connectés des supermarchés. Faut-il craindre de nouveaux sabotages ?",
+   "date": "2026-12-02T17:48:38.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "NoName : débranchés de Telegram, les pirates rebondissent",
+   "link": "https://www.zataz.com/noname-debranches-de-telegram-les-pirates-rebondissent/",
+   "description": "NoName perd ses canaux Telegram, réactive ses communications et accélère sa migration vers des réseaux décentralisés.",
+   "date": "2026-12-02T17:21:55.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Loyer de décembre, le piège du faux RIB",
+   "link": "https://www.zataz.com/loyer-de-decembre-le-piege-du-faux-rib/",
+   "description": "Un faux service comptable redirige des locataires et transmet un RIB pirate pour détourner leur loyer.",
+   "date": "2026-12-02T17:00:31.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Iran : le Basij mise sur l’IA pour cartographier les quartiers",
+   "link": "https://www.zataz.com/iran-le-basij-mise-sur-lia-pour-cartographier-les-quartiers/",
+   "description": "En Iran, le Basij mise sur l’IA et les mosquées pour organiser l’aide locale. Qui pourra consulter les données ?",
+   "date": "2026-12-02T16:35:10.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "À Lyon, un faux prêtre créé par IA suscite des confidences",
+   "link": "https://www.zataz.com/a-lyon-un-faux-pretre-cree-par-ia-suscite-des-confidences/",
+   "description": "À Lyon, un faux prêtre généré par IA affirme avoir veillé 4 000 mourants. Sa vidéo virale suscite de vraies confidences.",
+   "date": "2026-12-02T16:17:41.000Z"
+  },
+  {
+   "src": "01net",
+   "title": "Une nouvelle banque française a été piratée : des données ont été volées lors d’une cyberattaque",
+   "link": "https://www.01net.com/actualites/une-nouvelle-banque-francaise-a-ete-piratee-des-donnees-ont-ete-volees-ors-dune-cyberattaque.html",
+   "description": "La BRED Banque Populaire confirme avoir été victime d’une cyberattaque. Par précaution, la banque a suspendu l’accès à ses services en ligne et bloqué certaines opérations.",
+   "date": "2026-12-02T15:45:41.000Z"
+  },
+  {
+   "src": "01net",
+   "title": "Pourquoi les banques centrales redoutent « une panne de 24 heures » des moyens de paiement",
+   "link": "https://www.01net.com/actualites/panne-geante-paiements-carte-ia-donne-sueurs-froides-banques-centrales.html",
+   "description": "Plus de 70 % des banques centrales jugent qu’une panne de 24 heures des paiements risque de nuire gravement à leur stabilité financière. En parallèle, la Banque centrale d’Australie, la Banque centrale européenne et la Banque d’Angleterre alertent sur le risque de cyberattaques animées par l'IA.",
+   "date": "2026-12-02T13:20:24.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "USB2Shell (CVE-2026-98232) : une clé USB piégée suffit pour devenir root sur Linux",
+   "link": "https://www.it-connect.fr/usb2shell-cve-2026-98232-faille-noyau-linux-usb-root/",
+   "description": "USB2Shell (CVE-2026-98232) : une faille du noyau Linux 6.5+ permet à un périphérique USB piégé d'obtenir un accès root, même sur une machine verrouillée. Le post USB2Shell (CVE-2026-98232) : une clé USB piégée suffit pour devenir root sur Linux a été publié sur IT-Connect .",
+   "date": "2026-12-02T12:26:47.000Z"
+  },
+  {
+   "src": "UnderNews",
+   "title": "Phishing : derrière 3 000 noms de domaine, une même infrastructure cybercriminelle",
+   "link": "https://www.undernews.fr/reseau-securite/phishing-hoax/phishing-derriere-3-000-noms-de-domaine-une-meme-infrastructure-cybercriminelle.html",
+   "description": "Une invitation à un événement, un document à signer, une vérification de sécurité… Autant d’interactions numériques devenues banales, derrière lesquelles peut se dissimuler une même infrastructure cybercriminelle. Tribune – Les chercheurs d’Infoblox Threat Intel révèlent que six campagnes d’attaques, jusqu’alors considérées comme indépendantes, reposent en réalité sur un même kit associé à plus de",
+   "date": "2026-12-02T11:18:16.000Z"
+  },
+  {
+   "src": "UnderNews",
+   "title": "IA en entreprise : Maîtriser les usages et sécuriser les agents IA",
+   "link": "https://www.undernews.fr/reseau-securite/ia-en-entreprise-maitriser-les-usages-et-securiser-les-agents-ia.html",
+   "description": "L’intelligence artificielle se développe dans les entreprises : assistants conversationnels, modèles génératifs et agents interagissant avec les applications métier offrent des gains de productivité, mais soulèvent des enjeux de gouvernance, de protection des données et de cybersécurité. Outils IA en entreprise : qui contrôle vraiment vos dépendances, vos données et vos risques L’IA s’ajoute aux [",
+   "date": "2026-12-02T11:09:28.000Z"
+  },
+  {
+   "src": "UnderNews",
+   "title": "Quand l’IA agit plus vite que l’humain : comment éviter le pire en 2027 ?",
+   "link": "https://www.undernews.fr/reseau-securite/quand-lia-agit-plus-vite-que-lhumain-comment-eviter-le-pire-en-2027.html",
+   "description": "À l’approche de 2027, Greg Qualls, Senior Director chez Upsun (la plateforme française de cloud applicative, anciennement Platform.sh), anticipe un changement de paradigme en matière de cybersécurité : la supervision humaine ne suffira plus et les entreprises devront repenser leur architecture technologique pour intégrer des garde-fous dès sa conception. Tribune par Greg Qualls, Senior […] The pos",
+   "date": "2026-12-02T10:02:15.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "Fuite de données ARTE : 577 000 adresses e-mail exposées, vérifiez si vous êtes concerné",
+   "link": "https://www.it-connect.fr/arte-fuite-donnees-educarte-have-i-been-pwned/",
+   "description": "Près de 577 000 adresses e-mail d'Educ'ARTE, ARTE VOD et de la Médiathèque Numérique figurent désormais dans Have I Been Pwned. Voici ce que l'on sait. Le post Fuite de données ARTE : 577 000 adresses e-mail exposées, vérifiez si vous êtes concerné a été publié sur IT-Connect .",
+   "date": "2026-12-02T08:54:00.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "NFS2ROOT (CVE-2026-99362) : cette faille du noyau Linux vieille de 12 ans offre un accès root à distance",
+   "link": "https://www.it-connect.fr/nfs2root-cve-2026-99362-faille-noyau-linux-root-distance/",
+   "description": "NFS2ROOT (CVE-2026-99362) : une faille dans le serveur NFS du noyau Linux permet de devenir root à distance, sans authentification. Voici ce qu'il faut savoir. Le post NFS2ROOT (CVE-2026-99362) : cette faille du noyau Linux vieille de 12 ans offre un accès root à distance a été publié sur IT-Connect .",
+   "date": "2026-12-02T06:38:39.000Z"
+  },
   {
    "src": "01net",
    "title": "Le Canada piraté : les cyberattaques IA frappent désormais les gouvernements",
@@ -133,34 +252,6 @@
    "date": "2026-11-30T19:07:09.000Z"
   },
   {
-   "src": "ZATAZ",
-   "title": "CHU de Bordeaux : le pirate diffuse les données volées",
-   "link": "https://www.zataz.com/chu-de-bordeaux-le-pirate-diffuse-les-donnees-volees/",
-   "description": "ScarlettGroup annonce la divulgation des données dérobées au CHU de Bordeaux. Le pirate revendique près de quatre millions de fiches patients et conteste le bilan officiel. La cyberattaque contre le Centre hospitalier universitaire de Bordeaux prend une nouvelle dimension ce 30 novembre 2026. Alors que l’établissement confirme l’exfiltration de 30 Go de données administratives et […]",
-   "date": "2026-11-30T18:39:56.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Cyberattaque à la DSAC, fuite de données de paiement",
-   "link": "https://www.zataz.com/cyberattaque-a-la-dsac-fuite-de-donnees-de-paiement/",
-   "description": "Cyberattaque du portail DSAC en novembre 2026. Des données d’usagers, de commandes et de cartes partielles ont fuité.",
-   "date": "2026-11-30T18:20:08.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Alabama, le portail des retraites coupé par précaution",
-   "link": "https://www.zataz.com/alabama-le-portail-des-retraites-coupe-par-precaution/",
-   "description": "Après une tentative de cyberattaque, le régime de retraite suspend son portail et alerte ses affiliés.",
-   "date": "2026-11-30T18:00:12.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Identité numérique : l’atelier ZATAZ avec 3 600 élèves",
-   "link": "https://www.zataz.com/identite-numerique-latelier-zataz-avec-3-600-eleves/",
-   "description": "Un cadeau dans un jeu vidéo, une vidéo virale, un compte piraté. Avec plus de 3 600 élèves, ZATAZ a travaillé sur les décisions qui changent la suite. Du 14 septembre au 27 novembre 2026, j’ai rencontré un peu plus de 3 600 élèves de 11 à 17 ans dans plusieurs dizaines de collèges et […]",
-   "date": "2026-11-30T17:39:36.000Z"
-  },
-  {
    "src": "Le Monde Informatique",
    "title": "Meta simplifie le signalement de contenus illégaux pour échapper à une sanction européenne",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/meta-simplifie-le-signalement-de-contenus-illegaux-pour-echapper-a-une-sanction-europeenne",
@@ -196,13 +287,6 @@
    "date": "2026-11-30T13:44:49.000Z"
   },
   {
-   "src": "UnderNews",
-   "title": "Kaspersky met en garde contre sept risques liés à la supply chain pour 2027",
-   "link": "https://www.undernews.fr/reseau-securite/kaspersky-met-en-garde-contre-sept-risques-lies-a-la-supply-chain-pour-2027.html",
-   "description": "Selon les dernières prévisions de Kaspersky, les composants open source, les pipelines de compilation, les modèles d’IA et les agents d’IA constitueront les principaux vecteurs attaques contre la supply chain en 2027. Publiées dans le cadre du Kaspersky Security Bulletin annuel, ces prévisions identifient également le vol d’identifiants et le cyberespionnage comme les principales motivations […] T",
-   "date": "2026-11-30T13:33:58.000Z"
-  },
-  {
    "src": "01net",
    "title": "Des sites risquent de ne plus fonctionner sur iPhone et Mac dès aujourd’hui",
    "link": "https://www.01net.com/actualites/des-sites-risquent-de-ne-plus-fonctionner-sur-iphone-et-mac-des-aujourdhui.html",
@@ -215,13 +299,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/identite-numerique-docaposte-lance-wallet-ready",
    "description": "Disponible dès maintenant, cette plateforme permet de vérifier et d'émettre des attestations certifiées, en prévision de l'entrée en vigueur des nouvelles obligations européennes à partir de décembre 2026.",
    "date": "2026-11-30T12:52:19.000Z"
-  },
-  {
-   "src": "UnderNews",
-   "title": "Comment l’IA va transformer le quotidien des juristes d’entreprise en 2027 ?",
-   "link": "https://www.undernews.fr/lois-justice/comment-lia-va-transformer-le-quotidien-des-juristes-dentreprise-en-2027.html",
-   "description": "L’intelligence artificielle occupe déjà une place croissante dans les directions juridiques. D’ici 2027, son rôle devrait s’affirmer davantage, non pas comme un substitut à l’expertise humaine, mais comme un outil d’assistance capable d’automatiser certaines tâches répétitives et d’accélérer le traitement de l’information. Pour les juristes d’entreprise, cette évolution pourrait modifier en profon",
-   "date": "2026-11-30T10:01:52.000Z"
   },
   {
    "src": "01net",
@@ -287,39 +364,11 @@
    "date": "2026-11-30T06:02:58.000Z"
   },
   {
-   "src": "IT-Connect",
-   "title": "Azure API Management : une faille exploitée a exposé des secrets, Have I Been Pwned est concerné !",
-   "link": "https://www.it-connect.fr/azure-api-management-classic-faille-secrets-hibp/",
-   "description": "Une faille exploitée dans Azure API Management Classic a exposé des secrets, et Have I Been Pwned prévient ses abonnés. Voici ce qu'il faut savoir. Le post Azure API Management : une faille exploitée a exposé des secrets, Have I Been Pwned est concerné ! a été publié sur IT-Connect .",
-   "date": "2026-11-29T13:15:25.000Z"
-  },
-  {
    "src": "01net",
    "title": "Firefox consacre un quart de ses efforts aux failles, sept mois après les 271 trouvées par Mythos",
    "link": "https://www.01net.com/actualites/firefox-consacre-un-quart-de-ses-efforts-aux-failles-sept-mois-apres-les-271-trouvees-par-mythos.html",
    "description": "Les modèles d'Anthropic et d'OpenAI déterrent les failles de Firefox par centaines. Résultat, la chasse aux bugs dévore une part record du temps de ses développeurs, et le patron du navigateur s'en félicite.",
    "date": "2026-11-29T13:06:51.000Z"
-  },
-  {
-   "src": "01net",
-   "title": "« Compromis avant même d’être branché » : le botnet BADBOX est de retour, plus redoutable que jamais",
-   "link": "https://www.01net.com/actualites/compromis-avant-meme-detre-branche-le-botnet-badbox-est-de-retour-plus-redoutable-que-jamais.html",
-   "description": "Le botnet BADBOX est à nouveau de retour en force. La troisième version du botnet a infecté des millions de box TV Android à prix cassé pour diffuser des publicités invisibles. Il s’agit de la plus grande fraude publicitaire jamais révélée, estiment des chercheurs en cybersécurité.",
-   "date": "2026-11-29T07:05:55.000Z"
-  },
-  {
-   "src": "01net",
-   "title": "Fuite géante de 2 milliards de mots de passe : le chercheur alerte les Français, « une cible plus rentable » pour les pirates",
-   "link": "https://www.01net.com/actualites/fuite-geante-de-2-milliards-de-mots-de-passe-le-chercheur-alerte-les-francais-une-cible-plus-rentable-pour-les-pirates.html",
-   "description": "Jeremiah Fowler, le chercheur qui a découvert une base de 2 milliards de mots de passe volés, met en garde les Français. Interrogé par 01net, il assure que la France fait partie des pays qui intéressent le plus les pirates qui ont volé des milliards de données.",
-   "date": "2026-11-28T11:11:21.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "VMware ESXi et Proxmox VE : des ransomwares déployés avec des identifiants mal protégés",
-   "link": "https://www.it-connect.fr/blacknevas-ransomware-vmware-esxi-vcenter/",
-   "description": "BlackNevas et The Gentlemen ont frappé des hyperviseurs VMware ESXi et Proxmox VE avec de simples identifiants volés ou stockés au mauvais endroit. Le post VMware ESXi et Proxmox VE : des ransomwares déployés avec des identifiants mal protégés a été publié sur IT-Connect .",
-   "date": "2026-11-27T19:45:50.000Z"
   },
   {
    "src": "Le Monde Informatique",
@@ -329,60 +378,60 @@
    "date": "2026-11-27T15:24:08.000Z"
   },
   {
-   "src": "UnderNews",
-   "title": "Intelligence artificielle et épargne : 37 % des Français ont déjà utilisé l’IA pour leurs placements financiers",
-   "link": "https://www.undernews.fr/banque-cartes-bancaires/intelligence-artificielle-et-epargne-37-des-francais-ont-deja-utilise-lia-pour-leurs-placements-financiers.html",
-   "description": "Ipsos bva réalisé à l’occasion de son partenariat avec Investir Day 2026, une étude consacrée à la place de l’intelligence artificielle dans les pratiques d’épargne et d’investissement des Français. Alors que 37 % d’entre eux ont déjà eu recours à l’IA pour s’informer ou prendre des décisions en matière financière, son adoption soulève encore des […] The post Intelligence artificielle et épargne :",
-   "date": "2026-11-27T12:47:21.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "Danfoss, Mitel MiCollab, Juniper, Xen Orchestra : la CISA alerte sur 10 failles exploitées",
-   "link": "https://www.it-connect.fr/danfoss-mitel-juniper-xen-orchestra-10-failles-exploitees-cisa/",
-   "description": "La CISA a ajouté 10 failles exploitées à son catalogue KEV : contrôleurs Danfoss, Mitel MiCollab, Juniper et Xen Orchestra. Voici les failles en question. Le post Danfoss, Mitel MiCollab, Juniper, Xen Orchestra : la CISA alerte sur 10 failles exploitées a été publié sur IT-Connect .",
-   "date": "2026-11-27T09:36:00.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "Drupal : après Fail2Install, une nouvelle faille critique déjà exploitée (CVE-2026-136716)",
-   "link": "https://www.it-connect.fr/drupal-fail2install-cve-2026-136716-faille-exploitee/",
-   "description": "Une semaine après Fail2Install, Drupal a corrigé la CVE-2026-136716, une faille critique de son installeur déjà exploitée. Voici ce qu'il faut savoir. Le post Drupal : après Fail2Install, une nouvelle faille critique déjà exploitée (CVE-2026-136716) a été publié sur IT-Connect .",
-   "date": "2026-11-27T07:52:44.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Skimming en Alsace, des cartes bancaires piégées à la pompe",
-   "link": "https://www.zataz.com/skimming-en-alsace-des-cartes-bancaires-piegees-a-la-pompe/",
-   "description": "Skimming ? En Alsace, des retraits de 500 à 1 000 euros après un plein alertent les gendarmes. Comment réagir face à la fraude.",
-   "date": "2026-11-25T11:40:44.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Faux jeu Ducros sur TikTok, le piège du coffret de Noël",
-   "link": "https://www.zataz.com/faux-jeu-ducros-sur-tiktok-le-piege-du-coffret-de-noel/",
-   "description": "ZATAZ retrace le faux jeu Ducros sur TikTok, du coffret d’épices de Noël au formulaire de carte bancaire.",
-   "date": "2026-11-25T10:46:52.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "CHU de Bordeaux et SIG Sauer ciblés par ScarlettGroup",
-   "link": "https://www.zataz.com/chu-de-bordeaux-et-sig-sauer-cibles-par-scarlettgroup/",
-   "description": "Le CHU de Bordeaux confirme une intrusion. ScarlettGroup menace de publier des données et revendique aussi SIG Sauer.",
-   "date": "2026-11-25T07:40:26.000Z"
+   "src": "CERT-FR (ANSSI)",
+   "title": "Multiples vulnérabilités dans Xen (27 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1631/",
+   "description": "De multiples vulnérabilités ont été découvertes dans Xen. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à la confidentialité des données.",
+   "date": "2026-11-27T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans les produits Mozilla (25 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1616/",
-   "description": "De multiples vulnérabilités ont été découvertes dans les produits Mozilla. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une élévation de privilèges et une atteinte à la confidentialité des données.",
-   "date": "2026-11-25T00:00:00.000Z"
+   "title": "Vulnérabilité dans Drupal (26 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1623/",
+   "description": "Une vulnérabilité a été découverte dans Drupal. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité. Drupal indique que la vulnérabilité CVE-2026-136716 est activement exploitée.",
+   "date": "2026-11-26T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Vulnérabilité dans Microsoft Office (25 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1620/",
-   "description": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-   "date": "2026-11-25T00:00:00.000Z"
+   "title": "Multiples vulnérabilités dans les produits Tenable (26 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1625/",
+   "description": "De multiples vulnérabilités ont été découvertes dans les produits Tenable. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une injection SQL (SQLi) et un contournement de la politique de sécurité.",
+   "date": "2026-11-26T00:00:00.000Z"
+  },
+  {
+   "src": "CERT-FR (ANSSI)",
+   "title": "Multiples vulnérabilités dans les produits NetApp (26 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1626/",
+   "description": "De multiples vulnérabilités ont été découvertes dans les produits NetApp. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+   "date": "2026-11-26T00:00:00.000Z"
+  },
+  {
+   "src": "CERT-FR (ANSSI)",
+   "title": "Vulnérabilité dans Mattermost Server (26 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1627/",
+   "description": "Une vulnérabilité a été découverte dans Mattermost Server. Elle permet à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+   "date": "2026-11-26T00:00:00.000Z"
+  },
+  {
+   "src": "CERT-FR (ANSSI)",
+   "title": "Multiples vulnérabilités dans GitLab (26 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1624/",
+   "description": "De multiples vulnérabilités ont été découvertes dans GitLab. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
+   "date": "2026-11-26T00:00:00.000Z"
+  },
+  {
+   "src": "CERT-FR (ANSSI)",
+   "title": "Multiples vulnérabilités dans les produits Veeam (26 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1629/",
+   "description": "De multiples vulnérabilités ont été découvertes dans les produits Veeam. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance. L'éditeur fournit également une mesure de contournement provisoire.",
+   "date": "2026-11-26T00:00:00.000Z"
+  },
+  {
+   "src": "CERT-FR (ANSSI)",
+   "title": "Multiples vulnérabilités dans HPE Aruba Networking Airwave (26 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1628/",
+   "description": "De multiples vulnérabilités ont été découvertes dans HPE Aruba Networking Airwave. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+   "date": "2026-11-26T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
@@ -390,55 +439,6 @@
    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/",
    "description": "De multiples vulnérabilités ont été découvertes dans les produits VMware. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
    "date": "2026-11-25T00:00:00.000Z"
-  },
-  {
-   "src": "CERT-FR (ANSSI)",
-   "title": "Vulnérabilité dans les produits Schneider Electric (25 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1618/",
-   "description": "Une vulnérabilité a été découverte dans les produits Schneider Electric. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
-   "date": "2026-11-25T00:00:00.000Z"
-  },
-  {
-   "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans Symfony (25 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1619/",
-   "description": "De multiples vulnérabilités ont été découvertes dans Symfony. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
-   "date": "2026-11-25T00:00:00.000Z"
-  },
-  {
-   "src": "CERT-FR (ANSSI)",
-   "title": "Vulnérabilité dans Palo Alto Networks PAN-OS (25 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1621/",
-   "description": "Une vulnérabilité a été découverte dans Palo Alto Networks PAN-OS. Elle permet à un attaquant de provoquer une élévation de privilèges. Palo Alto Networks indique que la vulnérabilité CVE-2026-43600 est activement exploitée.",
-   "date": "2026-11-25T00:00:00.000Z"
-  },
-  {
-   "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans Tenable Enclave Security (25 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1615/",
-   "description": "De multiples vulnérabilités ont été découvertes dans Tenable Enclave Security. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-   "date": "2026-11-25T00:00:00.000Z"
-  },
-  {
-   "src": "CERT-FR (ANSSI)",
-   "title": "Vulnérabilité dans Laravel (25 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
-   "description": "Une vulnérabilité a été découverte dans Laravel. Elle permet à un attaquant de provoquer un déni de service à distance.",
-   "date": "2026-11-25T00:00:00.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Courtiers en or piratés, dix personnes mises en examen",
-   "link": "https://www.zataz.com/courtiers-en-or-pirates-dix-personnes-mises-en-examen/",
-   "description": "Trois courtiers en métaux précieux piratés, des clients ciblés par de faux policiers et dix personnes mises en examen.",
-   "date": "2026-11-23T12:05:22.000Z"
-  },
-  {
-   "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans Mitel MiCollab (17 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1547/",
-   "description": "De multiples vulnérabilités ont été découvertes dans Mitel MiCollab. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
-   "date": "2026-11-17T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
