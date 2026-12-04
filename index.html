@@ -451,19 +451,16 @@ const DATA = {
   veilleFlux: [
     {nom:"CERT-FR (ANSSI)", url:"https://www.cert.ssi.gouv.fr/feed/"},
     {nom:"IT-Connect", url:"https://www.it-connect.fr/actualites/actu-securite/feed/"},
-    {nom:"Le Monde Informatique", url:"https://www.lemondeinformatique.fr/flux-rss/thematique/securite/rss.xml"},
     {nom:"ZATAZ", url:"https://www.zataz.com/feed/"},
-    {nom:"01net", url:"https://www.01net.com/actualites/securite/feed/"},
-    {nom:"UnderNews", url:"https://www.undernews.fr/feed"},
   ],
   // mots-clés appliqués aux flux généralistes (ceux marqués filtre:true) pour ne garder que la cybersécurité
   veilleMotsCles: ["sécurité","securite","cyber","faille","vulnérabilité","vulnerab","ransomware","rançongiciel","malware","phishing","hameçonnage","attaque","pirat","hack","cve","zero-day","exploit","fuite","breach","patch","backdoor","botnet","ddos","anssi","rgpd"],
-  veilleNb: 9,             // nombre d'articles affichés
+  veilleNb: 6,             // nombre d'articles affichés
 
   veilleSujet: "Cybersécurité",
   veilleIntro: "Les cyberattaques touchent aujourd'hui toutes les entreprises, y compris les plus petites comme Connexus. Je suis l'actualité des failles, des attaques et des bonnes pratiques pour protéger les infrastructures que j'administre.",
-  veilleMethode: "Je centralise des flux RSS francophones spécialisés (CERT-FR, IT-Connect, ZATAZ, 01net…) directement sur ce portfolio, qui se met à jour en temps réel. Je surveille en priorité les alertes de l'ANSSI et les vulnérabilités critiques, puis je résume chaque semaine ce qui concerne les systèmes que j'utilise.",
-  sources: [["FR","CERT-FR · ANSSI"],["IT","IT-Connect"],["LM","Le Monde Informatique"],["ZT","ZATAZ"],["01","01net"],["UN","UnderNews"]],
+  veilleMethode: "Je centralise 3 flux RSS francophones spécialisés en cybersécurité (CERT-FR, IT-Connect, ZATAZ) directement sur ce portfolio, qui se met à jour en temps réel. Je surveille en priorité les alertes de l'ANSSI et les vulnérabilités critiques, puis je résume chaque semaine ce qui concerne les systèmes que j'utilise.",
+  sources: [["FR","CERT-FR · ANSSI"],["IT","IT-Connect"],["ZT","ZATAZ"]],
   articles: [
     {date:"Oct. 2026", source:"Source", titre:"Titre de l'article 1", desc:"Résumé en 2 lignes de ce que dit l'article et de ce que tu en retiens.", lien:""},
     {date:"Sept. 2026", source:"Source", titre:"Titre de l'article 2", desc:"Résumé en 2 lignes de ce que dit l'article et de ce que tu en retiens.", lien:""},
