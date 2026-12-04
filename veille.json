@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:32:26.227Z",
+ "updated": "2026-12-04T13:30:00.255Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -10,43 +10,38 @@
    "ok": true
   },
   {
-   "nom": "Le Monde Informatique",
-   "ok": true
-  },
-  {
    "nom": "ZATAZ",
-   "ok": true
-  },
-  {
-   "nom": "01net",
-   "ok": true
-  },
-  {
-   "nom": "UnderNews",
    "ok": true
   }
  ],
  "items": [
   {
-   "src": "01net",
-   "title": "Après une cyberattaque, Macompta.fr coupe l’accès à son logiciel de comptabilité et de facturation",
-   "link": "https://www.01net.com/actualites/apres-une-cyberattaque-macompta-fr-coupe-lacces-a-son-logiciel-de-comptabilite-et-de-facturation.html",
-   "description": "Macompta.fr a été victime d’une cyberattaque. L’éditeur français de logiciels de comptabilité, de facturation et de paie a suspendu l’accès à sa plateforme. En parallèle, un pirate affirme avoir dérobé des factures, des IBAN et des pièces d’identité lors de l'intrusion.",
-   "date": "2026-12-03T17:11:02.000Z"
+   "src": "ZATAZ",
+   "title": "Fuite de données : le champagne piraté avant Noël ?",
+   "link": "https://www.zataz.com/fuite-de-donnees-le-champagne-pirate-avant-noel/",
+   "description": "Chimera revendique une fuite de données de Champagne.fr avant Noël. La piste Angel_Batista reste à confirmer.",
+   "date": "2026-12-04T12:45:03.000Z"
   },
   {
-   "src": "Le Monde Informatique",
-   "title": "La NSA et huit géants de la tech pressent les entreprises de passer à la cryptographie post-quantique",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-presse-les-organisations-d-accelerer-leur-migration",
-   "description": "Après la divulgation de découvertes affectant la sécurité de certains systèmes cryptographiques, la NSA appelle à accélérer la transition vers la cryptographie post-quantique. L'agence américaine alerte particulièrement sur les équipements matériels difficiles à mettre à jour et demande aux fournisseurs d'anticiper cette migration.",
-   "date": "2026-12-03T16:52:52.000Z"
+   "src": "ZATAZ",
+   "title": "BlackHatSect0r et DXQRTXX : la Belgique et le Canada dans le viseur",
+   "link": "https://www.zataz.com/blackhatsect0r-et-dxqrtxx-la-belgique-et-le-canada-dans-le-viseur/",
+   "description": "BlackHatSect0r et DXQRTXX : plus d'un million de fiches revendiquées en Belgique et des systèmes industriels ciblés au Canada.",
+   "date": "2026-12-04T12:28:44.000Z"
   },
   {
-   "src": "01net",
-   "title": "Nouvelle cyberattaque en France : le fournisseur des tablettes scolaires piraté, les données des lycéens dérobées",
-   "link": "https://www.01net.com/actualites/cyberattaque-paca-donnees-lyceens-fuite-fournisseur-tablettes-scolaires.html",
-   "description": "La Région Sud va porter plainte après une cyberattaque chez Com Network, le prestataire qui gère les tablettes distribuées aux lycéens. Un pirate affirme en effet détenir les données de 488 000 élèves et enseignants. Le hacker a subtilisé les informations en piratant un logiciel de suivi, mais les tablettes n'ont pas été compromises.",
-   "date": "2026-12-03T16:00:24.000Z"
+   "src": "ZATAZ",
+   "title": "L’UE sanctionne NoName057(16) et la Social Design Agency",
+   "link": "https://www.zataz.com/lue-sanctionne-noname05716-et-la-social-design-agency/",
+   "description": "L’UE sanctionne NoName057(16), la Social Design Agency et 30 personnes pour cyberattaques et ingérences russes.",
+   "date": "2026-12-04T11:50:03.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "CVE-2026-139281 : cette faille du noyau Linux vieille de 21 ans permet de contourner le pare-feu en IPv6",
+   "link": "https://www.it-connect.fr/cve-2026-139281-faille-noyau-linux-netfilter-ipv6/",
+   "description": "CVE-2026-139281 : une faille critique du noyau Linux, vieille de 21 ans, permet de contourner le pare-feu avec des paquets IPv6. Voici ce qu'il faut savoir. Le post CVE-2026-139281 : cette faille du noyau Linux vieille de 21 ans permet de contourner le pare-feu en IPv6 a été publié sur IT-Connect .",
+   "date": "2026-12-04T10:31:45.000Z"
   },
   {
    "src": "IT-Connect",
@@ -56,39 +51,11 @@
    "date": "2026-12-03T15:33:37.000Z"
   },
   {
-   "src": "Le Monde Informatique",
-   "title": "NVIDIA : INC Ransom revendique le vol de 650 Go de données",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-inc-ransom-revendique-le-vol-de-650-go-de-donnees",
-   "description": "Le groupe cybercriminel INC Ransom affirme avoir dérobé près de 650 Go de données appartenant à NVIDIA. Les informations revendiquées concerneraient notamment des documents de conception de puces, des logiciels propriétaires et des projets liés à la plateforme Vera Rubin.",
-   "date": "2026-12-03T13:17:04.000Z"
-  },
-  {
-   "src": "UnderNews",
-   "title": "Agents autonomes, shadow IT, bug bounty : Kaspersky révèle les grandes tendances cyber de 2027",
-   "link": "https://www.undernews.fr/reseau-securite/agents-autonomes-shadow-it-bug-bounty-kaspersky-revele-les-grandes-tendances-cyber-de-2027.html",
-   "description": "Multiplication des attaques orchestrées par des agents autonomes, explosion du code non relu en entreprise, remise en question des programmes de bug bounty : dans le cadre de son Kaspersky Security Bulletin annuel, Kaspersky lève le voile sur les grandes tendances de cybersécurité à surveiller en 2027 et livre ses recommandations stratégiques pour y faire […] The post Agents autonomes, shadow IT, ",
-   "date": "2026-12-03T13:09:50.000Z"
-  },
-  {
-   "src": "01net",
-   "title": "WhatsApp tire la sonnette d’alarme : ces iPhone sont la cible d’une cyberattaque",
-   "link": "https://www.01net.com/actualites/whatsapp-tire-la-sonnette-dalarme-ces-iphone-sont-la-cible-dune-cyberattaque.html",
-   "description": "WhatsApp alerte sur la multiplication des cyberattaques visant les iPhone vulnérables, qui peuvent être compromis sans le moindre clic ni téléchargement. Pour protéger ses utilisateurs, la plateforme de messagerie instantanée va notamment déconnecter les comptes concernés et imposer une mise à jour d’iOS.",
-   "date": "2026-12-03T10:12:48.000Z"
-  },
-  {
    "src": "IT-Connect",
    "title": "Chiffrement : alertée par des labos d’IA, la NSA demande d’accélérer le passage au post-quantique",
    "link": "https://www.it-connect.fr/nsa-post-quantique-ia-decouvertes-chiffrement/",
    "description": "Alertée par des découvertes de labos d'IA sur le chiffrement actuel, la NSA demande d'accélérer le passage au post-quantique. Voici ce qu'il faut savoir. Le post Chiffrement : alertée par des labos d’IA, la NSA demande d’accélérer le passage au post-quantique a été publié sur IT-Connect .",
    "date": "2026-12-03T08:21:51.000Z"
-  },
-  {
-   "src": "01net",
-   "title": "« Dès que possible » : la NSA, Apple, Google et OpenAI lancent un avertissement commun sur le chiffrement d’Internet",
-   "link": "https://www.01net.com/actualites/des-que-possible-nsa-apple-google-et-openai-lancent-avertissement-commun-chiffrement-dinternet.html",
-   "description": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI et Oracle appellent à adopter « dès que possible » un chiffrement capable de résister aux futurs ordinateurs quantiques. En miroir de la NSA, les géants de la technologie redoutent que l'IA accélère la découverte de failles dans les protections qui sécurisent aujourd'hui Internet.",
-   "date": "2026-12-03T08:07:27.000Z"
   },
   {
    "src": "ZATAZ",
@@ -154,60 +121,11 @@
    "date": "2026-12-02T17:00:31.000Z"
   },
   {
-   "src": "ZATAZ",
-   "title": "Iran : le Basij mise sur l’IA pour cartographier les quartiers",
-   "link": "https://www.zataz.com/iran-le-basij-mise-sur-lia-pour-cartographier-les-quartiers/",
-   "description": "En Iran, le Basij mise sur l’IA et les mosquées pour organiser l’aide locale. Qui pourra consulter les données ?",
-   "date": "2026-12-02T16:35:10.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "À Lyon, un faux prêtre créé par IA suscite des confidences",
-   "link": "https://www.zataz.com/a-lyon-un-faux-pretre-cree-par-ia-suscite-des-confidences/",
-   "description": "À Lyon, un faux prêtre généré par IA affirme avoir veillé 4 000 mourants. Sa vidéo virale suscite de vraies confidences.",
-   "date": "2026-12-02T16:17:41.000Z"
-  },
-  {
-   "src": "01net",
-   "title": "Une nouvelle banque française a été piratée : des données ont été volées lors d’une cyberattaque",
-   "link": "https://www.01net.com/actualites/une-nouvelle-banque-francaise-a-ete-piratee-des-donnees-ont-ete-volees-ors-dune-cyberattaque.html",
-   "description": "La BRED Banque Populaire confirme avoir été victime d’une cyberattaque. Par précaution, la banque a suspendu l’accès à ses services en ligne et bloqué certaines opérations.",
-   "date": "2026-12-02T15:45:41.000Z"
-  },
-  {
-   "src": "01net",
-   "title": "Pourquoi les banques centrales redoutent « une panne de 24 heures » des moyens de paiement",
-   "link": "https://www.01net.com/actualites/panne-geante-paiements-carte-ia-donne-sueurs-froides-banques-centrales.html",
-   "description": "Plus de 70 % des banques centrales jugent qu’une panne de 24 heures des paiements risque de nuire gravement à leur stabilité financière. En parallèle, la Banque centrale d’Australie, la Banque centrale européenne et la Banque d’Angleterre alertent sur le risque de cyberattaques animées par l'IA.",
-   "date": "2026-12-02T13:20:24.000Z"
-  },
-  {
    "src": "IT-Connect",
    "title": "USB2Shell (CVE-2026-98232) : une clé USB piégée suffit pour devenir root sur Linux",
    "link": "https://www.it-connect.fr/usb2shell-cve-2026-98232-faille-noyau-linux-usb-root/",
    "description": "USB2Shell (CVE-2026-98232) : une faille du noyau Linux 6.5+ permet à un périphérique USB piégé d'obtenir un accès root, même sur une machine verrouillée. Le post USB2Shell (CVE-2026-98232) : une clé USB piégée suffit pour devenir root sur Linux a été publié sur IT-Connect .",
    "date": "2026-12-02T12:26:47.000Z"
-  },
-  {
-   "src": "UnderNews",
-   "title": "Phishing : derrière 3 000 noms de domaine, une même infrastructure cybercriminelle",
-   "link": "https://www.undernews.fr/reseau-securite/phishing-hoax/phishing-derriere-3-000-noms-de-domaine-une-meme-infrastructure-cybercriminelle.html",
-   "description": "Une invitation à un événement, un document à signer, une vérification de sécurité… Autant d’interactions numériques devenues banales, derrière lesquelles peut se dissimuler une même infrastructure cybercriminelle. Tribune – Les chercheurs d’Infoblox Threat Intel révèlent que six campagnes d’attaques, jusqu’alors considérées comme indépendantes, reposent en réalité sur un même kit associé à plus de",
-   "date": "2026-12-02T11:18:16.000Z"
-  },
-  {
-   "src": "UnderNews",
-   "title": "IA en entreprise : Maîtriser les usages et sécuriser les agents IA",
-   "link": "https://www.undernews.fr/reseau-securite/ia-en-entreprise-maitriser-les-usages-et-securiser-les-agents-ia.html",
-   "description": "L’intelligence artificielle se développe dans les entreprises : assistants conversationnels, modèles génératifs et agents interagissant avec les applications métier offrent des gains de productivité, mais soulèvent des enjeux de gouvernance, de protection des données et de cybersécurité. Outils IA en entreprise : qui contrôle vraiment vos dépendances, vos données et vos risques L’IA s’ajoute aux [",
-   "date": "2026-12-02T11:09:28.000Z"
-  },
-  {
-   "src": "UnderNews",
-   "title": "Quand l’IA agit plus vite que l’humain : comment éviter le pire en 2027 ?",
-   "link": "https://www.undernews.fr/reseau-securite/quand-lia-agit-plus-vite-que-lhumain-comment-eviter-le-pire-en-2027.html",
-   "description": "À l’approche de 2027, Greg Qualls, Senior Director chez Upsun (la plateforme française de cloud applicative, anciennement Platform.sh), anticipe un changement de paradigme en matière de cybersécurité : la supervision humaine ne suffira plus et les entreprises devront repenser leur architecture technologique pour intégrer des garde-fous dès sa conception. Tribune par Greg Qualls, Senior […] The pos",
-   "date": "2026-12-02T10:02:15.000Z"
   },
   {
    "src": "IT-Connect",
@@ -224,20 +142,6 @@
    "date": "2026-12-02T06:38:39.000Z"
   },
   {
-   "src": "01net",
-   "title": "Le Canada piraté : les cyberattaques IA frappent désormais les gouvernements",
-   "link": "https://www.01net.com/actualites/le-canada-pirate-les-cyberattaques-ia-frappent-desormais-les-gouvernements.html",
-   "description": "Le Canada a été victime d’une cyberattaque. Selon Ottawa, les pirates auraient utilisé des outils assistés par l’intelligence artificielle pour compromettre le portail de permis d’exportation. En Suisse et en France, d’autres signalements montrent que les cyberattaques animées par l'IA se multiplient.",
-   "date": "2026-12-01T18:00:03.000Z"
-  },
-  {
-   "src": "UnderNews",
-   "title": "Menace quantique : un rapport Keyfactor révèle que les entreprises sont conscientes du risque mais encore loin d’être prêtes",
-   "link": "https://www.undernews.fr/reseau-securite/menace-quantique-un-rapport-keyfactor-revele-que-les-entreprises-sont-conscientes-du-risque-mais-encore-loin-detre-pretes.html",
-   "description": "40 % des RSSI interrogés ne perçoivent pas l’urgence d’engager une transition vers la cryptographie post-quantique (PQC) et ne disposent d’aucun financement dédié. Un constat qui souligne que le manque de mobilisation des dirigeants, l’absence de gouvernance et d’investissement freinent le passage à l’action. Tribune – Keyfactor, spécialiste des infrastructures de confiance à l’ère de […] The post",
-   "date": "2026-12-01T17:47:37.000Z"
-  },
-  {
    "src": "IT-Connect",
    "title": "Tor Browser : deux failles enchaînées pouvaient révéler votre véritable adresse IP en un clic",
    "link": "https://www.it-connect.fr/tor-browser-faille-adresse-ip-cve-2026-92027/",
@@ -245,137 +149,11 @@
    "date": "2026-12-01T14:40:24.000Z"
   },
   {
-   "src": "Le Monde Informatique",
-   "title": "Microsoft Agent Framework : deux versions piégées sur PyPI",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-agent-framework-deux-versions-piegees-sur-pypi",
-   "description": "Deux versions compromises de Microsoft Agent Framework ont été distribuées sur le registre de paquets Python PyPI. Conçues pour dérober des identifiants, elles visaient notamment les environnements cloud et les chaînes d'intégration et de déploiement continus. Microsoft recommande de reconstruire les environnements touchés et de renouveler les identifiants susceptibles d'avoir été exposés.",
-   "date": "2026-12-01T10:39:25.000Z"
-  },
-  {
-   "src": "UnderNews",
-   "title": "Cyberattaques : pourquoi des failles vieilles de 13 ans menacent encore les entreprises",
-   "link": "https://www.undernews.fr/reseau-securite/cyberattaques-pourquoi-des-failles-vieilles-de-13-ans-menacent-encore-les-entreprises.html",
-   "description": "À l’heure où l’intelligence artificielle accélère et sophistique les cyberattaques, les cybercriminels n’ont pas toujours besoin d’innover pour parvenir à leurs fins. Tribune Zscaler – Dans une nouvelle étude, les chercheurs de ThreatLabz, le laboratoire de recherche de Zscaler, révèlent que des vulnérabilités connues depuis plus de dix ans continuent de faire l’objet de tentatives […] The post Cy",
-   "date": "2026-12-01T10:32:14.000Z"
-  },
-  {
-   "src": "UnderNews",
-   "title": "Zimperium alerte sur la montée des attaques mobiles assistées par l’IA, du vol d’identifiants d’entreprise et des fraudes aux paiements",
-   "link": "https://www.undernews.fr/alertes-securite/zimperium-alerte-sur-la-montee-des-attaques-mobiles-assistees-par-lia-du-vol-didentifiants-dentreprise-et-des-fraudes-aux-paiements.html",
-   "description": "zLabs Year in Review 2026 : Ce bilan met en lumière la manière dont les cybercriminels associent l’utilisation de l’IA, le contrôle persistant des appareils et l’exploitation des failles iOS pour cibler les appareils et les applications mobiles. Tribune – Zimperium, spécialiste de la sécurité mobile basée sur l’IA, publie son rapport « zLabs Year […] The post Zimperium alerte sur la montée des att",
-   "date": "2026-12-01T10:28:39.000Z"
-  },
-  {
-   "src": "UnderNews",
-   "title": "Les comptes qui ouvrent tout, et les identifiants déjà en circulation",
-   "link": "https://www.undernews.fr/undernews/les-comptes-qui-ouvrent-tout-et-les-identifiants-deja-en-circulation.html",
-   "description": "L’IA n’invente pas le vol d’identifiants ni le balayage des services exposés, elle les accélère. Le délai entre une faiblesse qui apparaît et une première sonde se réduit. Pour une petite équipe, le sujet n’est pas le label « IA » sur un produit. Ce sont les comptes qui ouvrent tout, et les identifiants déjà […] The post Les comptes qui ouvrent tout, et les identifiants déjà en circulation first a",
-   "date": "2026-12-01T10:25:36.000Z"
-  },
-  {
-   "src": "UnderNews",
-   "title": "Vérification d’identité numérique : ce que l’IA change aux risques de sécurité",
-   "link": "https://www.undernews.fr/authentification-biometrie/verification-didentite-numerique-ce-que-lia-change-aux-risques-de-securite.html",
-   "description": "L’identité numérique est devenue la porte d’entrée de la plupart des services en ligne : ouverture d’un compte bancaire, accès à une démarche administrative, signature d’un contrat. Or les outils d’intelligence artificielle générative abaissent le coût de fabrication de faux visages, de fausses voix et de faux messages crédibles. Voici où en sont les menaces, […] The post Vérification d’identité n",
-   "date": "2026-12-01T10:22:12.000Z"
-  },
-  {
-   "src": "Le Monde Informatique",
-   "title": "Cryptographie post-quantique : Anthropic explore de nouvelles pistes d’attaque avec Claude",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-anthropic-explore-de-nouvelles-pistes-d-attaque-avec-claude",
-   "description": "Après plusieurs jours de spéculations autour d’une possible compromission de RSA-2048, Anthropic a dévoilé, le 30 novembre, quatre travaux de recherche consacrés à la cryptographie sur réseaux euclidiens. Réalisées à l’aide d’un modèle Claude encore inédit, ces découvertes soulèvent des interrogations sur la robustesse à long terme de certains standards post-quantiques, sans remettre en cause la s",
-   "date": "2026-12-01T09:49:16.000Z"
-  },
-  {
-   "src": "01net",
-   "title": "« Un territoire inconfortable et largement nouveau » : Anthropic découvre une faille dans le chiffrement qui doit résister aux ordinateurs quantiques",
-   "link": "https://www.01net.com/actualites/un-territoire-inconfortable-et-largement-nouveau-anthropic-decouvre-une-faille-dans-le-chiffrement-qui-doit-resister-aux-ordinateurs-quantiques.html",
-   "description": "Après plusieurs jours de rumeurs alarmistes, Anthropic a publié quatre études sur la cryptographie. L’entreprise à l'origine de Claude a utilisé l'IA pour trouver une faiblesse théorique dans deux standards post-quantiques. Selon les experts, ces travaux ne compromettent pas les protections utilisées aujourd’hui pour protéger Internet.",
-   "date": "2026-12-01T09:00:41.000Z"
-  },
-  {
-   "src": "Le Monde Informatique",
-   "title": "Anthropic ralentit le développement de ses IA et prépare une annonce sur la cryptographie",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-ralentit-le-developpement-de-ses-ia-et-prepare-une-annonce-sur-la-cryptographie",
-   "description": "Anthropic reporte d'au moins six semaines le préentraînement de son prochain modèle d'intelligence artificielle et instaure un délai de sécurité pour encadrer l'utilisation de ses systèmes les plus avancés dans le développement de leurs successeurs. En parallèle, selon Reuters, le spécialiste de l'IA prépare une annonce concernant la sécurité de la cryptographie post-quantique.",
-   "date": "2026-12-01T07:30:00.000Z"
-  },
-  {
-   "src": "01net",
-   "title": "Cyberattaque au CHU de Bordeaux : les données de patients ont été dérobées, la série noire continue",
-   "link": "https://www.01net.com/actualites/cyberattaque-chu-bordeaux-donnees-patients-derobees-serie-noire-continue.html",
-   "description": "Le CHU de Bordeaux a été victime d'une cyberattaque. Des pirates ont dérobé environ 30 Go de données, dont 2 Go d'informations issues du dossier patient informatisé. L'hôpital ignore encore combien de personnes sont concernées. Une semaine plus tôt, le CHU de la Guadeloupe avait lui aussi été pris pour cible par des cybercriminels.",
-   "date": "2026-12-01T06:03:08.000Z"
-  },
-  {
    "src": "IT-Connect",
    "title": "React2Keys : une campagne automatisée exploite React2Shell pour voler plus de 50 000 secrets",
    "link": "https://www.it-connect.fr/react2keys-react2shell-vol-secrets/",
    "description": "La campagne React2Keys exploite la faille React2Shell dans Next.js : plus de 50 000 clés cloud, d'IA et de bases de données volées. Voici l'essentiel à savoir. Le post React2Keys : une campagne automatisée exploite React2Shell pour voler plus de 50 000 secrets a été publié sur IT-Connect .",
    "date": "2026-12-01T05:57:43.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Grenoble : un accès à un pare-feu Fortinet mis en vente",
-   "link": "https://www.zataz.com/grenoble-un-acces-a-un-pare-feu-fortinet-mis-en-vente/",
-   "description": "Un pirate informatique vend des accès Fortinet et revendique plusieurs intrusions, dont deux entreprises françaises.",
-   "date": "2026-11-30T19:43:35.000Z"
-  },
-  {
-   "src": "Le Monde Informatique",
-   "title": "Meta simplifie le signalement de contenus illégaux pour échapper à une sanction européenne",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/meta-simplifie-le-signalement-de-contenus-illegaux-pour-echapper-a-une-sanction-europeenne",
-   "description": "Facebook et Instagram vont réduire à deux clics l'accès aux outils de signalement de contenus illicites dans l'Union européenne. Meta s'engage également à améliorer les recours contre les décisions de modération, après des manquements relevés par Bruxelles au titre du Digital Services Act.",
-   "date": "2026-11-30T16:06:08.000Z"
-  },
-  {
-   "src": "Le Monde Informatique",
-   "title": "pCloud Pass victime d'une cyberattaque, des données utilisateurs exposées",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pcloud-pass-victime-d-une-cyberattaque-des-donnees-utilisateurs-exposees",
-   "description": "L'éditeur suisse pCloud a confirmé une intrusion visant son gestionnaire de mots de passe, après des alertes de connexions inhabituelles reçues par plusieurs utilisateurs. Si les adresses e-mail ont été exposées, l'entreprise assure que les coffres-forts numériques n'ont pas été compromis. L'incident ravive les interrogations sur la sécurité des services centralisant les identifiants.",
-   "date": "2026-11-30T14:28:18.000Z"
-  },
-  {
-   "src": "Le Monde Informatique",
-   "title": "Cyberattaque au CHU de Bordeaux : 30 Go de données volés",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-au-chu-de-bordeaux-30-go-de-donnees-voles",
-   "description": "Le CHU de Bordeaux a été victime d'une intrusion informatique détectée le 23 novembre. Selon les premières investigations, près de 30 Go de données ont été consultés et exfiltrés, dont une partie provient du dossier patient informatisé.",
-   "date": "2026-11-30T14:09:17.000Z"
-  },
-  {
-   "src": "UnderNews",
-   "title": "AI Act : l’ISO 42001 ne suffit pas, mais elle vous fait gagner un an",
-   "link": "https://www.undernews.fr/lois-justice/ai-act-liso-42001-ne-suffit-pas-mais-elle-vous-fait-gagner-un-an.html",
-   "description": "Le report était attendu, il est désormais acté. Avec le « Digital Omnibus » sur l’IA, publié au Journal officiel de l’Union européenne le 24 juillet 2026, les dates d’application des obligations de l’AI Act relatives aux systèmes d’IA à haut risque sont décalées. Les autres obligations, notamment de transparence, n’ont pas toutes été reportées. […] The post AI Act : l’ISO 42001 ne suffit pas, mais",
-   "date": "2026-11-30T13:51:34.000Z"
-  },
-  {
-   "src": "01net",
-   "title": "Des sites risquent de ne plus fonctionner sur iPhone et Mac dès aujourd’hui",
-   "link": "https://www.01net.com/actualites/des-sites-risquent-de-ne-plus-fonctionner-sur-iphone-et-mac-des-aujourdhui.html",
-   "description": "Une clé de chiffrement censée compter une centaine de chiffres valait exactement 4. Ce lundi 30 novembre, les appareils Apple s’apprêtent à tourner le dos à toute une autorité de certification, et les sites à la traîne s’afficheront en erreur.",
-   "date": "2026-11-30T13:02:32.000Z"
-  },
-  {
-   "src": "Le Monde Informatique",
-   "title": "Identité numérique : Docaposte lance Wallet Ready",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/identite-numerique-docaposte-lance-wallet-ready",
-   "description": "Disponible dès maintenant, cette plateforme permet de vérifier et d'émettre des attestations certifiées, en prévision de l'entrée en vigueur des nouvelles obligations européennes à partir de décembre 2026.",
-   "date": "2026-11-30T12:52:19.000Z"
-  },
-  {
-   "src": "Le Monde Informatique",
-   "title": "Cybersecurity Act : l’UE renoncerait à classer la Chine parmi les pays à risque",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurity-act-l-ue-renoncerait-a-classer-la-chine-parmi-les-pays-a-risque",
-   "description": "Les États membres de l’Union européenne auraient renoncé à désigner des pays tiers présentant un risque pour la cybersécurité dans le cadre de la révision du Cybersecurity Act. Les équipementiers chinois, dont Huawei, resteraient toutefois exposés à des restrictions sur les infrastructures critiques.",
-   "date": "2026-11-30T08:00:00.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "Cryptographie vs IA : 21 experts s’organisent face à d’éventuelles attaques contre le chiffrement",
-   "link": "https://www.it-connect.fr/rsa-casse-ia-rumeurs-cirg-cryptographie/",
-   "description": "RSA cassé par l'IA ? 21 cryptographes lancent un groupe chargé de conseiller sur la divulgation d'informations en cas de cassage d'un algorithme de chiffrement. Le post Cryptographie vs IA : 21 experts s’organisent face à d’éventuelles attaques contre le chiffrement a été publié sur IT-Connect .",
-   "date": "2026-11-30T07:44:14.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
