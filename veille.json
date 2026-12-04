@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T23:56:40.907Z",
+ "updated": "2026-12-04T00:32:26.227Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -27,6 +27,83 @@
   }
  ],
  "items": [
+  {
+   "src": "01net",
+   "title": "Après une cyberattaque, Macompta.fr coupe l’accès à son logiciel de comptabilité et de facturation",
+   "link": "https://www.01net.com/actualites/apres-une-cyberattaque-macompta-fr-coupe-lacces-a-son-logiciel-de-comptabilite-et-de-facturation.html",
+   "description": "Macompta.fr a été victime d’une cyberattaque. L’éditeur français de logiciels de comptabilité, de facturation et de paie a suspendu l’accès à sa plateforme. En parallèle, un pirate affirme avoir dérobé des factures, des IBAN et des pièces d’identité lors de l'intrusion.",
+   "date": "2026-12-03T17:11:02.000Z"
+  },
+  {
+   "src": "Le Monde Informatique",
+   "title": "La NSA et huit géants de la tech pressent les entreprises de passer à la cryptographie post-quantique",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-presse-les-organisations-d-accelerer-leur-migration",
+   "description": "Après la divulgation de découvertes affectant la sécurité de certains systèmes cryptographiques, la NSA appelle à accélérer la transition vers la cryptographie post-quantique. L'agence américaine alerte particulièrement sur les équipements matériels difficiles à mettre à jour et demande aux fournisseurs d'anticiper cette migration.",
+   "date": "2026-12-03T16:52:52.000Z"
+  },
+  {
+   "src": "01net",
+   "title": "Nouvelle cyberattaque en France : le fournisseur des tablettes scolaires piraté, les données des lycéens dérobées",
+   "link": "https://www.01net.com/actualites/cyberattaque-paca-donnees-lyceens-fuite-fournisseur-tablettes-scolaires.html",
+   "description": "La Région Sud va porter plainte après une cyberattaque chez Com Network, le prestataire qui gère les tablettes distribuées aux lycéens. Un pirate affirme en effet détenir les données de 488 000 élèves et enseignants. Le hacker a subtilisé les informations en piratant un logiciel de suivi, mais les tablettes n'ont pas été compromises.",
+   "date": "2026-12-03T16:00:24.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "pCloud Pass : les pirates ont bien accédé aux coffres-forts chiffrés des utilisateurs",
+   "link": "https://www.it-connect.fr/pcloud-pass-coffres-forts-chiffres-pirates/",
+   "description": "pCloud reconnaît que les pirates ont pu accéder à une copie chiffrée des coffres-forts de pCloud Pass. Risques et mesures à prendre : voici l'essentiel. Le post pCloud Pass : les pirates ont bien accédé aux coffres-forts chiffrés des utilisateurs a été publié sur IT-Connect .",
+   "date": "2026-12-03T15:33:37.000Z"
+  },
+  {
+   "src": "Le Monde Informatique",
+   "title": "NVIDIA : INC Ransom revendique le vol de 650 Go de données",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-inc-ransom-revendique-le-vol-de-650-go-de-donnees",
+   "description": "Le groupe cybercriminel INC Ransom affirme avoir dérobé près de 650 Go de données appartenant à NVIDIA. Les informations revendiquées concerneraient notamment des documents de conception de puces, des logiciels propriétaires et des projets liés à la plateforme Vera Rubin.",
+   "date": "2026-12-03T13:17:04.000Z"
+  },
+  {
+   "src": "UnderNews",
+   "title": "Agents autonomes, shadow IT, bug bounty : Kaspersky révèle les grandes tendances cyber de 2027",
+   "link": "https://www.undernews.fr/reseau-securite/agents-autonomes-shadow-it-bug-bounty-kaspersky-revele-les-grandes-tendances-cyber-de-2027.html",
+   "description": "Multiplication des attaques orchestrées par des agents autonomes, explosion du code non relu en entreprise, remise en question des programmes de bug bounty : dans le cadre de son Kaspersky Security Bulletin annuel, Kaspersky lève le voile sur les grandes tendances de cybersécurité à surveiller en 2027 et livre ses recommandations stratégiques pour y faire […] The post Agents autonomes, shadow IT, ",
+   "date": "2026-12-03T13:09:50.000Z"
+  },
+  {
+   "src": "01net",
+   "title": "WhatsApp tire la sonnette d’alarme : ces iPhone sont la cible d’une cyberattaque",
+   "link": "https://www.01net.com/actualites/whatsapp-tire-la-sonnette-dalarme-ces-iphone-sont-la-cible-dune-cyberattaque.html",
+   "description": "WhatsApp alerte sur la multiplication des cyberattaques visant les iPhone vulnérables, qui peuvent être compromis sans le moindre clic ni téléchargement. Pour protéger ses utilisateurs, la plateforme de messagerie instantanée va notamment déconnecter les comptes concernés et imposer une mise à jour d’iOS.",
+   "date": "2026-12-03T10:12:48.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "Chiffrement : alertée par des labos d’IA, la NSA demande d’accélérer le passage au post-quantique",
+   "link": "https://www.it-connect.fr/nsa-post-quantique-ia-decouvertes-chiffrement/",
+   "description": "Alertée par des découvertes de labos d'IA sur le chiffrement actuel, la NSA demande d'accélérer le passage au post-quantique. Voici ce qu'il faut savoir. Le post Chiffrement : alertée par des labos d’IA, la NSA demande d’accélérer le passage au post-quantique a été publié sur IT-Connect .",
+   "date": "2026-12-03T08:21:51.000Z"
+  },
+  {
+   "src": "01net",
+   "title": "« Dès que possible » : la NSA, Apple, Google et OpenAI lancent un avertissement commun sur le chiffrement d’Internet",
+   "link": "https://www.01net.com/actualites/des-que-possible-nsa-apple-google-et-openai-lancent-avertissement-commun-chiffrement-dinternet.html",
+   "description": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI et Oracle appellent à adopter « dès que possible » un chiffrement capable de résister aux futurs ordinateurs quantiques. En miroir de la NSA, les géants de la technologie redoutent que l'IA accélère la découverte de failles dans les protections qui sécurisent aujourd'hui Internet.",
+   "date": "2026-12-03T08:07:27.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Cyberattaque à la BRED : une fuite de données confirmée",
+   "link": "https://www.zataz.com/cyberattaque-a-la-bred-une-fuite-de-donnees-confirmee/",
+   "description": "La BRED Banque Populaire a suspendu sa banque en ligne et certaines opérations après une fuite de données. Ses premières vérifications n’ont révélé aucune transaction frauduleuse liée à l’attaque. Aprés Binance, aprés Arkéa et de nombreuses autres banques, c’est au tour de de la BRED Banque Populaire d’être visé par une cyber attaque. L’institution bancaire […]",
+   "date": "2026-12-03T05:32:25.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "Microsoft Store : de fausses applications 2FA et IA cachaient une porte dérobée",
+   "link": "https://www.it-connect.fr/microsoft-store-fausses-applications-2fa-porte-derobee/",
+   "description": "Velora Auth, Vespera Auth, 2FA Code Engine : ces applications 2FA du Microsoft Store cachaient une porte dérobée sous Windows. Voici ce qu'il faut savoir. Le post Microsoft Store : de fausses applications 2FA et IA cachaient une porte dérobée a été publié sur IT-Connect .",
+   "date": "2026-12-03T05:32:00.000Z"
+  },
   {
    "src": "ZATAZ",
    "title": "Mattel visé par une revendication de cyberextorsion",
@@ -245,13 +322,6 @@
    "date": "2026-11-30T19:43:35.000Z"
   },
   {
-   "src": "ZATAZ",
-   "title": "Cyberattaque en Tchéquie : trois services publics suspendus",
-   "link": "https://www.zataz.com/cyberattaque-en-tchequie-trois-services-publics-suspendus/",
-   "description": "Cyberattaque : trois services publics suspendus et une mystérieuse revendication signée Gothic Panda.",
-   "date": "2026-11-30T19:07:09.000Z"
-  },
-  {
    "src": "Le Monde Informatique",
    "title": "Meta simplifie le signalement de contenus illégaux pour échapper à une sanction européenne",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/meta-simplifie-le-signalement-de-contenus-illegaux-pour-echapper-a-une-sanction-europeenne",
@@ -280,13 +350,6 @@
    "date": "2026-11-30T13:51:34.000Z"
   },
   {
-   "src": "UnderNews",
-   "title": "Frigos piratés : quand le risque cyber devient un risque physique",
-   "link": "https://www.undernews.fr/hacking-hacktivisme/frigos-pirates-quand-le-risque-cyber-devient-un-risque-physique.html",
-   "description": "Dans la nuit du 11 au 12 octobre, plusieurs centaines de supermarchés français se sont retrouvés confrontés à des systèmes de réfrigération défaillants, des rayons à vider et des tonnes de marchandises à jeter. Selon les premières informations rendues publiques, les attaquants n’ont ni chiffré les données ni paralysé les caisses : ils auraient simplement […] The post Frigos piratés : quand le risq",
-   "date": "2026-11-30T13:44:49.000Z"
-  },
-  {
    "src": "01net",
    "title": "Des sites risquent de ne plus fonctionner sur iPhone et Mac dès aujourd’hui",
    "link": "https://www.01net.com/actualites/des-sites-risquent-de-ne-plus-fonctionner-sur-iphone-et-mac-des-aujourdhui.html",
@@ -299,20 +362,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/identite-numerique-docaposte-lance-wallet-ready",
    "description": "Disponible dès maintenant, cette plateforme permet de vérifier et d'émettre des attestations certifiées, en prévision de l'entrée en vigueur des nouvelles obligations européennes à partir de décembre 2026.",
    "date": "2026-11-30T12:52:19.000Z"
-  },
-  {
-   "src": "01net",
-   "title": "« Toutes vos données sont en danger » : Telegram alerte les utilisateurs d’iPhone qui n’ont pas mis à jour iOS",
-   "link": "https://www.01net.com/actualites/toutes-vos-donnees-danger-telegram-alerte-utilisateurs-diphone-qui-nont-pas-mis-a-jour-ios.html",
-   "description": "Pavel Durov, le fondateur de Telegram, alerte les utilisateurs d’iPhone. Selon lui, toutes les personnes qui utilisent une ancienne version d’iOS sont actuellement « piratées à grande échelle ». C'est le moment de mettre à jour votre iPhone pour vous protéger.",
-   "date": "2026-11-30T09:01:17.000Z"
-  },
-  {
-   "src": "01net",
-   "title": "pCloud Pass a été piraté : les données de certains utilisateurs du gestionnaire de mots de passe compromises",
-   "link": "https://www.01net.com/actualites/gestionnaire-mots-passe-pcloud-pass-victime-cyberattaque.html",
-   "description": "pCloud Pass a confirmé avoir été victime d’une cyberattaque ayant entraîné l’exposition des adresses mail de certains utilisateurs, tout en assurant que les mots de passe et les données stockées n’ont pas été compromis. Plusieurs zones d’ombre subsistent néanmoins, notamment concernant les alertes de connexion signalées par des utilisateurs.",
-   "date": "2026-11-30T08:00:41.000Z"
   },
   {
    "src": "Le Monde Informatique",
@@ -329,55 +378,6 @@
    "date": "2026-11-30T07:44:14.000Z"
   },
   {
-   "src": "Le Monde Informatique",
-   "title": "Artex : 8 choses à savoir sur l'IA agentique qui accélère les cyberattaques",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-8-choses-a-savoir-sur-l-ia-agentique-qui-accelere-les-cyberattaques",
-   "description": "Moins de trois heures pour obtenir des privilèges élevés, jusqu'à 1 500 dollars de frais d'IA pour certaines campagnes : le framework open source Artex accélère les opérations offensives. Initialement conçu pour les tests d'intrusion, il est désormais utilisé par plusieurs groupes de cyberattaquants. Huit points pour mesurer la portée de cette évolution et ses conséquences pour les entreprises.",
-   "date": "2026-11-30T07:30:00.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "4HTTP2SHELL : une faille zero-day dans Cacti permet d’exécuter des commandes sans authentification",
-   "link": "https://www.it-connect.fr/4http2shell-cacti-faille-zero-day/",
-   "description": "Une faille zero-day surnommée 4HTTP2SHELL permet d'exécuter des commandes sur un serveur Cacti via le compte invité, sans authentification. Voici l'essentiel. Le post 4HTTP2SHELL : une faille zero-day dans Cacti permet d’exécuter des commandes sans authentification a été publié sur IT-Connect .",
-   "date": "2026-11-30T07:20:04.000Z"
-  },
-  {
-   "src": "01net",
-   "title": "« Paiement accepté » : attention à ce SMS ou ce mail, c’est peut-être une arnaque",
-   "link": "https://www.01net.com/actualites/paiement-accepte-attention-a-ce-sms-ou-ce-mail-cest-peut-etre-une-arnaque.html",
-   "description": "Une nouvelle campagne de phishing se propage par SMS et par mail. Son principe ? Les arnaqueurs font croire aux victimes qu’elles ont effectué un paiement en ligne, parfois en joignant une fausse facture. L’objectif : les inciter à cliquer sur un lien frauduleux ou à appeler un numéro de téléphone, qui n'est autre que celui de l'arnaqueur.",
-   "date": "2026-11-30T06:30:59.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "WP Rocket : cette faille critique (CVE-2026-125812) est exploitée pour pirater des sites WordPress",
-   "link": "https://www.it-connect.fr/wp-rocket-cve-2026-125812-faille-rce-exploitee/",
-   "description": "CVE-2026-125812 : une faille critique dans WP Rocket permet d'exécuter du code PHP sans authentification. Elle est déjà exploitée, voici ce qu'il faut savoir. Le post WP Rocket : cette faille critique (CVE-2026-125812) est exploitée pour pirater des sites WordPress a été publié sur IT-Connect .",
-   "date": "2026-11-30T06:27:00.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "Le gestionnaire de mots de passe pCloud Pass victime d’une cyberattaque",
-   "link": "https://www.it-connect.fr/pcloud-pass-cyberattaque-gestionnaire-mots-de-passe/",
-   "description": "pCloud confirme une cyberattaque contre pCloud Pass : des adresses e-mail exposées et des alertes de connexion suspectes, même avec la 2FA. Voici l'essentiel. Le post Le gestionnaire de mots de passe pCloud Pass victime d’une cyberattaque a été publié sur IT-Connect .",
-   "date": "2026-11-30T06:02:58.000Z"
-  },
-  {
-   "src": "01net",
-   "title": "Firefox consacre un quart de ses efforts aux failles, sept mois après les 271 trouvées par Mythos",
-   "link": "https://www.01net.com/actualites/firefox-consacre-un-quart-de-ses-efforts-aux-failles-sept-mois-apres-les-271-trouvees-par-mythos.html",
-   "description": "Les modèles d'Anthropic et d'OpenAI déterrent les failles de Firefox par centaines. Résultat, la chasse aux bugs dévore une part record du temps de ses développeurs, et le patron du navigateur s'en félicite.",
-   "date": "2026-11-29T13:06:51.000Z"
-  },
-  {
-   "src": "Le Monde Informatique",
-   "title": "Cyberattaques en série, les systèmes IT sous pression",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-es-systemes-it-sous-pression",
-   "description": "Cloud militaire américain, infrastructures critiques suisses, administration britannique, SAP et AFP ont été touchés par des incidents de sécurité ces derniers jours. Ces attaques mettent en évidence la diversité des cibles et la fragilité de systèmes devenus essentiels, alors que l'IA accélère déjà certaines opérations offensives.",
-   "date": "2026-11-27T15:24:08.000Z"
-  },
-  {
    "src": "CERT-FR (ANSSI)",
    "title": "Multiples vulnérabilités dans Xen (27 novembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1631/",
@@ -386,59 +386,59 @@
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Vulnérabilité dans Drupal (26 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1623/",
-   "description": "Une vulnérabilité a été découverte dans Drupal. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité. Drupal indique que la vulnérabilité CVE-2026-136716 est activement exploitée.",
-   "date": "2026-11-26T00:00:00.000Z"
+   "title": "Multiples vulnérabilités dans les produits IBM (27 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1640/",
+   "description": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
+   "date": "2026-11-27T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans les produits Tenable (26 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1625/",
-   "description": "De multiples vulnérabilités ont été découvertes dans les produits Tenable. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une injection SQL (SQLi) et un contournement de la politique de sécurité.",
-   "date": "2026-11-26T00:00:00.000Z"
+   "title": "Multiples vulnérabilités dans le noyau Linux de Debian (27 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1638/",
+   "description": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à l'intégrité des données.",
+   "date": "2026-11-27T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans les produits NetApp (26 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1626/",
-   "description": "De multiples vulnérabilités ont été découvertes dans les produits NetApp. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-   "date": "2026-11-26T00:00:00.000Z"
+   "title": "Multiples vulnérabilités dans FreeRADIUS (27 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1632/",
+   "description": "De multiples vulnérabilités ont été découvertes dans FreeRADIUS. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
+   "date": "2026-11-27T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Vulnérabilité dans Mattermost Server (26 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1627/",
-   "description": "Une vulnérabilité a été découverte dans Mattermost Server. Elle permet à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-   "date": "2026-11-26T00:00:00.000Z"
+   "title": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (27 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1639/",
+   "description": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+   "date": "2026-11-27T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans GitLab (26 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1624/",
-   "description": "De multiples vulnérabilités ont été découvertes dans GitLab. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
-   "date": "2026-11-26T00:00:00.000Z"
+   "title": "Multiples vulnérabilités dans le noyau Linux de Red Hat (27 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1636/",
+   "description": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+   "date": "2026-11-27T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans les produits Veeam (26 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1629/",
-   "description": "De multiples vulnérabilités ont été découvertes dans les produits Veeam. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance. L'éditeur fournit également une mesure de contournement provisoire.",
-   "date": "2026-11-26T00:00:00.000Z"
+   "title": "Multiples vulnérabilités dans MongoDB (27 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1633/",
+   "description": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une élévation de privilèges et une atteinte à la confidentialité des données.",
+   "date": "2026-11-27T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans HPE Aruba Networking Airwave (26 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1628/",
-   "description": "De multiples vulnérabilités ont été découvertes dans HPE Aruba Networking Airwave. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-   "date": "2026-11-26T00:00:00.000Z"
+   "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (27 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1637/",
+   "description": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+   "date": "2026-11-27T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans les produits VMware (25 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/",
-   "description": "De multiples vulnérabilités ont été découvertes dans les produits VMware. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-   "date": "2026-11-25T00:00:00.000Z"
+   "title": "Multiples vulnérabilités dans SPIP (27 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1635/",
+   "description": "De multiples vulnérabilités ont été découvertes dans SPIP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une falsification de requêtes côté serveur (SSRF).",
+   "date": "2026-11-27T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
