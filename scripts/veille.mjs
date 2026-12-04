@@ -6,10 +6,7 @@ import { writeFile } from "node:fs/promises";
 const FLUX = [
   { nom: "CERT-FR (ANSSI)", url: "https://www.cert.ssi.gouv.fr/feed/" },
   { nom: "IT-Connect", url: "https://www.it-connect.fr/actualites/actu-securite/feed/" },
-  { nom: "Le Monde Informatique", url: "https://www.lemondeinformatique.fr/flux-rss/thematique/securite/rss.xml" },
   { nom: "ZATAZ", url: "https://www.zataz.com/feed/" },
-  { nom: "01net", url: "https://www.01net.com/actualites/securite/feed/" },
-  { nom: "UnderNews", url: "https://www.undernews.fr/feed" },
 ];
 const PAR_SOURCE = 10;
 
