@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:30:00.255Z",
+ "updated": "2026-12-04T21:50:08.277Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -15,6 +15,27 @@
   }
  ],
  "items": [
+  {
+   "src": "ZATAZ",
+   "title": "Cyber actualités ZATAZ de la semaine",
+   "link": "https://www.zataz.com/cyber-actualites-zataz-de-la-semaine/",
+   "description": "Actus de la semaine : De la BRED au Comité Champagne, en passant par un CHU, plusieurs cyberattaques ont exposé des données bancaires, médicales ou professionnelles.",
+   "date": "2026-12-04T15:55:37.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Chiffrement post-quantique : pourquoi accélérer ?",
+   "link": "https://www.zataz.com/chiffrement-post-quantique-pourquoi-accelerer/",
+   "description": "Il y a une dizaine d’années, j’évoquais sur ZATAZ l’avenir du chiffrement bancaire. Aujourd’hui, la NSA et huit géants de la tech pressent les organisations d’accélérer leur transition. Le 2 décembre 2026, la NSA a demandé aux responsables des systèmes de sécurité nationale américains d’accélérer leur passage à la cryptographie post-quantique. Le même jour, Amazon, […]",
+   "date": "2026-12-04T15:28:48.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "Certificats TLS : Chrome ne fera plus confiance aux autorités de certification en P-256 dès le 15 mars 2027",
+   "link": "https://www.it-connect.fr/chrome-certificats-tls-autorites-certification-p-256/",
+   "description": "Dès le 15 mars 2027, Chrome ne fera plus confiance aux certificats TLS émis par une autorité de certification en P-256. Voici comment vérifier vos sites. Le post Certificats TLS : Chrome ne fera plus confiance aux autorités de certification en P-256 dès le 15 mars 2027 a été publié sur IT-Connect .",
+   "date": "2026-12-04T15:04:38.000Z"
+  },
   {
    "src": "ZATAZ",
    "title": "Fuite de données : le champagne piraté avant Noël ?",
@@ -107,20 +128,6 @@
    "date": "2026-12-02T17:48:38.000Z"
   },
   {
-   "src": "ZATAZ",
-   "title": "NoName : débranchés de Telegram, les pirates rebondissent",
-   "link": "https://www.zataz.com/noname-debranches-de-telegram-les-pirates-rebondissent/",
-   "description": "NoName perd ses canaux Telegram, réactive ses communications et accélère sa migration vers des réseaux décentralisés.",
-   "date": "2026-12-02T17:21:55.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Loyer de décembre, le piège du faux RIB",
-   "link": "https://www.zataz.com/loyer-de-decembre-le-piege-du-faux-rib/",
-   "description": "Un faux service comptable redirige des locataires et transmet un RIB pirate pour détourner leur loyer.",
-   "date": "2026-12-02T17:00:31.000Z"
-  },
-  {
    "src": "IT-Connect",
    "title": "USB2Shell (CVE-2026-98232) : une clé USB piégée suffit pour devenir root sur Linux",
    "link": "https://www.it-connect.fr/usb2shell-cve-2026-98232-faille-noyau-linux-usb-root/",
@@ -149,74 +156,67 @@
    "date": "2026-12-01T14:40:24.000Z"
   },
   {
-   "src": "IT-Connect",
-   "title": "React2Keys : une campagne automatisée exploite React2Shell pour voler plus de 50 000 secrets",
-   "link": "https://www.it-connect.fr/react2keys-react2shell-vol-secrets/",
-   "description": "La campagne React2Keys exploite la faille React2Shell dans Next.js : plus de 50 000 clés cloud, d'IA et de bases de données volées. Voici l'essentiel à savoir. Le post React2Keys : une campagne automatisée exploite React2Shell pour voler plus de 50 000 secrets a été publié sur IT-Connect .",
-   "date": "2026-12-01T05:57:43.000Z"
+   "src": "CERT-FR (ANSSI)",
+   "title": "Multiples vulnérabilités dans OpenOffice (01 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1649/",
+   "description": "De multiples vulnérabilités ont été découvertes dans OpenOffice. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à l'intégrité des données.",
+   "date": "2026-12-01T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans Xen (27 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1631/",
-   "description": "De multiples vulnérabilités ont été découvertes dans Xen. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à la confidentialité des données.",
-   "date": "2026-11-27T00:00:00.000Z"
+   "title": "Vulnérabilité dans Samba (01 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1650/",
+   "description": "Une vulnérabilité a été découverte dans Samba. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données.",
+   "date": "2026-12-01T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans les produits IBM (27 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1640/",
-   "description": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
-   "date": "2026-11-27T00:00:00.000Z"
+   "title": "Multiples vulnérabilités dans Shibboleth Service Provider (01 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1648/",
+   "description": "De multiples vulnérabilités ont été découvertes dans Shibboleth Service Provider. Elles permettent à un attaquant de provoquer une injection SQL (SQLi) et un contournement de la politique de sécurité.",
+   "date": "2026-12-01T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans le noyau Linux de Debian (27 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1638/",
-   "description": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à l'intégrité des données.",
-   "date": "2026-11-27T00:00:00.000Z"
+   "title": "Multiples vulnérabilités dans les produits Foxit (01 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1647/",
+   "description": "De multiples vulnérabilités ont été découvertes dans les produits Foxit. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+   "date": "2026-12-01T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans FreeRADIUS (27 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1632/",
-   "description": "De multiples vulnérabilités ont été découvertes dans FreeRADIUS. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
-   "date": "2026-11-27T00:00:00.000Z"
+   "title": "Bulletin d'actualité CERTFR-2026-ACT-050 (30 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-050/",
+   "description": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
+   "date": "2026-11-30T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (27 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1639/",
-   "description": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-   "date": "2026-11-27T00:00:00.000Z"
+   "title": "Multiples vulnérabilités dans Apache Struts (30 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1645/",
+   "description": "De multiples vulnérabilités ont été découvertes dans Apache Struts. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
+   "date": "2026-11-30T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans le noyau Linux de Red Hat (27 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1636/",
-   "description": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-   "date": "2026-11-27T00:00:00.000Z"
+   "title": "Vulnérabilité dans les produits HPE Aruba Networking (30 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1643/",
+   "description": "Une vulnérabilité a été découverte dans les produits HPE Aruba Networking. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+   "date": "2026-11-30T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans MongoDB (27 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1633/",
-   "description": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une élévation de privilèges et une atteinte à la confidentialité des données.",
-   "date": "2026-11-27T00:00:00.000Z"
+   "title": "Multiples vulnérabilités dans GLPI (30 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1646/",
+   "description": "De multiples vulnérabilités ont été découvertes dans GLPI. Elles permettent à un attaquant de provoquer une élévation de privilèges et une injection de code indirecte à distance (XSS).",
+   "date": "2026-11-30T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (27 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1637/",
-   "description": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-   "date": "2026-11-27T00:00:00.000Z"
-  },
-  {
-   "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans SPIP (27 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1635/",
-   "description": "De multiples vulnérabilités ont été découvertes dans SPIP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une falsification de requêtes côté serveur (SSRF).",
-   "date": "2026-11-27T00:00:00.000Z"
+   "title": "Multiples vulnérabilités dans les produits Cisco (30 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1644/",
+   "description": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "date": "2026-11-30T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
