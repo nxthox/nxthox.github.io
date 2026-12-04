@@ -307,7 +307,7 @@ dialog button{margin-top:24px}
 
   <div class="live-head reveal">
     <div><span class="live"><span class="dot" style="background:var(--ko);box-shadow:0 0 12px var(--ko)"></span>EN DIRECT</span>
-    <h3>Fil d'actualité cyber</h3><p id="liveInfo" class="mono">Chargement des flux…</p></div>
+    <h3>L'essentiel cyber de la semaine</h3><p id="liveInfo" class="mono">Chargement des flux…</p></div>
     <div class="live-filters" id="liveFilters"></div>
   </div>
   <div class="grid g3" id="liveGrid">
@@ -590,8 +590,22 @@ function renderFilters() {
   $("#liveFilters").innerHTML = srcs.map(s => `<button class="${s === liveSrc ? "on" : ""}" data-s="${esc(s)}">${esc(s)}</button>`).join("");
   renderLive();
 }
+// score d'importance : fait remonter les failles critiques / CVE / ransomware / alertes CERT-FR
+// plutôt que simplement les articles les plus récents (sinon la source la plus bavarde écrase les autres)
+const MOTS_IMPORTANTS = ["critique", "cve", "0-day", "zero-day", "zero day", "ransomware", "rançongiciel",
+  "exécution de code", "élévation de privilèges", "root", "exploit", "massive", "majeure", "des millions", "faille"];
+function importance(it) {
+  const jours = (Date.now() - it.d) / 864e5;
+  let score = Math.max(0, 7 - jours); // les 7 derniers jours comptent le plus
+  if (it.src.startsWith("CERT-FR")) score += 4; // alertes officielles ANSSI = prioritaires
+  const txt = (it.title + " " + it.description).toLowerCase();
+  MOTS_IMPORTANTS.forEach(m => { if (txt.includes(m)) score += 2; });
+  return score;
+}
 function renderLive() {
-  const list = liveItems.filter(i => liveSrc === "Tout" || i.src === liveSrc).slice(0, DATA.veilleNb);
+  let list = liveItems.filter(i => liveSrc === "Tout" || i.src === liveSrc);
+  list = liveSrc === "Tout" ? [...list].sort((a, b) => importance(b) - importance(a)) : list;
+  list = list.slice(0, DATA.veilleNb);
   $("#liveGrid").innerHTML = list.length ? list.map(it => `<a class="card news reveal in" href="${esc(it.link)}" target="_blank" rel="noopener">
     <div class="meta"><b>${esc(it.src)}</b><span>${ago(it.d)}${Date.now() - it.d < 864e5 ? '<span class="new">NEW</span>' : ""}</span></div>
     <h3>${esc(it.title)}</h3><p>${esc(strip(it.description).slice(0, 220))}</p></a>`).join("")
