@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:22:49.712Z",
+ "updated": "2026-12-05T12:58:57.973Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -15,6 +15,20 @@
   }
  ],
  "items": [
+  {
+   "src": "ZATAZ",
+   "title": "Opération Lotus, anatomie d’une fausse fuite de données",
+   "link": "https://www.zataz.com/operation-lotus-anatomie-dune-fausse-fuite-de-donnees/",
+   "description": "Opération Lotus de ZATAZ révèle comment une fausse fuite de données passe des forums pirates aux alertes sur X.",
+   "date": "2026-12-05T12:28:06.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "BrixHub, trois mises en examen pour des données volées",
+   "link": "https://www.zataz.com/brixhub-trois-mises-en-examen-pour-des-donnees-volees/",
+   "description": "Affaire BrixHub : trois mises en examen. Les enquêtes de ZATAZ éclairent les usages des lookups et le risque de doxxing.",
+   "date": "2026-12-05T08:56:13.000Z"
+  },
   {
    "src": "ZATAZ",
    "title": "Cyber actualités ZATAZ de la semaine",
@@ -112,20 +126,6 @@
    "link": "https://www.it-connect.fr/shadow-pc-cyberattaque-agents-ia/",
    "description": "Shadow a coupé ses services après une cyberattaque visant ses GPU, attribuée à des agents IA. Données, retour du service : voici ce que l'on sait. Le post Shadow à l’arrêt depuis dimanche : une attaque attribuée à des agents IA visait ses GPU a été publié sur IT-Connect .",
    "date": "2026-12-02T20:27:58.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Paramount : des pirates pakistanais revendiquent un vol de données",
-   "link": "https://www.zataz.com/paramount-des-pirates-pakistanais-revendiquent-un-vol-de-donnees/",
-   "description": "Des pirates pakistanais revendiquent le vol de 20 Go de données de Paramount et ciblent des entreprises françaises.",
-   "date": "2026-12-02T17:58:25.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Supermarchés : les pirates s’entraînent sur les frigos ?",
-   "link": "https://www.zataz.com/supermarches-les-pirates-sentrainent-sur-les-frigos/",
-   "description": "Des pirates communiquent sur des équipements connectés des supermarchés. Faut-il craindre de nouveaux sabotages ?",
-   "date": "2026-12-02T17:48:38.000Z"
   },
   {
    "src": "IT-Connect",
