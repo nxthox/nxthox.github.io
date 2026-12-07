@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T01:46:59.557Z",
+ "updated": "2026-12-07T11:03:28.890Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -15,6 +15,34 @@
   }
  ],
  "items": [
+  {
+   "src": "IT-Connect",
+   "title": "ARTEX : le honeypot ArtexPot pirate les agents IA qui l’attaquent !",
+   "link": "https://www.it-connect.fr/artexpot-honeypot-artex-agents-ia/",
+   "description": "ArtexPot, le honeypot de NebuSec, retourne ARTEX contre les pirates : l'agent IA s'est fait piéger 33 fois sur 36. Voici ce qu'il faut savoir. Le post ARTEX : le honeypot ArtexPot pirate les agents IA qui l’attaquent ! a été publié sur IT-Connect .",
+   "date": "2026-12-07T10:20:00.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Gironde numérique : les pirates revendiquent le vol de milliers de docs et lancent des phishing",
+   "link": "https://www.zataz.com/gironde-numerique-les-pirates-revendiquent-le-vol-de-milliers-de-documents/",
+   "description": "Gironde Numérique : des pirates revendiquent des centaines de milliers de données volées et exploitent les données pour du phishing.",
+   "date": "2026-12-07T09:27:57.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Un pirate revendique 29 publications de données « made in France » !",
+   "link": "https://www.zataz.com/un-pirate-revendique-29-publications-de-donnees-made-in-france/",
+   "description": "Un pirate informatique revendique 1,9 million de logs appartenant à 29 entreprises françaises.",
+   "date": "2026-12-07T08:57:04.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "OpenSSH abandonne Ed25519 par défaut : ssh-keygen va générer des clés ECDSA P-384",
+   "link": "https://www.it-connect.fr/openssh-ssh-keygen-ed25519-ecdsa-p384/",
+   "description": "OpenSSH va remplacer Ed25519 par ECDSA P-384 comme type de clé par défaut de ssh-keygen, au lendemain de l'alerte de la NSA. Voici ce qu'il faut savoir. Le post OpenSSH abandonne Ed25519 par défaut : ssh-keygen va générer des clés ECDSA P-384 a été publié sur IT-Connect .",
+   "date": "2026-12-07T08:37:44.000Z"
+  },
   {
    "src": "ZATAZ",
    "title": "Opération Lotus, anatomie d’une fausse fuite de données",
@@ -107,20 +135,6 @@
    "date": "2026-12-03T05:32:00.000Z"
   },
   {
-   "src": "ZATAZ",
-   "title": "Mattel visé par une revendication de cyberextorsion",
-   "link": "https://www.zataz.com/mattel-vise-par-une-revendication-de-cyberextorsion/",
-   "description": "n0n revendique des données de 29 salariés de Mattel. ZATAZ retrace les annonces et analyse 317 victimes de cyberextorsion.",
-   "date": "2026-12-02T21:23:06.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "BDL, la vitrine d’extorsion de Silent Ransom Group",
-   "link": "https://www.zataz.com/bld-la-vitrine-dextorsion-de-silent-ransom-group/",
-   "description": "Un site diffuse des centaines de fuites de données de Silent Ransom Group. ZATAZ décrypte 142 victimes et le calcul des 85 milliards d’euros de revenus.",
-   "date": "2026-12-02T20:43:11.000Z"
-  },
-  {
    "src": "IT-Connect",
    "title": "Shadow à l’arrêt depuis dimanche : une attaque attribuée à des agents IA visait ses GPU",
    "link": "https://www.it-connect.fr/shadow-pc-cyberattaque-agents-ia/",
@@ -140,20 +154,6 @@
    "link": "https://www.it-connect.fr/arte-fuite-donnees-educarte-have-i-been-pwned/",
    "description": "Près de 577 000 adresses e-mail d'Educ'ARTE, ARTE VOD et de la Médiathèque Numérique figurent désormais dans Have I Been Pwned. Voici ce que l'on sait. Le post Fuite de données ARTE : 577 000 adresses e-mail exposées, vérifiez si vous êtes concerné a été publié sur IT-Connect .",
    "date": "2026-12-02T08:54:00.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "NFS2ROOT (CVE-2026-99362) : cette faille du noyau Linux vieille de 12 ans offre un accès root à distance",
-   "link": "https://www.it-connect.fr/nfs2root-cve-2026-99362-faille-noyau-linux-root-distance/",
-   "description": "NFS2ROOT (CVE-2026-99362) : une faille dans le serveur NFS du noyau Linux permet de devenir root à distance, sans authentification. Voici ce qu'il faut savoir. Le post NFS2ROOT (CVE-2026-99362) : cette faille du noyau Linux vieille de 12 ans offre un accès root à distance a été publié sur IT-Connect .",
-   "date": "2026-12-02T06:38:39.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "Tor Browser : deux failles enchaînées pouvaient révéler votre véritable adresse IP en un clic",
-   "link": "https://www.it-connect.fr/tor-browser-faille-adresse-ip-cve-2026-92027/",
-   "description": "Deux failles enchaînées dans Tor Browser permettaient à un site piégé de révéler votre adresse IP en un seul clic. Voici l'essentiel à retenir. Le post Tor Browser : deux failles enchaînées pouvaient révéler votre véritable adresse IP en un clic a été publié sur IT-Connect .",
-   "date": "2026-12-01T14:40:24.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
