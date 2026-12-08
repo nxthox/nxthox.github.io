@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T01:25:10.083Z",
+ "updated": "2026-12-08T12:52:47.676Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -15,6 +15,76 @@
   }
  ],
  "items": [
+  {
+   "src": "IT-Connect",
+   "title": "NHN Cloud : des failles dans les pilotes NVIDIA exploitées pour pirater ses hyperviseurs",
+   "link": "https://www.it-connect.fr/nhn-cloud-piratage-pilotes-nvidia/",
+   "description": "Cyberattaque : le fournisseur cloud NHN Cloud a été piraté via des failles des pilotes GPU NVIDIA, des conteneurs jusqu'aux hyperviseurs. Le post NHN Cloud : des failles dans les pilotes NVIDIA exploitées pour pirater ses hyperviseurs a été publié sur IT-Connect .",
+   "date": "2026-12-08T12:26:00.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Des identifiants Azure API Management dérobés",
+   "link": "https://www.zataz.com/des-identifiants-azure-api-management-derobes/",
+   "description": "Une faille exploitée dans Azure API Management a exposé des identifiants.",
+   "date": "2026-12-08T09:15:09.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "NRG Energy divulgue un vol de données clients",
+   "link": "https://www.zataz.com/nrg-energy-divulgue-un-vol-de-donnees-clients/",
+   "description": "NRG Energy signale un vol de données de clients et de prospects. Ses centrales électriques restent opérationnelles.",
+   "date": "2026-12-08T09:00:10.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "G.SKILL piraté : le logiciel RGB de ses barrettes de RAM cachait un malware",
+   "link": "https://www.it-connect.fr/gskill-site-pirate-trident-z-lighting-control-porte-derobee/",
+   "description": "Le site officiel de G.SKILL a distribué une version piégée de Trident Z Lighting Control, avec une porte dérobée pour Windows. Voici ce qu'il faut savoir. Le post G.SKILL piraté : le logiciel RGB de ses barrettes de RAM cachait un malware a été publié sur IT-Connect .",
+   "date": "2026-12-08T08:58:00.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "LG Energy Solution relance ses usines après une attaque",
+   "link": "https://www.zataz.com/lg-energy-solution-relance-ses-usines-apres-une-attaque/",
+   "description": "Après une cyberattaque, LG Energy Solution a arrêté ses usines de batteries et reprend sa production après contrôle.",
+   "date": "2026-12-08T08:37:35.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Des failles dans des pilotes NVIDIA secondent des pirates",
+   "link": "https://www.zataz.com/des-failles-dans-des-pilotes-nvidia-secondent-des-pirates/",
+   "description": "NHN Cloud confirme une intrusion liée à des pilotes NVIDIA. L’hébergeur enquête sur les données exposées.",
+   "date": "2026-12-08T08:14:16.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Quand l’IA s’attaque aux retraités",
+   "link": "https://www.zataz.com/quand-lia-sattaque-aux-retraites/",
+   "description": "Une association de retraités suspend des services en ligne pour renforcer sa sécurité face à l’IA et alerte ses adhérents sur les fraudes.",
+   "date": "2026-12-08T08:05:53.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Godfather Tech, la fraude bancaire sur Android",
+   "link": "https://www.zataz.com/godfather-tech-la-fraude-bancaire-sur-android/",
+   "description": "Godfather Tech, un kit Android qui imite 182 banques et 38 services crypto ou de paiement... et piégé par l'auteur !",
+   "date": "2026-12-08T07:43:39.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Des domaines suspects imitent des sites éducatifs",
+   "link": "https://www.zataz.com/des-domaines-suspects-imitent-des-sites-educatifs/",
+   "description": "ZATAZ repère des domaines proches de sites éducatifs. Quels risques de phishing et comment vérifier un courriel ?",
+   "date": "2026-12-08T07:13:33.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "Telegram : un simple message vocal pouvait pirater votre appareil à cause de cette faille",
+   "link": "https://www.it-connect.fr/telegram-faille-rce-message-vocal-ffmpeg/",
+   "description": "Écouter un message vocal Telegram piégé suffisait pour exécuter du code sur votre appareil. Pavel Durov évoque une faille déjà patchée dans FFmpeg. Le post Telegram : un simple message vocal pouvait pirater votre appareil à cause de cette faille a été publié sur IT-Connect .",
+   "date": "2026-12-08T05:20:00.000Z"
+  },
   {
    "src": "IT-Connect",
    "title": "Exchange Server : cette faille zero-day dans Outlook Web Access permet de lire vos e-mails",
@@ -58,20 +128,6 @@
    "date": "2026-12-07T12:36:00.000Z"
   },
   {
-   "src": "ZATAZ",
-   "title": "Handala revendique le piratage de prisons américaines",
-   "link": "https://www.zataz.com/handala-revendique-le-piratage-de-prisons-americaines/",
-   "description": "Handala revendique le piratage de prisons américaines. Données volées et menace confirmée.",
-   "date": "2026-12-07T11:52:22.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "GTA 6 sur PC, des domaines suspects imitent Rockstar",
-   "link": "https://www.zataz.com/gta-6-sur-pc-des-domaines-suspects-imitent-rockstar/",
-   "description": "GTA 6 sur PC reste sans date officielle. Des domaines imitent Rockstar. Comment repérer les pièges.",
-   "date": "2026-12-07T11:03:43.000Z"
-  },
-  {
    "src": "IT-Connect",
    "title": "ARTEX : le honeypot ArtexPot pirate les agents IA qui l’attaquent !",
    "link": "https://www.it-connect.fr/artexpot-honeypot-artex-agents-ia/",
@@ -79,46 +135,11 @@
    "date": "2026-12-07T10:20:00.000Z"
   },
   {
-   "src": "ZATAZ",
-   "title": "Gironde numérique : les pirates revendiquent le vol de milliers de docs et lancent des phishing",
-   "link": "https://www.zataz.com/gironde-numerique-les-pirates-revendiquent-le-vol-de-milliers-de-documents/",
-   "description": "Gironde Numérique : des pirates revendiquent des centaines de milliers de données volées et exploitent les données pour du phishing.",
-   "date": "2026-12-07T09:27:57.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Un pirate revendique 29 publications de données « made in France » !",
-   "link": "https://www.zataz.com/un-pirate-revendique-29-publications-de-donnees-made-in-france/",
-   "description": "Un pirate informatique revendique 1,9 million de logs appartenant à 29 entreprises françaises.",
-   "date": "2026-12-07T08:57:04.000Z"
-  },
-  {
    "src": "IT-Connect",
    "title": "OpenSSH abandonne Ed25519 par défaut : ssh-keygen va générer des clés ECDSA P-384",
    "link": "https://www.it-connect.fr/openssh-ssh-keygen-ed25519-ecdsa-p384/",
    "description": "OpenSSH va remplacer Ed25519 par ECDSA P-384 comme type de clé par défaut de ssh-keygen, au lendemain de l'alerte de la NSA. Voici ce qu'il faut savoir. Le post OpenSSH abandonne Ed25519 par défaut : ssh-keygen va générer des clés ECDSA P-384 a été publié sur IT-Connect .",
    "date": "2026-12-07T08:37:44.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Opération Lotus, anatomie d’une fausse fuite de données",
-   "link": "https://www.zataz.com/operation-lotus-anatomie-dune-fausse-fuite-de-donnees/",
-   "description": "Opération Lotus de ZATAZ révèle comment une fausse fuite de données passe des forums pirates aux alertes sur X.",
-   "date": "2026-12-05T12:28:06.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "BrixHub, trois mises en examen pour des données volées",
-   "link": "https://www.zataz.com/brixhub-trois-mises-en-examen-pour-des-donnees-volees/",
-   "description": "Affaire BrixHub : trois mises en examen. Les enquêtes de ZATAZ éclairent les usages des lookups et le risque de doxxing.",
-   "date": "2026-12-05T08:56:13.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Cyber actualités ZATAZ de la semaine",
-   "link": "https://www.zataz.com/cyber-actualites-zataz-de-la-semaine/",
-   "description": "Actus de la semaine : De la BRED au Comité Champagne, en passant par un CHU, plusieurs cyberattaques ont exposé des données bancaires, médicales ou professionnelles.",
-   "date": "2026-12-04T15:55:37.000Z"
   },
   {
    "src": "IT-Connect",
@@ -133,27 +154,6 @@
    "link": "https://www.it-connect.fr/cve-2026-139281-faille-noyau-linux-netfilter-ipv6/",
    "description": "CVE-2026-139281 : une faille critique du noyau Linux, vieille de 21 ans, permet de contourner le pare-feu avec des paquets IPv6. Voici ce qu'il faut savoir. Le post CVE-2026-139281 : cette faille du noyau Linux vieille de 21 ans permet de contourner le pare-feu en IPv6 a été publié sur IT-Connect .",
    "date": "2026-12-04T10:31:45.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "pCloud Pass : les pirates ont bien accédé aux coffres-forts chiffrés des utilisateurs",
-   "link": "https://www.it-connect.fr/pcloud-pass-coffres-forts-chiffres-pirates/",
-   "description": "pCloud reconnaît que les pirates ont pu accéder à une copie chiffrée des coffres-forts de pCloud Pass. Risques et mesures à prendre : voici l'essentiel. Le post pCloud Pass : les pirates ont bien accédé aux coffres-forts chiffrés des utilisateurs a été publié sur IT-Connect .",
-   "date": "2026-12-03T15:33:37.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "Chiffrement : alertée par des labos d’IA, la NSA demande d’accélérer le passage au post-quantique",
-   "link": "https://www.it-connect.fr/nsa-post-quantique-ia-decouvertes-chiffrement/",
-   "description": "Alertée par des découvertes de labos d'IA sur le chiffrement actuel, la NSA demande d'accélérer le passage au post-quantique. Voici ce qu'il faut savoir. Le post Chiffrement : alertée par des labos d’IA, la NSA demande d’accélérer le passage au post-quantique a été publié sur IT-Connect .",
-   "date": "2026-12-03T08:21:51.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "Microsoft Store : de fausses applications 2FA et IA cachaient une porte dérobée",
-   "link": "https://www.it-connect.fr/microsoft-store-fausses-applications-2fa-porte-derobee/",
-   "description": "Velora Auth, Vespera Auth, 2FA Code Engine : ces applications 2FA du Microsoft Store cachaient une porte dérobée sous Windows. Voici ce qu'il faut savoir. Le post Microsoft Store : de fausses applications 2FA et IA cachaient une porte dérobée a été publié sur IT-Connect .",
-   "date": "2026-12-03T05:32:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
