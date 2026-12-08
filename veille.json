@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:03:28.890Z",
+ "updated": "2026-12-08T01:25:10.083Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -15,6 +15,62 @@
   }
  ],
  "items": [
+  {
+   "src": "IT-Connect",
+   "title": "Exchange Server : cette faille zero-day dans Outlook Web Access permet de lire vos e-mails",
+   "link": "https://www.it-connect.fr/cve-2026-145693-exchange-zero-day-owa/",
+   "description": "La faille CVE-2026-145693 dans OWA d'Exchange Server SE est déjà exploitée et toujours sans correctif. Voici comment activer la mesure d'atténuation officielle. Le post Exchange Server : cette faille zero-day dans Outlook Web Access permet de lire vos e-mails a été publié sur IT-Connect .",
+   "date": "2026-12-07T20:45:00.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "TeamViewer bloque les nouvelles connexions vers ses clients vulnérables, à cause d’une faille critique",
+   "link": "https://www.it-connect.fr/teamviewer-faille-cve-2026-125690/",
+   "description": "TeamViewer a corrigé une vulnérabilité critique (CVE-2026-125690) et filtré les connexions vers les clients vulnérables par précaution. Le post TeamViewer bloque les nouvelles connexions vers ses clients vulnérables, à cause d’une faille critique a été publié sur IT-Connect .",
+   "date": "2026-12-07T15:49:26.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Football : une nouvelle fausse billetterie imite la FFF",
+   "link": "https://www.zataz.com/football-une-nouvelle-fausse-billetterie-imite-la-fff/",
+   "description": "Une fausse billetterie FFF propose des places pour les futurs matchs des équipes de France.",
+   "date": "2026-12-07T13:27:23.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Linux corrige une faille de pare-feu vieille de 20 ans",
+   "link": "https://www.zataz.com/linux-corrige-une-faille-de-pare-feu-vieille-de-20-ans/",
+   "description": "CVE-2026-139281 permet de contourner le pare-feu Linux via IPv6. Versions corrigées et suivi par distribution.",
+   "date": "2026-12-07T12:58:24.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "DoorDash piraté avec l’aide de l’IA, des données clients dérobées",
+   "link": "https://www.zataz.com/doordash-pirate-avec-laide-de-lia-des-donnees-clients-derobees/",
+   "description": "DoorDash a révélé le 3 décembre 2026 une fuite de données touchant des clients de sa plateforme de livraison. Selon l’entreprise, les pirates ont utilisé des outils automatisés d’intelligence artificielle pour accéder à ses systèmes. Des noms, des numéros de téléphone et des adresses de livraison figurent parmi les informations dérobées. DoorDash a découvert l’intrusion […]",
+   "date": "2026-12-07T12:45:03.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "OutsideIn : la protection cachée de Windows 11 qui bloque même les admins a déjà été contournée",
+   "link": "https://www.it-connect.fr/outsidein-windows-11-protection-processus/",
+   "description": "OutsideIn, une protection non documentée de Windows 11, empêche même les administrateurs de lire la mémoire d'un processus. Un chercheur l'a déjà contournée. Le post OutsideIn : la protection cachée de Windows 11 qui bloque même les admins a déjà été contournée a été publié sur IT-Connect .",
+   "date": "2026-12-07T12:36:00.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Handala revendique le piratage de prisons américaines",
+   "link": "https://www.zataz.com/handala-revendique-le-piratage-de-prisons-americaines/",
+   "description": "Handala revendique le piratage de prisons américaines. Données volées et menace confirmée.",
+   "date": "2026-12-07T11:52:22.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "GTA 6 sur PC, des domaines suspects imitent Rockstar",
+   "link": "https://www.zataz.com/gta-6-sur-pc-des-domaines-suspects-imitent-rockstar/",
+   "description": "GTA 6 sur PC reste sans date officielle. Des domaines imitent Rockstar. Comment repérer les pièges.",
+   "date": "2026-12-07T11:03:43.000Z"
+  },
   {
    "src": "IT-Connect",
    "title": "ARTEX : le honeypot ArtexPot pirate les agents IA qui l’attaquent !",
@@ -65,39 +121,11 @@
    "date": "2026-12-04T15:55:37.000Z"
   },
   {
-   "src": "ZATAZ",
-   "title": "Chiffrement post-quantique : pourquoi accélérer ?",
-   "link": "https://www.zataz.com/chiffrement-post-quantique-pourquoi-accelerer/",
-   "description": "Il y a une dizaine d’années, j’évoquais sur ZATAZ l’avenir du chiffrement bancaire. Aujourd’hui, la NSA et huit géants de la tech pressent les organisations d’accélérer leur transition. Le 2 décembre 2026, la NSA a demandé aux responsables des systèmes de sécurité nationale américains d’accélérer leur passage à la cryptographie post-quantique. Le même jour, Amazon, […]",
-   "date": "2026-12-04T15:28:48.000Z"
-  },
-  {
    "src": "IT-Connect",
    "title": "Certificats TLS : Chrome ne fera plus confiance aux autorités de certification en P-256 dès le 15 mars 2027",
    "link": "https://www.it-connect.fr/chrome-certificats-tls-autorites-certification-p-256/",
    "description": "Dès le 15 mars 2027, Chrome ne fera plus confiance aux certificats TLS émis par une autorité de certification en P-256. Voici comment vérifier vos sites. Le post Certificats TLS : Chrome ne fera plus confiance aux autorités de certification en P-256 dès le 15 mars 2027 a été publié sur IT-Connect .",
    "date": "2026-12-04T15:04:38.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Fuite de données : le champagne piraté avant Noël ?",
-   "link": "https://www.zataz.com/fuite-de-donnees-le-champagne-pirate-avant-noel/",
-   "description": "Chimera revendique une fuite de données de Champagne.fr avant Noël. La piste Angel_Batista reste à confirmer.",
-   "date": "2026-12-04T12:45:03.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "BlackHatSect0r et DXQRTXX : la Belgique et le Canada dans le viseur",
-   "link": "https://www.zataz.com/blackhatsect0r-et-dxqrtxx-la-belgique-et-le-canada-dans-le-viseur/",
-   "description": "BlackHatSect0r et DXQRTXX : plus d'un million de fiches revendiquées en Belgique et des systèmes industriels ciblés au Canada.",
-   "date": "2026-12-04T12:28:44.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "L’UE sanctionne NoName057(16) et la Social Design Agency",
-   "link": "https://www.zataz.com/lue-sanctionne-noname05716-et-la-social-design-agency/",
-   "description": "L’UE sanctionne NoName057(16), la Social Design Agency et 30 personnes pour cyberattaques et ingérences russes.",
-   "date": "2026-12-04T11:50:03.000Z"
   },
   {
    "src": "IT-Connect",
@@ -121,13 +149,6 @@
    "date": "2026-12-03T08:21:51.000Z"
   },
   {
-   "src": "ZATAZ",
-   "title": "Cyberattaque à la BRED : une fuite de données confirmée",
-   "link": "https://www.zataz.com/cyberattaque-a-la-bred-une-fuite-de-donnees-confirmee/",
-   "description": "La BRED Banque Populaire a suspendu sa banque en ligne et certaines opérations après une fuite de données. Ses premières vérifications n’ont révélé aucune transaction frauduleuse liée à l’attaque. Aprés Binance, aprés Arkéa et de nombreuses autres banques, c’est au tour de de la BRED Banque Populaire d’être visé par une cyber attaque. L’institution bancaire […]",
-   "date": "2026-12-03T05:32:25.000Z"
-  },
-  {
    "src": "IT-Connect",
    "title": "Microsoft Store : de fausses applications 2FA et IA cachaient une porte dérobée",
    "link": "https://www.it-connect.fr/microsoft-store-fausses-applications-2fa-porte-derobee/",
@@ -135,95 +156,74 @@
    "date": "2026-12-03T05:32:00.000Z"
   },
   {
-   "src": "IT-Connect",
-   "title": "Shadow à l’arrêt depuis dimanche : une attaque attribuée à des agents IA visait ses GPU",
-   "link": "https://www.it-connect.fr/shadow-pc-cyberattaque-agents-ia/",
-   "description": "Shadow a coupé ses services après une cyberattaque visant ses GPU, attribuée à des agents IA. Données, retour du service : voici ce que l'on sait. Le post Shadow à l’arrêt depuis dimanche : une attaque attribuée à des agents IA visait ses GPU a été publié sur IT-Connect .",
-   "date": "2026-12-02T20:27:58.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "USB2Shell (CVE-2026-98232) : une clé USB piégée suffit pour devenir root sur Linux",
-   "link": "https://www.it-connect.fr/usb2shell-cve-2026-98232-faille-noyau-linux-usb-root/",
-   "description": "USB2Shell (CVE-2026-98232) : une faille du noyau Linux 6.5+ permet à un périphérique USB piégé d'obtenir un accès root, même sur une machine verrouillée. Le post USB2Shell (CVE-2026-98232) : une clé USB piégée suffit pour devenir root sur Linux a été publié sur IT-Connect .",
-   "date": "2026-12-02T12:26:47.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "Fuite de données ARTE : 577 000 adresses e-mail exposées, vérifiez si vous êtes concerné",
-   "link": "https://www.it-connect.fr/arte-fuite-donnees-educarte-have-i-been-pwned/",
-   "description": "Près de 577 000 adresses e-mail d'Educ'ARTE, ARTE VOD et de la Médiathèque Numérique figurent désormais dans Have I Been Pwned. Voici ce que l'on sait. Le post Fuite de données ARTE : 577 000 adresses e-mail exposées, vérifiez si vous êtes concerné a été publié sur IT-Connect .",
-   "date": "2026-12-02T08:54:00.000Z"
+   "src": "CERT-FR (ANSSI)",
+   "title": "Vulnérabilité dans les produits Atlassian (02 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1652/",
+   "description": "Une vulnérabilité a été découverte dans les produits Atlassian. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "date": "2026-12-02T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans OpenOffice (01 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1649/",
-   "description": "De multiples vulnérabilités ont été découvertes dans OpenOffice. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à l'intégrité des données.",
-   "date": "2026-12-01T00:00:00.000Z"
+   "title": "Vulnérabilité dans OpenOffice (02 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1654/",
+   "description": "Une vulnérabilité a été découverte dans OpenOffice. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
+   "date": "2026-12-02T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Vulnérabilité dans Samba (01 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1650/",
-   "description": "Une vulnérabilité a été découverte dans Samba. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données.",
-   "date": "2026-12-01T00:00:00.000Z"
+   "title": "Multiples vulnérabilités dans Google Chrome (02 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1653/",
+   "description": "De multiples vulnérabilités ont été découvertes dans Google Chrome. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+   "date": "2026-12-02T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans Shibboleth Service Provider (01 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1648/",
-   "description": "De multiples vulnérabilités ont été découvertes dans Shibboleth Service Provider. Elles permettent à un attaquant de provoquer une injection SQL (SQLi) et un contournement de la politique de sécurité.",
-   "date": "2026-12-01T00:00:00.000Z"
+   "title": "Multiples vulnérabilités dans les produits Elastic (02 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1659/",
+   "description": "De multiples vulnérabilités ont été découvertes dans les produits Elastic. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+   "date": "2026-12-02T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans les produits Foxit (01 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1647/",
-   "description": "De multiples vulnérabilités ont été découvertes dans les produits Foxit. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
-   "date": "2026-12-01T00:00:00.000Z"
+   "title": "Multiples vulnérabilités dans OpenSSL (02 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1656/",
+   "description": "De multiples vulnérabilités ont été découvertes dans OpenSSL. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à l'intégrité des données et un contournement de la politique de sécurité.",
+   "date": "2026-12-02T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Bulletin d'actualité CERTFR-2026-ACT-050 (30 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-050/",
-   "description": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'application des...",
-   "date": "2026-11-30T00:00:00.000Z"
+   "title": "Multiples vulnérabilités dans F5 NGINX (18 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-017/",
+   "description": "Le 18 novembre 2026, F5 a publié deux avis de sécurité concernant les vulnérabilités CVE-2026-123633 et CVE-2026-123007. Celles-ci affectent NGINX Open Source et NGINX Plus permettent à un attaquant non authentifié d'exécuter du code à distance, en utilisant le protocole HTTP en version 2. Le...",
+   "date": "2026-11-18T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans Apache Struts (30 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1645/",
-   "description": "De multiples vulnérabilités ont été découvertes dans Apache Struts. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
-   "date": "2026-11-30T00:00:00.000Z"
+   "title": "Vulnérabilité dans Oracle Java SE (18 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016/",
+   "description": "Le 17 novembre 2026, Oracle a publié un avis de sécurité concernant la vulnérabilité CVE-2026-114938, surnommée *java4shell*, qui affecte le décodeur Base64 de OpenJDK sur les processeurs x86-64 supportant AVX-512 VBMI. Celle-ci permet à un attaquant de provoquer une exécution de code arbitraire...",
+   "date": "2026-11-18T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Vulnérabilité dans les produits HPE Aruba Networking (30 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1643/",
-   "description": "Une vulnérabilité a été découverte dans les produits HPE Aruba Networking. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
-   "date": "2026-11-30T00:00:00.000Z"
+   "title": "[MàJ] Vulnérabilité dans OpenSSH (05 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-015/",
+   "description": "[Mise à jour du 6 novembre 2026] Cette vulnérabilité porte l'identifiant CVE-2026-123158. Alpine a publié un bulletin de sécurité (cf. section Documentation) concernant cette vulnérabilité. Le CERT-FR précise que toute installation de correctif ou modification de la configuration doit...",
+   "date": "2026-11-05T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans GLPI (30 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1646/",
-   "description": "De multiples vulnérabilités ont été découvertes dans GLPI. Elles permettent à un attaquant de provoquer une élévation de privilèges et une injection de code indirecte à distance (XSS).",
-   "date": "2026-11-30T00:00:00.000Z"
+   "title": "[Màj] Multiples vulnérabilités dans PHP (21 octobre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-014/",
+   "description": "**[Mise à jour du 26 octobre 2026]** Le 23 octobre 2026, PHP a publié un avis de sécurité concernant la vulnérabilité CVE-2026-115560. Celle-ci permet une exécution de code arbitraire à distance. L'éditeur estime que les conditions d'exploitation exigent une combinaison d'options de configuration...",
+   "date": "2026-10-21T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans les produits Cisco (30 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1644/",
-   "description": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
-   "date": "2026-11-30T00:00:00.000Z"
-  },
-  {
-   "src": "CERT-FR (ANSSI)",
-   "title": "Incident de sécurité ciblant les contrôleurs à distance des installations de réfrigération (12 octobre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-012/",
-   "description": "Le CERT-FR a connaissance de nombreuses compromissions des controleurs à distance d'installation de réfrigération Danfoss série AK-SM, AK-SC ainsi que Copeland xweb et Dixell xweb. De manière générale l'exposition d'une interface de gestion sur Internet est contraire aux bonnes pratiques.",
-   "date": "2026-10-12T00:00:00.000Z"
+   "title": "[MàJ] Multiples vulnérabilités dans Ivanti Connect Secure (ICS) (14 octobre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-013/",
+   "description": "[Mise à jour du 2 novembre 2026] Le 29 octobre 2026, Ivanti a mis à jour son avis de sécurité du 13 octobre 2026 pour ajouter deux vulnérabilités (CVE-2026-111357 et CVE-2026-118527). Celles-ci permettent à un attaquant authentifié d'élever ses privilèges et de téléverser un fichier arbitraire...",
+   "date": "2026-10-14T00:00:00.000Z"
   }
  ]
 }
