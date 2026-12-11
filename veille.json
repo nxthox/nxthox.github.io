@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:27:31.345Z",
+ "updated": "2026-12-11T08:21:06.451Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -15,6 +15,20 @@
   }
  ],
  "items": [
+  {
+   "src": "IT-Connect",
+   "title": "Piratage du FBI par ShinyHunters : au moins 100 000 personnes touchées, à cause d’un correctif oublié",
+   "link": "https://www.it-connect.fr/piratage-fbi-shinyhunters-100000-victimes/",
+   "description": "Le piratage du FBI par ShinyHunters a exposé les données d'au moins 100 000 personnes, dont des dossiers de la Maison-Blanche. En cause, un correctif oublié. Le post Piratage du FBI par ShinyHunters : au moins 100 000 personnes touchées, à cause d’un correctif oublié a été publié sur IT-Connect .",
+   "date": "2026-12-11T07:52:47.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "IIS : Microsoft corrige en urgence une faille zero-day identifiée dans la foulée de NemesIIS",
+   "link": "https://www.it-connect.fr/cve-2026-105519-iis-faille-zero-day-correctif-urgence/",
+   "description": "Microsoft a corrigé en urgence la faille zero-day CVE-2026-105519 dans IIS, déjà exploitée et liée à NemesIIS. Voici comment protéger vos serveurs. Le post IIS : Microsoft corrige en urgence une faille zero-day identifiée dans la foulée de NemesIIS a été publié sur IT-Connect .",
+   "date": "2026-12-11T07:10:05.000Z"
+  },
   {
    "src": "IT-Connect",
    "title": "HashiCorp suspend HCP Terraform après une intrusion, quatre jours après le piratage de sa CI",
@@ -189,20 +203,6 @@
    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1687/",
    "description": "De multiples vulnérabilités ont été découvertes dans Google Android. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
    "date": "2026-12-08T00:00:00.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "Exchange Server : cette faille zero-day dans Outlook Web Access permet de lire vos e-mails",
-   "link": "https://www.it-connect.fr/cve-2026-145693-exchange-zero-day-owa/",
-   "description": "La faille CVE-2026-145693 dans OWA d'Exchange Server SE est déjà exploitée et toujours sans correctif. Voici comment activer la mesure d'atténuation officielle. Le post Exchange Server : cette faille zero-day dans Outlook Web Access permet de lire vos e-mails a été publié sur IT-Connect .",
-   "date": "2026-12-07T20:45:00.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "TeamViewer bloque les nouvelles connexions vers ses clients vulnérables, à cause d’une faille critique",
-   "link": "https://www.it-connect.fr/teamviewer-faille-cve-2026-125690/",
-   "description": "TeamViewer a corrigé une vulnérabilité critique (CVE-2026-125690) et filtré les connexions vers les clients vulnérables par précaution. Le post TeamViewer bloque les nouvelles connexions vers ses clients vulnérables, à cause d’une faille critique a été publié sur IT-Connect .",
-   "date": "2026-12-07T15:49:26.000Z"
   },
   {
    "src": "ZATAZ",
