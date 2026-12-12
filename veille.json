@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T02:12:51.030Z",
+ "updated": "2026-12-12T17:47:33.763Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -15,6 +15,13 @@
   }
  ],
  "items": [
+  {
+   "src": "ZATAZ",
+   "title": "Agence de communication piratée, journalistes ciblés",
+   "link": "https://www.zataz.com/agence-de-communication-piratee-journalistes-cibles/",
+   "description": "Le 8 décembre 2026, une agence de communication française piratée a servi de relais à un hameçonnage ciblant des journalistes. Cet article Agence de communication piratée, journalistes ciblés est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-12T09:50:51.000Z"
+  },
   {
    "src": "ZATAZ",
    "title": "Printemps et Le Five : des données personnelles en vente, par un pirate informatique ?",
@@ -210,13 +217,6 @@
    "link": "https://www.zataz.com/des-failles-dans-des-pilotes-nvidia-secondent-des-pirates/",
    "description": "NHN Cloud confirme une intrusion liée à des pilotes NVIDIA. L’hébergeur enquête sur les données exposées. Cet article Des failles dans des pilotes NVIDIA secondent des pirates est apparu en premier sur ZATAZ.COM .",
    "date": "2026-12-08T08:14:16.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Quand l’IA s’attaque aux retraités",
-   "link": "https://www.zataz.com/quand-lia-sattaque-aux-retraites/",
-   "description": "Une association de retraités suspend des services en ligne pour renforcer sa sécurité face à l’IA et alerte ses adhérents sur les fraudes. Cet article Quand l&rsquo;IA s&rsquo;attaque aux retraités est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-08T08:05:53.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
