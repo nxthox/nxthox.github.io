@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:21:06.451Z",
+ "updated": "2026-12-12T02:12:51.030Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -15,6 +15,55 @@
   }
  ],
  "items": [
+  {
+   "src": "ZATAZ",
+   "title": "Printemps et Le Five : des données personnelles en vente, par un pirate informatique ?",
+   "link": "https://www.zataz.com/printemps-et-le-five-des-donnees-personnelles-en-vente-par-un-pirate-informatique/",
+   "description": "Printemps.com et LeFive.fr : un pirate informatique revendique la vente de centaines de milliers de données personnelles en France. Cet article Printemps et Le Five : des données personnelles en vente, par un pirate informatique ? est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-11T16:24:22.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "RuView détecte les mouvements par Wi-Fi, sans caméra",
+   "link": "https://www.zataz.com/ruview-detecte-les-mouvements-par-wi-fi-sans-camera/",
+   "description": "RuView détecte des mouvements par Wi-Fi sans caméra. Ce que montrent ses tests et ce que la domotique peut révéler. Cet article RuView détecte les mouvements par Wi-Fi, sans caméra est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-11T15:43:34.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Cyberattaques assistées par l’IA : la piste Artex",
+   "link": "https://www.zataz.com/cyberattaques-assistees-par-lia-la-piste-artex/",
+   "description": "De DoorDash au Cyber Command, ZATAZ revient sur les cyberattaques assistées par l’IA et vérifie la piste Artex. Cet article Cyberattaques assistées par l’IA : la piste Artex est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-11T15:18:45.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Fuites à la DGFiP : six mois pour répondre à la CNIL",
+   "link": "https://www.zataz.com/fuites-a-la-dgfip-six-mois-pour-repondre-a-la-cnil/",
+   "description": "Fuites à la DGFiP : la CNIL impose six mois de mise en conformité. Décryptage des manquements et des priorités. Cet article Fuites à la DGFiP : six mois pour répondre à la CNIL est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-11T14:46:32.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "h2oodwink : une faille critique dans HTTP/2 permet de prendre le contrôle des serveurs Apache",
+   "link": "https://www.it-connect.fr/h2oodwink-faille-apache-cve-2026-137827/",
+   "description": "h2oodwink (CVE-2026-137827) : une faille critique dans le module HTTP/2 d'Apache permet d'exécuter du code à distance. Voici comment vous protéger. Le post h2oodwink : une faille critique dans HTTP/2 permet de prendre le contrôle des serveurs Apache a été publié sur IT-Connect .",
+   "date": "2026-12-11T14:27:05.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Vshell, des serveurs pirates exposent leurs cibles",
+   "link": "https://www.zataz.com/vshell-des-serveurs-pirates-exposent-leurs-cibles/",
+   "description": "Des consoles Vshell révèlent des cibles en Afrique, en Asie et en Amérique latine. Cet article Vshell, des serveurs pirates exposent leurs cibles est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-11T12:50:36.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "Anthropic interdit d’utiliser Claude pour développer de nouvelles attaques contre le chiffrement",
+   "link": "https://www.it-connect.fr/anthropic-claude-interdit-attaques-chiffrement/",
+   "description": "Anthropic interdit d'utiliser Claude pour développer de nouvelles attaques contre la cryptographie. Ce qui est bloqué, ce qui reste permis : voici la réponse. Le post Anthropic interdit d’utiliser Claude pour développer de nouvelles attaques contre le chiffrement a été publié sur IT-Connect .",
+   "date": "2026-12-11T08:31:00.000Z"
+  },
   {
    "src": "IT-Connect",
    "title": "Piratage du FBI par ShinyHunters : au moins 100 000 personnes touchées, à cause d’un correctif oublié",
@@ -73,9 +122,51 @@
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans Google Chrome (09 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1696/",
-   "description": "De multiples vulnérabilités ont été découvertes dans Google Chrome. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+   "title": "Vulnérabilité dans les produits Belden (09 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1706/",
+   "description": "Une vulnérabilité a été découverte dans les produits Belden. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "date": "2026-12-09T00:00:00.000Z"
+  },
+  {
+   "src": "CERT-FR (ANSSI)",
+   "title": "Multiples vulnérabilités dans Node.js (09 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1705/",
+   "description": "De multiples vulnérabilités ont été découvertes dans Node.js. Elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
+   "date": "2026-12-09T00:00:00.000Z"
+  },
+  {
+   "src": "CERT-FR (ANSSI)",
+   "title": "Multiples vulnérabilités dans Curl (09 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1707/",
+   "description": "De multiples vulnérabilités ont été découvertes dans Curl. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
+   "date": "2026-12-09T00:00:00.000Z"
+  },
+  {
+   "src": "CERT-FR (ANSSI)",
+   "title": "Multiples vulnérabilités dans Laravel (09 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1708/",
+   "description": "De multiples vulnérabilités ont été découvertes dans Laravel. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
+   "date": "2026-12-09T00:00:00.000Z"
+  },
+  {
+   "src": "CERT-FR (ANSSI)",
+   "title": "Multiples vulnérabilités dans les produits F5 (09 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1712/",
+   "description": "De multiples vulnérabilités ont été découvertes dans les produits F5. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données. F5 indique que les vulnérabilités...",
+   "date": "2026-12-09T00:00:00.000Z"
+  },
+  {
+   "src": "CERT-FR (ANSSI)",
+   "title": "Vulnérabilité dans Microsoft Office (09 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1709/",
+   "description": "Une vulnérabilité a été découverte dans Microsoft Office. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+   "date": "2026-12-09T00:00:00.000Z"
+  },
+  {
+   "src": "CERT-FR (ANSSI)",
+   "title": "Multiples vulnérabilités dans les produits Adobe (09 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1703/",
+   "description": "De multiples vulnérabilités ont été découvertes dans les produits Adobe. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
    "date": "2026-12-09T00:00:00.000Z"
   },
   {
@@ -96,134 +187,43 @@
    "src": "ZATAZ",
    "title": "Des identifiants Azure API Management dérobés",
    "link": "https://www.zataz.com/des-identifiants-azure-api-management-derobes/",
-   "description": "Une faille exploitée dans Azure API Management a exposé des identifiants.",
+   "description": "Une faille exploitée dans Azure API Management a exposé des identifiants. Cet article Des identifiants Azure API Management dérobés est apparu en premier sur ZATAZ.COM .",
    "date": "2026-12-08T09:15:09.000Z"
   },
   {
    "src": "ZATAZ",
    "title": "NRG Energy divulgue un vol de données clients",
    "link": "https://www.zataz.com/nrg-energy-divulgue-un-vol-de-donnees-clients/",
-   "description": "NRG Energy signale un vol de données de clients et de prospects. Ses centrales électriques restent opérationnelles.",
+   "description": "NRG Energy signale un vol de données de clients et de prospects. Ses centrales électriques restent opérationnelles. Cet article NRG Energy divulgue un vol de données clients est apparu en premier sur ZATAZ.COM .",
    "date": "2026-12-08T09:00:10.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "G.SKILL piraté : le logiciel RGB de ses barrettes de RAM cachait un malware",
-   "link": "https://www.it-connect.fr/gskill-site-pirate-trident-z-lighting-control-porte-derobee/",
-   "description": "Le site officiel de G.SKILL a distribué une version piégée de Trident Z Lighting Control, avec une porte dérobée pour Windows. Voici ce qu'il faut savoir. Le post G.SKILL piraté : le logiciel RGB de ses barrettes de RAM cachait un malware a été publié sur IT-Connect .",
-   "date": "2026-12-08T08:58:00.000Z"
   },
   {
    "src": "ZATAZ",
    "title": "LG Energy Solution relance ses usines après une attaque",
    "link": "https://www.zataz.com/lg-energy-solution-relance-ses-usines-apres-une-attaque/",
-   "description": "Après une cyberattaque, LG Energy Solution a arrêté ses usines de batteries et reprend sa production après contrôle.",
+   "description": "Après une cyberattaque, LG Energy Solution a arrêté ses usines de batteries et reprend sa production après contrôle. Cet article LG Energy Solution relance ses usines après une attaque est apparu en premier sur ZATAZ.COM .",
    "date": "2026-12-08T08:37:35.000Z"
   },
   {
    "src": "ZATAZ",
    "title": "Des failles dans des pilotes NVIDIA secondent des pirates",
    "link": "https://www.zataz.com/des-failles-dans-des-pilotes-nvidia-secondent-des-pirates/",
-   "description": "NHN Cloud confirme une intrusion liée à des pilotes NVIDIA. L’hébergeur enquête sur les données exposées.",
+   "description": "NHN Cloud confirme une intrusion liée à des pilotes NVIDIA. L’hébergeur enquête sur les données exposées. Cet article Des failles dans des pilotes NVIDIA secondent des pirates est apparu en premier sur ZATAZ.COM .",
    "date": "2026-12-08T08:14:16.000Z"
   },
   {
    "src": "ZATAZ",
    "title": "Quand l’IA s’attaque aux retraités",
    "link": "https://www.zataz.com/quand-lia-sattaque-aux-retraites/",
-   "description": "Une association de retraités suspend des services en ligne pour renforcer sa sécurité face à l’IA et alerte ses adhérents sur les fraudes.",
+   "description": "Une association de retraités suspend des services en ligne pour renforcer sa sécurité face à l’IA et alerte ses adhérents sur les fraudes. Cet article Quand l&rsquo;IA s&rsquo;attaque aux retraités est apparu en premier sur ZATAZ.COM .",
    "date": "2026-12-08T08:05:53.000Z"
   },
   {
-   "src": "ZATAZ",
-   "title": "Godfather Tech, la fraude bancaire sur Android",
-   "link": "https://www.zataz.com/godfather-tech-la-fraude-bancaire-sur-android/",
-   "description": "Godfather Tech, un kit Android qui imite 182 banques et 38 services crypto ou de paiement... et piégé par l'auteur !",
-   "date": "2026-12-08T07:43:39.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Des domaines suspects imitent des sites éducatifs",
-   "link": "https://www.zataz.com/des-domaines-suspects-imitent-des-sites-educatifs/",
-   "description": "ZATAZ repère des domaines proches de sites éducatifs. Quels risques de phishing et comment vérifier un courriel ?",
-   "date": "2026-12-08T07:13:33.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "Telegram : un simple message vocal pouvait pirater votre appareil à cause de cette faille",
-   "link": "https://www.it-connect.fr/telegram-faille-rce-message-vocal-ffmpeg/",
-   "description": "Écouter un message vocal Telegram piégé suffisait pour exécuter du code sur votre appareil. Pavel Durov évoque une faille déjà patchée dans FFmpeg. Le post Telegram : un simple message vocal pouvait pirater votre appareil à cause de cette faille a été publié sur IT-Connect .",
-   "date": "2026-12-08T05:20:00.000Z"
-  },
-  {
    "src": "CERT-FR (ANSSI)",
-   "title": "Vulnérabilité dans Microsoft Windows (08 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1690/",
-   "description": "Une vulnérabilité a été découverte dans Microsoft Windows. Elle permet à un attaquant de provoquer une élévation de privilèges.",
-   "date": "2026-12-08T00:00:00.000Z"
-  },
-  {
-   "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans les produits Schneider Electric (08 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1689/",
-   "description": "De multiples vulnérabilités ont été découvertes dans les produits Schneider Electric. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance.",
-   "date": "2026-12-08T00:00:00.000Z"
-  },
-  {
-   "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans Apereo CAS (08 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1685/",
-   "description": "De multiples vulnérabilités ont été découvertes dans Apereo CAS. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
-   "date": "2026-12-08T00:00:00.000Z"
-  },
-  {
-   "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans les produits Siemens (08 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1688/",
-   "description": "De multiples vulnérabilités ont été découvertes dans les produits Siemens. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-   "date": "2026-12-08T00:00:00.000Z"
-  },
-  {
-   "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans les produits SAP (08 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1691/",
-   "description": "De multiples vulnérabilités ont été découvertes dans les produits SAP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une falsification de requêtes côté serveur (SSRF).",
-   "date": "2026-12-08T00:00:00.000Z"
-  },
-  {
-   "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans Elastic Cloud sur Kubernetes (08 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1686/",
-   "description": "De multiples vulnérabilités ont été découvertes dans Elastic Cloud sur Kubernetes. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
-   "date": "2026-12-08T00:00:00.000Z"
-  },
-  {
-   "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans Google Android (08 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1687/",
-   "description": "De multiples vulnérabilités ont été découvertes dans Google Android. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
-   "date": "2026-12-08T00:00:00.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Football : une nouvelle fausse billetterie imite la FFF",
-   "link": "https://www.zataz.com/football-une-nouvelle-fausse-billetterie-imite-la-fff/",
-   "description": "Une fausse billetterie FFF propose des places pour les futurs matchs des équipes de France.",
-   "date": "2026-12-07T13:27:23.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Linux corrige une faille de pare-feu vieille de 20 ans",
-   "link": "https://www.zataz.com/linux-corrige-une-faille-de-pare-feu-vieille-de-20-ans/",
-   "description": "CVE-2026-139281 permet de contourner le pare-feu Linux via IPv6. Versions corrigées et suivi par distribution.",
-   "date": "2026-12-07T12:58:24.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "DoorDash piraté avec l’aide de l’IA, des données clients dérobées",
-   "link": "https://www.zataz.com/doordash-pirate-avec-laide-de-lia-des-donnees-clients-derobees/",
-   "description": "DoorDash a révélé le 3 décembre 2026 une fuite de données touchant des clients de sa plateforme de livraison. Selon l’entreprise, les pirates ont utilisé des outils automatisés d’intelligence artificielle pour accéder à ses systèmes. Des noms, des numéros de téléphone et des adresses de livraison figurent parmi les informations dérobées. DoorDash a découvert l’intrusion […]",
-   "date": "2026-12-07T12:45:03.000Z"
+   "title": "Multiples vulnérabilités dans les produits Mitel (19 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1569/",
+   "description": "De multiples vulnérabilités ont été découvertes dans les produits Mitel. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
+   "date": "2026-11-19T00:00:00.000Z"
   }
  ]
 }
