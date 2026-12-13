@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:21:37.133Z",
+ "updated": "2026-12-13T23:31:45.431Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -15,6 +15,13 @@
   }
  ],
  "items": [
+  {
+   "src": "ZATAZ",
+   "title": "Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions",
+   "link": "https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/",
+   "description": "Bercy suspend ses services informatiques après une cyberattaque. Microsoft confirme l’usage d’ARTEX contre NemesIIS. Cet article Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-13T07:32:24.000Z"
+  },
   {
    "src": "ZATAZ",
    "title": "Agence de communication piratée, journalistes ciblés",
@@ -210,13 +217,6 @@
    "link": "https://www.zataz.com/lg-energy-solution-relance-ses-usines-apres-une-attaque/",
    "description": "Après une cyberattaque, LG Energy Solution a arrêté ses usines de batteries et reprend sa production après contrôle. Cet article LG Energy Solution relance ses usines après une attaque est apparu en premier sur ZATAZ.COM .",
    "date": "2026-12-08T08:37:35.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Des failles dans des pilotes NVIDIA secondent des pirates",
-   "link": "https://www.zataz.com/des-failles-dans-des-pilotes-nvidia-secondent-des-pirates/",
-   "description": "NHN Cloud confirme une intrusion liée à des pilotes NVIDIA. L’hébergeur enquête sur les données exposées. Cet article Des failles dans des pilotes NVIDIA secondent des pirates est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-08T08:14:16.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
