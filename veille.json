@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:31:45.431Z",
+ "updated": "2026-12-14T12:46:34.257Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -15,6 +15,34 @@
   }
  ],
  "items": [
+  {
+   "src": "ZATAZ",
+   "title": "Des jeux vidéo pour ralentir les cyberattaques par agent IA",
+   "link": "https://www.zataz.com/agent-ia-jeu-video/",
+   "description": "Cyberattaque : un agent IA consacre 104 de ses 120 minutes à un jeu vidéo. Au fond du donjon l’attendait une fausse clé admin. Cet article Des jeux vidéo pour ralentir les cyberattaques par agent IA est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-14T11:14:17.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Piratage de l’OM et du RN : le pirate était déjà en prison !",
+   "link": "https://www.zataz.com/piratage-de-lom-et-du-rn-le-pirate-etait-deja-en-prison/",
+   "description": "Affaire 84city : un suspect interpellé, un agent IA au cœur de l’enquête et des ventes de données revendiquées. Cet article Piratage de l&rsquo;OM et du RN : le pirate était déjà en prison ! est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-14T09:27:11.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "France / Algérie : un pirate revendique des vols de données",
+   "link": "https://www.zataz.com/algerie-un-pirate-revendique-des-vols-de-donnees/",
+   "description": "Un pirate revendique des vols de données d’entreprises, notamment en Algérie. ZATAZ analyse la piste des accès NumiditCloud. Cet article France / Algérie : un pirate revendique des vols de données est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-14T08:47:54.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "Home Assistant : l’accès à distance coupé suite à des failles critiques dans orjson, patchez !",
+   "link": "https://www.it-connect.fr/home-assistant-faille-orjson-mise-a-jour-2026-12-2/",
+   "description": "Home Assistant 2026.12.2 corrige des failles critiques dans orjson, et Nabu Casa coupe l'accès à distance des versions plus anciennes. Patchez maintenant. Le post Home Assistant : l’accès à distance coupé suite à des failles critiques dans orjson, patchez ! a été publié sur IT-Connect .",
+   "date": "2026-12-14T08:05:03.000Z"
+  },
   {
    "src": "ZATAZ",
    "title": "Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions",
@@ -189,34 +217,6 @@
    "link": "https://www.it-connect.fr/patch-tuesday-decembre-2026-recapitulatif/",
    "description": "Microsoft a corrigé 1 327 failles avec le Patch Tuesday de décembre 2026, dont 105 critiques. La zero-day d'Exchange reste sans correctif : voici le récap. Le post Patch Tuesday – Décembre 2026 : 1 327 failles corrigées, mais pas la zero-day d’Exchange a été publié sur IT-Connect .",
    "date": "2026-12-08T21:23:11.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "NHN Cloud : des failles dans les pilotes NVIDIA exploitées pour pirater ses hyperviseurs",
-   "link": "https://www.it-connect.fr/nhn-cloud-piratage-pilotes-nvidia/",
-   "description": "Cyberattaque : le fournisseur cloud NHN Cloud a été piraté via des failles des pilotes GPU NVIDIA, des conteneurs jusqu'aux hyperviseurs. Le post NHN Cloud : des failles dans les pilotes NVIDIA exploitées pour pirater ses hyperviseurs a été publié sur IT-Connect .",
-   "date": "2026-12-08T12:26:00.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Des identifiants Azure API Management dérobés",
-   "link": "https://www.zataz.com/des-identifiants-azure-api-management-derobes/",
-   "description": "Une faille exploitée dans Azure API Management a exposé des identifiants. Cet article Des identifiants Azure API Management dérobés est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-08T09:15:09.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "NRG Energy divulgue un vol de données clients",
-   "link": "https://www.zataz.com/nrg-energy-divulgue-un-vol-de-donnees-clients/",
-   "description": "NRG Energy signale un vol de données de clients et de prospects. Ses centrales électriques restent opérationnelles. Cet article NRG Energy divulgue un vol de données clients est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-08T09:00:10.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "LG Energy Solution relance ses usines après une attaque",
-   "link": "https://www.zataz.com/lg-energy-solution-relance-ses-usines-apres-une-attaque/",
-   "description": "Après une cyberattaque, LG Energy Solution a arrêté ses usines de batteries et reprend sa production après contrôle. Cet article LG Energy Solution relance ses usines après une attaque est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-08T08:37:35.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
