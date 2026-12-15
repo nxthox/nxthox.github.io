@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T12:46:34.257Z",
+ "updated": "2026-12-15T10:35:52.770Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -15,6 +15,62 @@
   }
  ],
  "items": [
+  {
+   "src": "ZATAZ",
+   "title": "Une vidéo pornographique publiée sur l’ENT d’un collège",
+   "link": "https://www.zataz.com/ecole-outil-video/",
+   "description": "Onze collégiens face à une vidéo porno sur la plateforme où ils consultent leurs devoirs. Bienvenue dans les 1ers outils pro des enfants ! Cet article Une vidéo pornographique publiée sur l’ENT d’un collège est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-15T10:16:54.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "L’opération Dystopia frappe le ransomware Akira : plus de 300 serveurs saisis et un suspect arrêté",
+   "link": "https://www.it-connect.fr/akira-ransomware-operation-dystopia/",
+   "description": "Le 9 décembre 2026, l'opération Dystopia a visé le ransomware Akira : un suspect arrêté en Roumanie et plus de 300 serveurs saisis. Voici l'essentiel à retenir. Le post L’opération Dystopia frappe le ransomware Akira : plus de 300 serveurs saisis et un suspect arrêté a été publié sur IT-Connect .",
+   "date": "2026-12-15T06:49:00.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "Faille Vite (CVE-2026-140097) : une porte dérobée cible les accès Claude Code et Codex",
+   "link": "https://www.it-connect.fr/faille-vite-cve-2026-140097-porte-derobee-claude-code/",
+   "description": "Une faille critique de Vite (CVE-2026-140097) sert à cacher une porte dérobée qui vole les accès à Claude Code, Codex et Antigravity. Voici ce que l'on sait. Le post Faille Vite (CVE-2026-140097) : une porte dérobée cible les accès Claude Code et Codex a été publié sur IT-Connect .",
+   "date": "2026-12-15T06:00:48.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "iLovePDF victime d’une cyberattaque : les noms et adresses e-mail d’utilisateurs ont pu être volés",
+   "link": "https://www.it-connect.fr/ilovepdf-cyberattaque-noms-adresses-email/",
+   "description": "iLovePDF confirme une cyberattaque survenue le 3 décembre 2026 : noms, prénoms et e-mails d'utilisateurs ont pu être copiés. Voici ce que l'on sait. Le post iLovePDF victime d’une cyberattaque : les noms et adresses e-mail d’utilisateurs ont pu être volés a été publié sur IT-Connect .",
+   "date": "2026-12-14T18:13:32.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Rançongiciel Akira, une opération vise ses hébergeurs",
+   "link": "https://www.zataz.com/rancongiciel-akira-une-operation-vise-ses-hebergeurs/",
+   "description": "L’OFAC participe à l’opération contre le rançongiciel Akira. Un suspect arrêté et plus de 3 millions d’euros saisis. Cet article Rançongiciel Akira, une opération vise ses hébergeurs est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-14T17:44:50.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "SoftSeal : une faille Microsoft 365 a permis d’envoyer des e-mails de phishing au nom de 101 marques",
+   "link": "https://www.it-connect.fr/softseal-faille-microsoft-365-phishing/",
+   "description": "SoftSeal : une faille de Microsoft 365 a permis d'usurper 101 marques dans des e-mails de phishing validés par SPF et DMARC. Voici ce qu'il faut savoir. Le post SoftSeal : une faille Microsoft 365 a permis d’envoyer des e-mails de phishing au nom de 101 marques a été publié sur IT-Connect .",
+   "date": "2026-12-14T17:18:08.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Main Square d’Arras, gare aux arnaques",
+   "link": "https://www.zataz.com/main-square-darras-gare-aux-arnaques/",
+   "description": "Main Square d’Arras, gare aux arnaques. ZATAZ vous décortique la conversation entre un escroc et une maman qui souhaite des billets. Cet article Main Square d’Arras, gare aux arnaques est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-14T14:01:04.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Réseaux sociaux avant 15 ans : le projet français relancé",
+   "link": "https://www.zataz.com/reseaux-sociaux-avant-15-ans-le-projet-francais-relance/",
+   "description": "Bruxelles laisse la France poursuivre son projet de restriction des réseaux sociaux avant 15 ans. Cet article Réseaux sociaux avant 15 ans : le projet français relancé est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-14T13:18:49.000Z"
+  },
   {
    "src": "ZATAZ",
    "title": "Des jeux vidéo pour ralentir les cyberattaques par agent IA",
@@ -52,38 +108,17 @@
   },
   {
    "src": "ZATAZ",
+   "title": "Agents de code IA : imposez une validation humaine avant chaque mise en production",
+   "link": "https://www.zataz.com/agents-de-code-ia-imposez-une-validation-humaine-avant-chaque-mise-en-production/",
+   "description": "Les agents de code comme Claude Code, Codex ou OpenCode produisent désormais de vraies modifications. La difficulté n’est plus d’écrire le code. Elle consiste à répondre à quatre questions : qui a demandé la modification, ce qui a été exécuté, qui l’a validée, ce qui est parti en production. Une validation humaine intégrée au workflow y […] Cet article Agents de code IA : imposez une validation hu",
+   "date": "2026-12-12T15:51:34.000Z"
+  },
+  {
+   "src": "ZATAZ",
    "title": "Agence de communication piratée, journalistes ciblés",
    "link": "https://www.zataz.com/agence-de-communication-piratee-journalistes-cibles/",
    "description": "Le 8 décembre 2026, une agence de communication française piratée a servi de relais à un hameçonnage ciblant des journalistes. Cet article Agence de communication piratée, journalistes ciblés est apparu en premier sur ZATAZ.COM .",
    "date": "2026-12-12T09:50:51.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Printemps et Le Five : des données personnelles en vente, par un pirate informatique ?",
-   "link": "https://www.zataz.com/printemps-et-le-five-des-donnees-personnelles-en-vente-par-un-pirate-informatique/",
-   "description": "Printemps.com et LeFive.fr : un pirate informatique revendique la vente de centaines de milliers de données personnelles en France. Cet article Printemps et Le Five : des données personnelles en vente, par un pirate informatique ? est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-11T16:24:22.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "RuView détecte les mouvements par Wi-Fi, sans caméra",
-   "link": "https://www.zataz.com/ruview-detecte-les-mouvements-par-wi-fi-sans-camera/",
-   "description": "RuView détecte des mouvements par Wi-Fi sans caméra. Ce que montrent ses tests et ce que la domotique peut révéler. Cet article RuView détecte les mouvements par Wi-Fi, sans caméra est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-11T15:43:34.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Cyberattaques assistées par l’IA : la piste Artex",
-   "link": "https://www.zataz.com/cyberattaques-assistees-par-lia-la-piste-artex/",
-   "description": "De DoorDash au Cyber Command, ZATAZ revient sur les cyberattaques assistées par l’IA et vérifie la piste Artex. Cet article Cyberattaques assistées par l’IA : la piste Artex est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-11T15:18:45.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Fuites à la DGFiP : six mois pour répondre à la CNIL",
-   "link": "https://www.zataz.com/fuites-a-la-dgfip-six-mois-pour-repondre-a-la-cnil/",
-   "description": "Fuites à la DGFiP : la CNIL impose six mois de mise en conformité. Décryptage des manquements et des priorités. Cet article Fuites à la DGFiP : six mois pour répondre à la CNIL est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-11T14:46:32.000Z"
   },
   {
    "src": "IT-Connect",
@@ -91,13 +126,6 @@
    "link": "https://www.it-connect.fr/h2oodwink-faille-apache-cve-2026-137827/",
    "description": "h2oodwink (CVE-2026-137827) : une faille critique dans le module HTTP/2 d'Apache permet d'exécuter du code à distance. Voici comment vous protéger. Le post h2oodwink : une faille critique dans HTTP/2 permet de prendre le contrôle des serveurs Apache a été publié sur IT-Connect .",
    "date": "2026-12-11T14:27:05.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Vshell, des serveurs pirates exposent leurs cibles",
-   "link": "https://www.zataz.com/vshell-des-serveurs-pirates-exposent-leurs-cibles/",
-   "description": "Des consoles Vshell révèlent des cibles en Afrique, en Asie et en Amérique latine. Cet article Vshell, des serveurs pirates exposent leurs cibles est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-11T12:50:36.000Z"
   },
   {
    "src": "IT-Connect",
@@ -126,34 +154,6 @@
    "link": "https://www.it-connect.fr/hcp-terraform-suspendu-intrusion-hashicorp/",
    "description": "HashiCorp a suspendu HCP Terraform (ex-Terraform Cloud) le 9 décembre 2026 après une intrusion, sur fond de vol de secrets dans sa CI. Voici ce que l'on sait. Le post HashiCorp suspend HCP Terraform après une intrusion, quatre jours après le piratage de sa CI a été publié sur IT-Connect .",
    "date": "2026-12-10T08:54:00.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "Cyberattaque Nestlé : deux groupes de pirates revendiquent le vol de son annuaire Entra ID",
-   "link": "https://www.it-connect.fr/nestle-cyberattaque-emperador-the-cabal/",
-   "description": "Nestlé enquête sur une possible cyberattaque revendiquée par Emperador et The CABAL, qui affirment détenir près d'un million de comptes Entra ID. Le post Cyberattaque Nestlé : deux groupes de pirates revendiquent le vol de son annuaire Entra ID a été publié sur IT-Connect .",
-   "date": "2026-12-10T07:58:00.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "Linux : cette faille de glibc vieille de 26 ans pourrait permettre une élévation de privilèges (CVE-2026-136270)",
-   "link": "https://www.it-connect.fr/faille-glibc-cve-2026-136270-output-charset/",
-   "description": "Une faille vieille de 26 ans dans glibc (CVE-2026-136270) pourrait permettre une élévation de privilèges sur Linux via les programmes setuid. Voici l'essentiel. Le post Linux : cette faille de glibc vieille de 26 ans pourrait permettre une élévation de privilèges (CVE-2026-136270) a été publié sur IT-Connect .",
-   "date": "2026-12-10T06:00:37.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "NemesIIS et iis2bleed : deux failles exposent les serveurs Web IIS à une prise de contrôle à distance",
-   "link": "https://www.it-connect.fr/nemesiis-iis2bleed-failles-iis-cve-2026-142748/",
-   "description": "NemesIIS et iis2bleed : deux failles d'IIS peuvent mener à une exécution de code à distance sans authentification. Voici comment protéger vos serveurs. Le post NemesIIS et iis2bleed : deux failles exposent les serveurs Web IIS à une prise de contrôle à distance a été publié sur IT-Connect .",
-   "date": "2026-12-09T16:00:00.000Z"
-  },
-  {
-   "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans Microsoft Azure (09 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1701/",
-   "description": "De multiples vulnérabilités ont été découvertes dans Microsoft Azure. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-   "date": "2026-12-09T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
@@ -212,11 +212,11 @@
    "date": "2026-12-09T00:00:00.000Z"
   },
   {
-   "src": "IT-Connect",
-   "title": "Patch Tuesday – Décembre 2026 : 1 327 failles corrigées, mais pas la zero-day d’Exchange",
-   "link": "https://www.it-connect.fr/patch-tuesday-decembre-2026-recapitulatif/",
-   "description": "Microsoft a corrigé 1 327 failles avec le Patch Tuesday de décembre 2026, dont 105 critiques. La zero-day d'Exchange reste sans correctif : voici le récap. Le post Patch Tuesday – Décembre 2026 : 1 327 failles corrigées, mais pas la zero-day d’Exchange a été publié sur IT-Connect .",
-   "date": "2026-12-08T21:23:11.000Z"
+   "src": "CERT-FR (ANSSI)",
+   "title": "Multiples vulnérabilités dans les produits Ivanti (09 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1704/",
+   "description": "De multiples vulnérabilités ont été découvertes dans les produits Ivanti. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injection SQL (SQLi).",
+   "date": "2026-12-09T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
