@@ -501,7 +501,7 @@ document.title = `${DATA.prenom} ${DATA.nom} · Portfolio`;
 if (DATA.cv) ["#cvBtn", "#cvBtn2"].forEach(s => $(s).href = DATA.cv);
 else {
   $("#cvBtn").href = "#cv"; $("#cvBtn").removeAttribute("download"); $("#cvBtn").textContent = "Voir mon parcours";
-  const b = $("#cvBtn2"); b.removeAttribute("href"); b.removeAttribute("download"); b.textContent = "📄 CV PDF bientôt disponible"; b.style.opacity = .5; b.style.pointerEvents = "none";
+  $("#cvBtn2").remove(); // pas de CV pour l'instant : on cache le bouton
 }
 $("#mail").href = "mailto:" + DATA.email; $("#linkedin").href = DATA.linkedin; $("#github").href = DATA.github;
 const av = $("#avatar");
