@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T04:56:53.860Z",
+ "updated": "2026-12-16T15:52:29.774Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -15,6 +15,27 @@
   }
  ],
  "items": [
+  {
+   "src": "IT-Connect",
+   "title": "NIS 2 : la loi Résilience est définitivement adoptée, voici ce qui attend plus de 15 000 organisations",
+   "link": "https://www.it-connect.fr/nis-2-loi-resilience-adoptee/",
+   "description": "Le Parlement a définitivement adopté la loi Résilience, qui transpose NIS 2 avec plus de deux ans de retard. Qui est concerné et que faire ? Voici l'essentiel. Le post NIS 2 : la loi Résilience est définitivement adoptée, voici ce qui attend plus de 15 000 organisations a été publié sur IT-Connect .",
+   "date": "2026-12-16T11:12:00.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "NemesIIS Autohunt : ce ver informatique pirate tout seul les serveurs IIS non patchés",
+   "link": "https://www.it-connect.fr/nemesiis-autohunt-ver-serveurs-iis/",
+   "description": "NemesIIS Autohunt, un ver repéré par ESET, exploite la faille CVE-2026-142748 pour pirater les serveurs IIS. La France fait partie de ses cibles prioritaires. Le post NemesIIS Autohunt : ce ver informatique pirate tout seul les serveurs IIS non patchés a été publié sur IT-Connect .",
+   "date": "2026-12-16T06:58:00.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "ONLYOFFICE Workspace : la faille CVE-2026-142119 est exploitée pour pirater les serveurs Linux",
+   "link": "https://www.it-connect.fr/cve-2026-142119-onlyoffice-workspace-faille-exploitee/",
+   "description": "La faille CVE-2026-142119 d'ONLYOFFICE Workspace permet d'exécuter des commandes sans authentification sous Linux. Elle est exploitée : voici comment réagir. Le post ONLYOFFICE Workspace : la faille CVE-2026-142119 est exploitée pour pirater les serveurs Linux a été publié sur IT-Connect .",
+   "date": "2026-12-16T05:53:40.000Z"
+  },
   {
    "src": "ZATAZ",
    "title": "Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire",
@@ -135,34 +156,6 @@
    "date": "2026-12-11T14:27:05.000Z"
   },
   {
-   "src": "IT-Connect",
-   "title": "Anthropic interdit d’utiliser Claude pour développer de nouvelles attaques contre le chiffrement",
-   "link": "https://www.it-connect.fr/anthropic-claude-interdit-attaques-chiffrement/",
-   "description": "Anthropic interdit d'utiliser Claude pour développer de nouvelles attaques contre la cryptographie. Ce qui est bloqué, ce qui reste permis : voici la réponse. Le post Anthropic interdit d’utiliser Claude pour développer de nouvelles attaques contre le chiffrement a été publié sur IT-Connect .",
-   "date": "2026-12-11T08:31:00.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "Piratage du FBI par ShinyHunters : au moins 100 000 personnes touchées, à cause d’un correctif oublié",
-   "link": "https://www.it-connect.fr/piratage-fbi-shinyhunters-100000-victimes/",
-   "description": "Le piratage du FBI par ShinyHunters a exposé les données d'au moins 100 000 personnes, dont des dossiers de la Maison-Blanche. En cause, un correctif oublié. Le post Piratage du FBI par ShinyHunters : au moins 100 000 personnes touchées, à cause d’un correctif oublié a été publié sur IT-Connect .",
-   "date": "2026-12-11T07:52:47.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "IIS : Microsoft corrige en urgence une faille zero-day identifiée dans la foulée de NemesIIS",
-   "link": "https://www.it-connect.fr/cve-2026-105519-iis-faille-zero-day-correctif-urgence/",
-   "description": "Microsoft a corrigé en urgence la faille zero-day CVE-2026-105519 dans IIS, déjà exploitée et liée à NemesIIS. Voici comment protéger vos serveurs. Le post IIS : Microsoft corrige en urgence une faille zero-day identifiée dans la foulée de NemesIIS a été publié sur IT-Connect .",
-   "date": "2026-12-11T07:10:05.000Z"
-  },
-  {
-   "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1702/",
-   "description": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-   "date": "2026-12-09T00:00:00.000Z"
-  },
-  {
    "src": "CERT-FR (ANSSI)",
    "title": "Vulnérabilité dans les produits Belden (09 décembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1706/",
@@ -216,6 +209,13 @@
    "title": "Multiples vulnérabilités dans les produits Ivanti (09 décembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1704/",
    "description": "De multiples vulnérabilités ont été découvertes dans les produits Ivanti. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injection SQL (SQLi).",
+   "date": "2026-12-09T00:00:00.000Z"
+  },
+  {
+   "src": "CERT-FR (ANSSI)",
+   "title": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1711/",
+   "description": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et un contournement de la politique de sécurité.",
    "date": "2026-12-09T00:00:00.000Z"
   },
   {
