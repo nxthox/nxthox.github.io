@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T10:35:52.770Z",
+ "updated": "2026-12-16T04:56:53.860Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -15,6 +15,27 @@
   }
  ],
  "items": [
+  {
+   "src": "ZATAZ",
+   "title": "Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire",
+   "link": "https://www.zataz.com/retrospective-2026-cybercriminalite/",
+   "description": "Cybercriminalité 2026 : retour sur les piratages, fuites de données et sabotages qui ont marqué l’année. Cet article Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-15T15:00:04.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "Hotd0g : cette faille zero-day permet à une app iPhone d’accéder aux données des autres applications",
+   "link": "https://www.it-connect.fr/hotd0g-faille-zero-day-ios-iphone/",
+   "description": "Hotd0g, une faille zero-day d'iOS publiée sur GitHub, permet à une app de lire et modifier les données des autres sur iPhone et iPad. Voici ce que l'on sait. Le post Hotd0g : cette faille zero-day permet à une app iPhone d’accéder aux données des autres applications a été publié sur IT-Connect .",
+   "date": "2026-12-15T13:55:00.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "NIS2 et fuites de données : ce que change le texte",
+   "link": "https://www.zataz.com/nis2-et-fuites-de-donnees-ce-que-change-le-texte/",
+   "description": "Le projet de loi Résilience transpose NIS2 et précise l’information du public face aux risques après une fuite de données. Cet article NIS2 et fuites de données : ce que change le texte est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-15T10:41:15.000Z"
+  },
   {
    "src": "ZATAZ",
    "title": "Une vidéo pornographique publiée sur l’ENT d’un collège",
@@ -107,20 +128,6 @@
    "date": "2026-12-13T07:32:24.000Z"
   },
   {
-   "src": "ZATAZ",
-   "title": "Agents de code IA : imposez une validation humaine avant chaque mise en production",
-   "link": "https://www.zataz.com/agents-de-code-ia-imposez-une-validation-humaine-avant-chaque-mise-en-production/",
-   "description": "Les agents de code comme Claude Code, Codex ou OpenCode produisent désormais de vraies modifications. La difficulté n’est plus d’écrire le code. Elle consiste à répondre à quatre questions : qui a demandé la modification, ce qui a été exécuté, qui l’a validée, ce qui est parti en production. Une validation humaine intégrée au workflow y […] Cet article Agents de code IA : imposez une validation hu",
-   "date": "2026-12-12T15:51:34.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Agence de communication piratée, journalistes ciblés",
-   "link": "https://www.zataz.com/agence-de-communication-piratee-journalistes-cibles/",
-   "description": "Le 8 décembre 2026, une agence de communication française piratée a servi de relais à un hameçonnage ciblant des journalistes. Cet article Agence de communication piratée, journalistes ciblés est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-12T09:50:51.000Z"
-  },
-  {
    "src": "IT-Connect",
    "title": "h2oodwink : une faille critique dans HTTP/2 permet de prendre le contrôle des serveurs Apache",
    "link": "https://www.it-connect.fr/h2oodwink-faille-apache-cve-2026-137827/",
@@ -147,13 +154,6 @@
    "link": "https://www.it-connect.fr/cve-2026-105519-iis-faille-zero-day-correctif-urgence/",
    "description": "Microsoft a corrigé en urgence la faille zero-day CVE-2026-105519 dans IIS, déjà exploitée et liée à NemesIIS. Voici comment protéger vos serveurs. Le post IIS : Microsoft corrige en urgence une faille zero-day identifiée dans la foulée de NemesIIS a été publié sur IT-Connect .",
    "date": "2026-12-11T07:10:05.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "HashiCorp suspend HCP Terraform après une intrusion, quatre jours après le piratage de sa CI",
-   "link": "https://www.it-connect.fr/hcp-terraform-suspendu-intrusion-hashicorp/",
-   "description": "HashiCorp a suspendu HCP Terraform (ex-Terraform Cloud) le 9 décembre 2026 après une intrusion, sur fond de vol de secrets dans sa CI. Voici ce que l'on sait. Le post HashiCorp suspend HCP Terraform après une intrusion, quatre jours après le piratage de sa CI a été publié sur IT-Connect .",
-   "date": "2026-12-10T08:54:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
