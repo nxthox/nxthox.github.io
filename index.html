@@ -412,12 +412,10 @@ const DATA = {
 
   // Travaux Bloc 1 réalisés EN ENTREPRISE · c = numéros des compétences (1 à 6, voir "competences")
   travauxEntreprise: [
-    {icon:"🖧", titre:"Administration & supervision de l'infrastructure", contexte:"Systèmes · réseaux · serveurs", desc:"Configuration, administration et supervision des systèmes, des réseaux et des serveurs, pour garantir la disponibilité des services.", c:[1,5], lien:""},
-    {icon:"☁️", titre:"Environnements cloud", contexte:"Administration cloud", desc:"Configuration et administration d'environnements cloud, en complément de l'infrastructure sur site.", c:[1,5], lien:""},
-    {icon:"🔐", titre:"Sécurisation des infrastructures", contexte:"Cybersécurité", desc:"Participation à la sécurisation des systèmes et des réseaux de l'entreprise et de ses clients.", c:[1,5], lien:""},
-    {icon:"🎧", titre:"Support utilisateurs", contexte:"Assistance au quotidien", desc:"Prise en charge des demandes et des incidents des utilisateurs : diagnostic, résolution et suivi.", c:[2], lien:""},
-    {icon:"⚙️", titre:"Logiciels métiers", contexte:"Installation & paramétrage", desc:"Installation, paramétrage et mise à disposition des logiciels métiers adaptés aux besoins des utilisateurs.", c:[2,5], lien:""},
-    {icon:"🌐", titre:"Projets web et applicatifs", contexte:"Contribution ponctuelle", desc:"Participation à des projets web et applicatifs, en lien avec le reste de l'équipe.", c:[3,4], lien:""},
+    {icon:"🖥️", titre:"Modèles de VM Windows Server et Debian", contexte:"Proxmox · offre de serveurs hébergés", desc:"Création de 3 modèles prêts à cloner (Windows Server 2022, 2025, Debian 13) : pilotes VirtIO, durcissement, Zabbix, Sysprep et Cloud-init. Un serveur client est prêt en 8 min (Windows) ou 3 min (Debian), au lieu de plusieurs heures.", c:[1,5], lien:"docs/connexus-modeles-proxmox.pdf"},
+    {icon:"🔄", titre:"Mise à jour automatique des modèles", contexte:"Script Bash · timer systemd", desc:"Script qui clone, met à jour, généralise, teste puis remplace chaque modèle, lancé seul le dernier dimanche du mois. En cas d'échec, l'ancien modèle reste intact.", c:[1,5], lien:"docs/connexus-maj-auto-modeles.pdf"},
+    {icon:"📜", titre:"Centralisation des logs", contexte:"VictoriaLogs · Grafana · TLS", desc:"Comparaison de solutions, puis installation de VictoriaLogs et Grafana. Les logs de 11 machines arrivent chiffrés en TLS 1.3, avec un script de déploiement sur toutes les VM.", c:[1,4,5], lien:"docs/connexus-centralisation-logs.pdf"},
+    {icon:"📈", titre:"Supervision avec Zabbix et Grafana", contexte:"Zabbix 7.4 · alertes Discord", desc:"Supervision des VM, des sites web et des certificats, agents chiffrés en PSK, alertes Discord et tableau de bord Grafana avec un compte en lecture seule.", c:[1,2,5], lien:"docs/connexus-supervision-zabbix-grafana.pdf"},
   ],
 
   // icon : un emoji · lien : un PDF ou une page (laisser "" si aucun)
@@ -425,7 +423,12 @@ const DATA = {
   // {icon:"🗂️", titre:"Gestion de parc avec GLPI", desc:"Installation de GLPI et gestion des tickets.", lien:"tp-glpi.pdf"},
   tp: {
     "Bloc 1": [],
-    "Bloc 2": [],
+    "Bloc 2": [
+      {icon:"👤", titre:"Créer un utilisateur Active Directory", desc:"Création d'un compte dans le domaine learn.local, puis test de connexion depuis un poste client.", lien:"docs/tp-ad-creation-utilisateur.pdf"},
+      {icon:"🗂️", titre:"Créer une unité d'organisation (OU)", desc:"Création d'une OU dans le Centre d'administration Active Directory, protégée contre la suppression.", lien:"docs/tp-ad-creation-ou.pdf"},
+      {icon:"💾", titre:"Lecteur réseau U: par GPO", desc:"Une GPO par service pour connecter automatiquement le dossier partagé du service en U:, avec tests et dépannage.", lien:"docs/tp-gpo-lecteur-u.pdf"},
+      {icon:"🚫", titre:"Bloquer le Panneau de configuration par GPO", desc:"Blocage du Panneau de configuration et des Paramètres pour tous les services sauf Informatique, vérifié avec gpresult.", lien:"docs/tp-gpo-blocage-panneau.pdf"},
+    ],
     "Bloc 3": [],
   },
 
@@ -443,7 +446,12 @@ const DATA = {
     {nom:"Portfolio (ce site)", c:[3,6]},
     {nom:"Veille technologique cybersécurité", c:[6]},
     {nom:"SecNumAcadémie (ANSSI)", c:[6]},
-    {nom:"Missions en entreprise (Connexus)", c:[1,2,3,4,5]},
+    {nom:"Connexus · Modèles de VM Proxmox", c:[1,5]},
+    {nom:"Connexus · Mise à jour automatique des modèles", c:[1,5]},
+    {nom:"Connexus · Centralisation des logs", c:[1,4,5]},
+    {nom:"Connexus · Supervision Zabbix / Grafana", c:[1,2,5]},
+    {nom:"TP · Utilisateurs et OU Active Directory", c:[1]},
+    {nom:"TP · GPO (lecteur U:, blocage Panneau de config.)", c:[1,5]},
   ],
 
   // Veille EN DIRECT : la page lit veille.json (généré par scripts/veille.mjs, mis à jour chaque heure sur GitHub).
