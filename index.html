@@ -532,12 +532,13 @@ $("#conclGrid").innerHTML = DATA.conclusion.map(c => `<div class="card reveal"><
 
 // TP par onglets
 const blocs = Object.keys(DATA.tp);
-$("#tabs").innerHTML = blocs.map((b, i) => `<button class="${i ? "" : "on"}" data-b="${b}">${b}</button>`).join("");
+const tpDefaut = blocs.find(b => DATA.tp[b].length) || blocs[0]; // ouvre le premier bloc qui a des TP
+$("#tabs").innerHTML = blocs.map(b => `<button class="${b === tpDefaut ? "on" : ""}" data-b="${b}">${b}</button>`).join("");
 function showTP(b) {
   $$("#tabs button").forEach(x => x.classList.toggle("on", x.dataset.b === b));
   $("#tpGrid").innerHTML = !DATA.tp[b].length ? `<div class="card reveal" style="grid-column:1/-1;text-align:center;padding:56px 28px">
-    <div class="icon" style="margin:0 auto 16px">🚧</div><h3 style="margin-bottom:6px">Premiers TP en préparation</h3>
-    <p style="color:var(--muted);max-width:480px;margin:0 auto">Arrivé au Campus Mewo fin octobre 2026, mes travaux pratiques du ${b} seront publiés ici au fil de l'année.</p></div>` :
+    <div class="icon" style="margin:0 auto 16px">🚧</div><h3 style="margin-bottom:6px">TP école en cours de rattrapage</h3>
+    <p style="color:var(--muted);max-width:520px;margin:0 auto">Arrivé au Campus Mewo fin octobre 2026, je publierai ici mes TP du ${b} au fil de l'année.${b === "Bloc 1" ? ` En attendant, le Bloc 1 est couvert par mes <a class="link" href="#b1pro">travaux en entreprise</a> et le <a class="link" href="#competences">tableau de compétences</a>.` : ""}</p></div>` :
   DATA.tp[b].map((t, i) => `<div class="card tp reveal">
     <div class="icon">${t.icon}</div><div class="num">${b.replace("Bloc ", "B")} · TP ${String(i + 1).padStart(2, "0")}</div>
     <h3>${t.titre}</h3><p>${t.desc}</p>${t.lien ? `<a class="link" href="${t.lien}" target="_blank" rel="noopener">Voir le document →</a>` : ""}</div>`).join("");
@@ -702,7 +703,7 @@ addEventListener("scroll", () => {
 }, {passive: true});
 
 $("#openML").onclick = e => { e.preventDefault(); $("#ml").showModal(); };
-showTP(blocs[0]); observe(); bindCards();
+showTP(tpDefaut); observe(); bindCards();
 </script>
 </body>
 </html>
