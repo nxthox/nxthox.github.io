@@ -194,7 +194,7 @@ dialog button{margin-top:24px}
 <div id="glow"></div><div id="progress"></div>
 
 <nav id="nav">
-  <a href="#hero">Accueil</a><a href="#about">Perso</a><a href="#entreprise">Pro</a><a href="#b1pro">Bloc 1 entreprise</a>
+  <a href="#hero">Accueil</a><a href="#about">Perso</a><a href="#entreprise">Pro</a><a href="#b1pro">En entreprise</a>
   <a href="#tp">Travaux école</a><a href="#competences">Compétences</a><a href="#veille">Veille</a><a href="#certifs">Certifs</a><a href="#infra">Infra</a><a href="#conclusion">Conclusion</a>
 </nav>
 
@@ -262,9 +262,9 @@ dialog button{margin-top:24px}
 
 <!-- ============ BLOC 1 EN ENTREPRISE ============ -->
 <section id="b1pro">
-  <div class="tag reveal">03 · Travaux Bloc 1 en entreprise</div>
+  <div class="tag reveal">03 · Travaux en entreprise</div>
   <h2 class="reveal">Sur le <span class="grad">terrain</span></h2>
-  <p class="lead reveal">Les missions réalisées pendant mon stage, en lien avec les compétences du Bloc 1.</p>
+  <p class="lead reveal">Les projets réalisés pendant mon stage, avec les blocs du BTS et les compétences qu'ils mobilisent.</p>
   <div class="grid g2" id="b1Grid"></div>
 </section>
 
@@ -410,12 +410,12 @@ const DATA = {
     "Contribution ponctuelle à des projets web et applicatifs",
   ],
 
-  // Travaux Bloc 1 réalisés EN ENTREPRISE · c = numéros des compétences (1 à 6, voir "competences")
+  // Travaux réalisés EN ENTREPRISE · c = numéros des compétences (1 à 6, voir "competences") · blocs = blocs du BTS concernés
   travauxEntreprise: [
-    {icon:"🖥️", titre:"Modèles de VM Windows Server et Debian", contexte:"Proxmox · offre de serveurs hébergés", desc:"Création de 3 modèles prêts à cloner (Windows Server 2022, 2025, Debian 13) : pilotes VirtIO, durcissement, Zabbix, Sysprep et Cloud-init. Un serveur client est prêt en 8 min (Windows) ou 3 min (Debian), au lieu de plusieurs heures.", c:[1,5], lien:"docs/connexus-modeles-proxmox.pdf"},
-    {icon:"🔄", titre:"Mise à jour automatique des modèles", contexte:"Script Bash · timer systemd", desc:"Script qui clone, met à jour, généralise, teste puis remplace chaque modèle, lancé seul le dernier dimanche du mois. En cas d'échec, l'ancien modèle reste intact.", c:[1,5], lien:"docs/connexus-maj-auto-modeles.pdf"},
-    {icon:"📜", titre:"Centralisation des logs", contexte:"VictoriaLogs · Grafana · TLS", desc:"Comparaison de solutions, puis installation de VictoriaLogs et Grafana. Les logs de 11 machines arrivent chiffrés en TLS 1.3, avec un script de déploiement sur toutes les VM.", c:[1,4,5], lien:"docs/connexus-centralisation-logs.pdf"},
-    {icon:"📈", titre:"Supervision avec Zabbix et Grafana", contexte:"Zabbix 7.4 · alertes Discord", desc:"Supervision des VM, des sites web et des certificats, agents chiffrés en PSK, alertes Discord et tableau de bord Grafana avec un compte en lecture seule.", c:[1,2,5], lien:"docs/connexus-supervision-zabbix-grafana.pdf"},
+    {icon:"🖥️", titre:"Modèles de VM Windows Server et Debian", contexte:"Proxmox · offre de serveurs hébergés", desc:"Création de 3 modèles prêts à cloner (Windows Server 2022, 2025, Debian 13) : pilotes VirtIO, durcissement, Zabbix, Sysprep et Cloud-init. Un serveur client est prêt en 8 min (Windows) ou 3 min (Debian), au lieu de plusieurs heures.", c:[1,5], blocs:[1,2,3], lien:"docs/connexus-modeles-proxmox.pdf"},
+    {icon:"🔄", titre:"Mise à jour automatique des modèles", contexte:"Script Bash · timer systemd", desc:"Script qui clone, met à jour, généralise, teste puis remplace chaque modèle, lancé seul le dernier dimanche du mois. En cas d'échec, l'ancien modèle reste intact.", c:[1,5], blocs:[1,2], lien:"docs/connexus-maj-auto-modeles.pdf"},
+    {icon:"📜", titre:"Centralisation des logs", contexte:"VictoriaLogs · Grafana · TLS", desc:"Comparaison de solutions, puis installation de VictoriaLogs et Grafana. Les logs de 11 machines arrivent chiffrés en TLS 1.3, avec un script de déploiement sur toutes les VM.", c:[1,4,5], blocs:[2,3], lien:"docs/connexus-centralisation-logs.pdf"},
+    {icon:"📈", titre:"Supervision avec Zabbix et Grafana", contexte:"Zabbix 7.4 · alertes Discord", desc:"Supervision des VM, des sites web et des certificats, agents chiffrés en PSK, alertes Discord et tableau de bord Grafana avec un compte en lecture seule.", c:[1,2,5], blocs:[1,2,3], lien:"docs/connexus-supervision-zabbix-grafana.pdf"},
   ],
 
   // icon : un emoji · lien : un PDF ou une page (laisser "" si aucun)
@@ -525,7 +525,7 @@ $("#missions").innerHTML = DATA.missions.map(m => `<li>${m}</li>`).join("");
 $("#b1Grid").innerHTML = DATA.travauxEntreprise.map(t => `<div class="card tp reveal">
   <div style="display:flex;gap:16px;align-items:flex-start"><div class="icon" style="flex:none">${t.icon}</div>
   <div><div class="num">${t.contexte}</div><h3 style="margin-top:4px">${t.titre}</h3></div></div>
-  <p>${t.desc}</p><div class="chips" style="margin:0 0 ${t.lien ? 14 : 0}px">${t.c.map(n => `<span class="chip" title="${DATA.competences[n - 1]}" style="color:var(--a2);border-color:rgba(0,224,255,.3)">C${n} · ${DATA.competences[n - 1]}</span>`).join("")}</div>
+  <p>${t.desc}</p><div class="chips" style="margin:0 0 ${t.lien ? 14 : 0}px">${(t.blocs || []).map(b => `<span class="chip">Bloc ${b}</span>`).join("")}${t.c.map(n => `<span class="chip" title="${DATA.competences[n - 1]}" style="color:var(--a2);border-color:rgba(0,224,255,.3)">C${n} · ${DATA.competences[n - 1]}</span>`).join("")}</div>
   ${t.lien ? `<a class="link" href="${t.lien}" target="_blank" rel="noopener">Voir le document →</a>` : ""}</div>`).join("");
 
 // conclusion
