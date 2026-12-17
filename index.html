@@ -157,14 +157,6 @@ tbody tr:hover{background:rgba(124,92,255,.08)}
 .badge.ko{background:rgba(255,91,110,.15);color:var(--ko)}
 .cert-ic{font-size:2.6rem;height:120px;display:grid;place-items:center;margin-bottom:18px}
 
-/* infra */
-.terminal{background:#05050a;border:1px solid var(--line);border-radius:18px;overflow:hidden;font-family:'JetBrains Mono';font-size:.85rem}
-.term-bar{display:flex;gap:7px;padding:12px 16px;border-bottom:1px solid var(--line);background:rgba(255,255,255,.03)}
-.term-bar i{width:11px;height:11px;border-radius:50%;background:#ff5f57}.term-bar i:nth-child(2){background:#febc2e}.term-bar i:nth-child(3){background:#28c840}
-.term-body{padding:20px;min-height:250px;color:#c7c5e8;white-space:pre-wrap}
-.term-body .p{color:var(--a2)}.term-body .g{color:var(--ok)}
-.infra-kpi b{font-size:3rem;line-height:1;display:block}
-.infra-kpi .lbl{color:var(--muted);font-size:.85rem}
 
 /* footer / mentions */
 footer{border-top:1px solid var(--line);margin-top:80px;padding:50px 24px;text-align:center;color:var(--muted)}
@@ -195,7 +187,7 @@ dialog button{margin-top:24px}
 
 <nav id="nav">
   <a href="#hero">Accueil</a><a href="#about">Perso</a><a href="#entreprise">Pro</a><a href="#b1pro">En entreprise</a>
-  <a href="#tp">Travaux école</a><a href="#competences">Compétences</a><a href="#veille">Veille</a><a href="#certifs">Certifs</a><a href="#infra">Infra</a><a href="#conclusion">Conclusion</a>
+  <a href="#tp">Travaux école</a><a href="#competences">Compétences</a><a href="#veille">Veille</a><a href="#certifs">Certifs</a><a href="#infra">Lab</a><a href="#conclusion">Conclusion</a>
 </nav>
 
 <!-- ============ HERO ============ -->
@@ -211,7 +203,6 @@ dialog button{margin-top:24px}
     <div class="stat"><b class="count" data-to-k="nbTP">0</b><span>Réalisations</span></div>
     <div class="stat"><b class="count" data-to-k="pix">0</b><span>Score Pix</span></div>
     <div class="stat"><b class="count" data-to-k="nbCertifs">0</b><span>Certifications</span></div>
-    <div class="stat"><b class="count" data-to-k="vmMax">0</b><span>VM simultanées</span></div>
   </div>
 </section>
 
@@ -323,18 +314,13 @@ dialog button{margin-top:24px}
   <div class="grid g4" id="certGrid"></div>
 </section>
 
-<!-- ============ INFRA ============ -->
+<!-- ============ LAB ============ -->
 <section id="infra">
-  <div class="tag reveal">Infrastructure réseau</div>
+  <div class="tag reveal">Infrastructure de TP</div>
   <h2 class="reveal">Mon <span class="grad">lab</span></h2>
-  <p class="lead reveal" data-k="infraDesc"></p>
-  <div class="grid g2">
-    <div class="terminal reveal"><div class="term-bar"><i></i><i></i><i></i></div><div class="term-body" id="term"></div></div>
-    <div class="grid" style="grid-template-columns:1fr 1fr">
-      <div class="card infra-kpi reveal"><div class="icon">🔐</div><b id="vpnState"></b><span class="lbl">Accès VPN</span></div>
-      <div class="card infra-kpi reveal"><div class="icon">🌐</div><b id="cnxState"></b><span class="lbl">Connexion</span></div>
-      <div class="card infra-kpi reveal" style="grid-column:1/-1"><div class="icon">🖥️</div><b class="grad" data-k="vmMax"></b><span class="lbl">machines virtuelles lancées en même temps (maximum)</span></div>
-    </div>
+  <div class="card reveal" style="text-align:center;padding:56px 28px">
+    <div class="icon" style="margin:0 auto 16px">⏳</div><h3 style="margin-bottom:6px">Accès au serveur ESXi de l'école en attente</h3>
+    <p style="color:var(--muted);max-width:560px;margin:0 auto">Je n'ai pas encore accès au serveur ESXi du Campus Mewo. Dès que mon accès sera ouvert, je présenterai ici mon environnement de TP : machines virtuelles, réseau isolé et accès à distance.</p>
   </div>
 </section>
 
@@ -483,10 +469,6 @@ const DATA = {
     {nom:"SensCyber", org:"Cybermalveillance.gouv.fr", icon:"🔒", statut:"ko", lien:""},
   ],
 
-  infraDesc: "Mon environnement de virtualisation pour les TP : hyperviseur, réseau isolé et accès distant par VPN.",
-  vpn: true,
-  connexion: true,
-  vmMax: 6,
 
   conclusion: [
     {icon:"📚", titre:"Ce que j'ai appris", desc:"Mes deux stages chez Connexus m'ont appris à travailler sur une vraie infrastructure : serveurs, réseau, cloud et support aux utilisateurs. Dans une équipe de quatre personnes, j'ai appris à me débrouiller, à chercher les solutions moi-même et à prendre des responsabilités."},
@@ -635,29 +617,6 @@ $("#certGrid").innerHTML = `<div class="card cert reveal"><div class="ring">
   DATA.certifs.map(c => `<${c.lien ? `a href="${c.lien}" target="_blank" rel="noopener"` : "div"} class="card cert reveal"><div class="cert-ic">${c.icon}</div><h3>${c.nom}</h3>
   <p style="color:var(--muted);font-size:.85rem">${c.org}</p><span class="badge ${c.statut}">${lab[c.statut]}</span></${c.lien ? "a" : "div"}>`).join("");
 
-// infra
-const st = (v, el) => { el.textContent = v ? "OK" : "KO"; el.style.color = v ? "var(--ok)" : "var(--ko)"; };
-st(DATA.vpn, $("#vpnState")); st(DATA.connexion, $("#cnxState"));
-const termLines = [
-  ["p", "$ ", "systemctl status wg-quick@wg0"],
-  [DATA.vpn ? "g" : "", "", DATA.vpn ? "● VPN actif — tunnel établi" : "✗ VPN inactif"],
-  ["p", "$ ", "ping -c 1 8.8.8.8"],
-  [DATA.connexion ? "g" : "", "", DATA.connexion ? "1 packets transmitted, 1 received, 0% loss" : "Network unreachable"],
-  ["p", "$ ", "qm list | grep running | wc -l"],
-  ["g", "", String(DATA.vmMax)],
-  ["p", "$ ", "echo \"Lab prêt.\""],
-  ["", "", "Lab prêt. ✔"],
-];
-let termDone = false;
-async function runTerm() {
-  if (termDone) return; termDone = true;
-  const t = $("#term"); t.innerHTML = "";
-  for (const [cls, pre, txt] of termLines) {
-    const line = document.createElement("div"); if (cls) line.className = cls; t.appendChild(line);
-    if (pre) { line.innerHTML = `<span class="p">${pre}</span>`; for (const ch of txt) { line.append(ch); await new Promise(r => setTimeout(r, 28)); } }
-    else { await new Promise(r => setTimeout(r, 250)); line.textContent = txt; }
-  }
-}
 
 // effet machine à écrire
 let ri = 0, ci = 0, del = false;
@@ -682,7 +641,6 @@ function observe() {
     e.target.classList.add("in");
     if (e.target.classList.contains("stats")) $$(".count").forEach(count);
     if (e.target.closest("#certifs")) { const a = $("#pixArc"); if (a) a.style.strokeDashoffset = C * (1 - pct); }
-    if (e.target.classList.contains("terminal")) runTerm();
     io.unobserve(e.target);
   }), {threshold: .15});
   $$(".reveal:not(.in)").forEach((el, i) => { el.style.transitionDelay = (i % 4) * 80 + "ms"; io.observe(el); });
