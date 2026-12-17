@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T03:03:13.865Z",
+ "updated": "2026-12-17T10:47:58.343Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -15,6 +15,20 @@
   }
  ],
  "items": [
+  {
+   "src": "IT-Connect",
+   "title": "Oracle24Shell : cette faille vieille de 24 ans permet de prendre le contrôle d’un serveur Oracle Database",
+   "link": "https://www.it-connect.fr/oracle24shell-cve-2026-127507-oracle-database/",
+   "description": "Oracle24Shell (CVE-2026-127507) permet d'exécuter des commandes sur un serveur Oracle Database sans identifiant. Elle a 24 ans : voici comment s'en protéger. Le post Oracle24Shell : cette faille vieille de 24 ans permet de prendre le contrôle d’un serveur Oracle Database a été publié sur IT-Connect .",
+   "date": "2026-12-17T08:10:28.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "GPT-6.3 Astra a deviné des codes d’iPhone sans voir l’écran, en suivant les mouvements du pouce",
+   "link": "https://www.it-connect.fr/gpt-6-3-astra-code-iphone-video/",
+   "description": "D'après la startup Intelligence, GPT-6.3 Astra a deviné en dix essais le code d'un iPhone dans 4 vidéos sur 5, écran caché. Voici ce que l'on sait. Le post GPT-6.3 Astra a deviné des codes d’iPhone sans voir l’écran, en suivant les mouvements du pouce a été publié sur IT-Connect .",
+   "date": "2026-12-17T05:58:15.000Z"
+  },
   {
    "src": "IT-Connect",
    "title": "NIS 2 : la loi Résilience est définitivement adoptée, voici ce qui attend plus de 15 000 organisations",
@@ -135,25 +149,11 @@
    "date": "2026-12-14T08:47:54.000Z"
   },
   {
-   "src": "IT-Connect",
-   "title": "Home Assistant : l’accès à distance coupé suite à des failles critiques dans orjson, patchez !",
-   "link": "https://www.it-connect.fr/home-assistant-faille-orjson-mise-a-jour-2026-12-2/",
-   "description": "Home Assistant 2026.12.2 corrige des failles critiques dans orjson, et Nabu Casa coupe l'accès à distance des versions plus anciennes. Patchez maintenant. Le post Home Assistant : l’accès à distance coupé suite à des failles critiques dans orjson, patchez ! a été publié sur IT-Connect .",
-   "date": "2026-12-14T08:05:03.000Z"
-  },
-  {
    "src": "ZATAZ",
    "title": "Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions",
-   "link": "https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/",
+   "link": "https://www.zataz.com/nouvelle-cyber-attaque-au-ministere-des-finances-lia-accelere-les-intrusions/",
    "description": "Bercy suspend ses services informatiques après une cyberattaque. Microsoft confirme l’usage d’ARTEX contre NemesIIS. Cet article Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions est apparu en premier sur ZATAZ.COM .",
    "date": "2026-12-13T07:32:24.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "h2oodwink : une faille critique dans HTTP/2 permet de prendre le contrôle des serveurs Apache",
-   "link": "https://www.it-connect.fr/h2oodwink-faille-apache-cve-2026-137827/",
-   "description": "h2oodwink (CVE-2026-137827) : une faille critique dans le module HTTP/2 d'Apache permet d'exécuter du code à distance. Voici comment vous protéger. Le post h2oodwink : une faille critique dans HTTP/2 permet de prendre le contrôle des serveurs Apache a été publié sur IT-Connect .",
-   "date": "2026-12-11T14:27:05.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
