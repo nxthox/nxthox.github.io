@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:05:56.711Z",
+ "updated": "2026-12-17T21:50:25.852Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -17,6 +17,13 @@
  "items": [
   {
    "src": "ZATAZ",
+   "title": "Belgique : Cloudflare et OpenDNS arrêtent leurs DNS publics",
+   "link": "https://www.zataz.com/belgique-cloudflare-et-opendns-arretent-leurs-dns-publics/",
+   "description": "Cloudflare et OpenDNS quittent la Belgique, menaçant la connectivité des particuliers et des entreprises. Cet article Belgique : Cloudflare et OpenDNS arrêtent leurs DNS publics est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-17T17:08:28.000Z"
+  },
+  {
+   "src": "ZATAZ",
    "title": "NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès Poussier-Winsback",
    "link": "https://www.zataz.com/nis2-victimes-cyberattaques/",
    "description": "NIS 2, cyberattaques et fuites de données : Marie-Agnès Poussier-Winsback répond aux questions de ZATAZ. Cet article NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès Poussier-Winsback est apparu en premier sur ZATAZ.COM .",
@@ -28,6 +35,13 @@
    "link": "https://www.it-connect.fr/fortiweb-cve-2026-142383-faille-exploitee/",
    "description": "La faille critique CVE-2026-142383 de FortiWeb est exploitée pour créer des comptes admins pirates, qui survivent au patch. Voici ce qu'il faut savoir. Le post FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates a été publié sur IT-Connect .",
    "date": "2026-12-17T15:08:21.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Ce que l’IA change dans le métier d’expert en cybersécurité",
+   "link": "https://www.zataz.com/expert-cybersecurite-intelligence-artificielle/",
+   "description": "L'intelligence artificielle transforme le métier d'expert en cybersécurité, ses outils, ses missions et ses compétences. Cet article Ce que l&rsquo;IA change dans le métier d&rsquo;expert en cybersécurité est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-17T15:00:09.000Z"
   },
   {
    "src": "ZATAZ",
@@ -140,20 +154,6 @@
    "link": "https://www.zataz.com/reseaux-sociaux-avant-15-ans-le-projet-francais-relance/",
    "description": "Bruxelles laisse la France poursuivre son projet de restriction des réseaux sociaux avant 15 ans. Cet article Réseaux sociaux avant 15 ans : le projet français relancé est apparu en premier sur ZATAZ.COM .",
    "date": "2026-12-14T13:18:49.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Des jeux vidéo pour ralentir les cyberattaques par agent IA",
-   "link": "https://www.zataz.com/agent-ia-jeu-video/",
-   "description": "Cyberattaque : un agent IA consacre 104 de ses 120 minutes à un jeu vidéo. Au fond du donjon l’attendait une fausse clé admin. Cet article Des jeux vidéo pour ralentir les cyberattaques par agent IA est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-14T11:14:17.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Piratage de l’OM et du RN : le pirate était déjà en prison !",
-   "link": "https://www.zataz.com/piratage-de-lom-et-du-rn-le-pirate-etait-deja-en-prison/",
-   "description": "Affaire 84city : un suspect interpellé, un agent IA au cœur de l’enquête et des ventes de données revendiquées. Cet article Piratage de l&rsquo;OM et du RN : le pirate était déjà en prison ! est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-14T09:27:11.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
