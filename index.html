@@ -466,12 +466,12 @@ const DATA = {
 
   veilleSujet: "Cybersécurité",
   veilleIntro: "Les cyberattaques touchent aujourd'hui toutes les entreprises, y compris les plus petites comme Connexus. Je suis l'actualité des failles, des attaques et des bonnes pratiques pour protéger les infrastructures que j'administre.",
-  veilleMethode: "Je centralise 3 flux RSS francophones spécialisés en cybersécurité (CERT-FR, IT-Connect, ZATAZ) directement sur ce portfolio, qui se met à jour en temps réel. Je surveille en priorité les alertes de l'ANSSI et les vulnérabilités critiques, puis je résume chaque semaine ce qui concerne les systèmes que j'utilise.",
+  veilleMethode: "Je centralise 3 flux RSS francophones spécialisés en cybersécurité (CERT-FR, IT-Connect, ZATAZ) directement sur ce portfolio, qui se met à jour en temps réel. Je surveille en priorité les alertes de l'ANSSI et les vulnérabilités critiques, puis je rédige une synthèse des articles qui concernent les systèmes que j'administre chez Connexus.",
   sources: [["FR","CERT-FR · ANSSI"],["IT","IT-Connect"],["ZT","ZATAZ"]],
   articles: [
-    {date:"Oct. 2026", source:"Source", titre:"Titre de l'article 1", desc:"Résumé en 2 lignes de ce que dit l'article et de ce que tu en retiens.", lien:""},
-    {date:"Sept. 2026", source:"Source", titre:"Titre de l'article 2", desc:"Résumé en 2 lignes de ce que dit l'article et de ce que tu en retiens.", lien:""},
-    {date:"Août 2026", source:"Source", titre:"Titre de l'article 3", desc:"Résumé en 2 lignes de ce que dit l'article et de ce que tu en retiens.", lien:""},
+    {date:"Déc. 2026", source:"CERT-FR · IT-Connect", titre:"NemesIIS : un ver attaque les serveurs Windows IIS non corrigés", desc:"La faille CVE-2026-142748 (CVSS 9,8) permet d'exécuter du code sur un serveur IIS avec ASP.NET, sans authentification. Un ver l'exploite et vise en priorité une liste de pays qui inclut la France et le Luxembourg. Ce que j'en retiens : la mise à jour mensuelle de nos modèles ne suffit pas, un correctif critique s'installe tout de suite sur les serveurs déjà livrés, puis on redémarre Windows.", lien:"https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/"},
+    {date:"Déc. 2026", source:"IT-Connect", titre:"Opération Dystopia contre le rançongiciel Akira", desc:"Le 9 décembre, 13 pays coordonnés par Europol ont saisi plus de 300 serveurs d'Akira et arrêté un suspect. Le groupe a fait plus de 12 000 victimes, souvent en entrant par des VPN mal protégés, des accès RDP ou du phishing. Ce que j'en retiens : chez Connexus, le RDP ne passe que par le VPN, c'est donc le VPN qu'il faut tenir à jour et protéger en priorité.", lien:"https://www.it-connect.fr/akira-ransomware-operation-dystopia/"},
+    {date:"Déc. 2026", source:"IT-Connect", titre:"NIS 2 : la loi Résilience est adoptée en France", desc:"Adoptée le 15 décembre, elle impose à environ 15 000 organisations des mesures de sécurité (authentification multifacteur, sauvegardes, gestion des vulnérabilités) et l'alerte de l'ANSSI sous 24 heures en cas d'incident. Ce que j'en retiens : NIS 2 est une directive européenne que le Luxembourg doit aussi appliquer, et les clients concernés attendront ces garanties de leur hébergeur.", lien:"https://www.it-connect.fr/nis-2-loi-resilience-adoptee/"},
   ],
 
   pix: 330,          // ton score Pix
