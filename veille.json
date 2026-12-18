@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T07:49:15.682Z",
+ "updated": "2026-12-18T14:43:52.795Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -15,6 +15,13 @@
   }
  ],
  "items": [
+  {
+   "src": "ZATAZ",
+   "title": "Cormeilles-en-Parisis : Majin diffuse 225 979 documents",
+   "link": "https://www.zataz.com/cormeilles-en-parisis-majin-diffuse-225-979-documents/",
+   "description": "Cyberattaque à Cormeilles-en-Parisis : Majin revendique la diffusion de 225 979 documents dérobés à la mairie. Cet article Cormeilles-en-Parisis : Majin diffuse 225 979 documents est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-18T10:06:09.000Z"
+  },
   {
    "src": "ZATAZ",
    "title": "Belgique : Cloudflare et OpenDNS arrêtent leurs DNS publics",
@@ -149,13 +156,6 @@
    "date": "2026-12-14T14:01:04.000Z"
   },
   {
-   "src": "ZATAZ",
-   "title": "Réseaux sociaux avant 15 ans : le projet français relancé",
-   "link": "https://www.zataz.com/reseaux-sociaux-avant-15-ans-le-projet-francais-relance/",
-   "description": "Bruxelles laisse la France poursuivre son projet de restriction des réseaux sociaux avant 15 ans. Cet article Réseaux sociaux avant 15 ans : le projet français relancé est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-14T13:18:49.000Z"
-  },
-  {
    "src": "CERT-FR (ANSSI)",
    "title": "Multiples vulnérabilités dans MongoDB (10 décembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1720/",
@@ -185,24 +185,24 @@
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans les produits F5 (09 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1712/",
-   "description": "De multiples vulnérabilités ont été découvertes dans les produits F5. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données. F5 indique que les vulnérabilités...",
-   "date": "2026-12-09T00:00:00.000Z"
+   "title": "Multiples vulnérabilités dans Apache HTTP Server (10 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1714/",
+   "description": "De multiples vulnérabilités ont été découvertes dans Apache HTTP Server. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+   "date": "2026-12-10T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1711/",
-   "description": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et un contournement de la politique de sécurité.",
-   "date": "2026-12-09T00:00:00.000Z"
+   "title": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1719/",
+   "description": "Une vulnérabilité a été découverte dans Cisco Secure Email Gateway. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Cisco indique que la vulnérabilité CVE-2026-131530 est activement exploitée. L'éditeur fournit un indicateur de compromission à rechercher dans...",
+   "date": "2026-12-10T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans Microsoft Windows (09 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1710/",
-   "description": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
-   "date": "2026-12-09T00:00:00.000Z"
+   "title": "Multiples vulnérabilités dans LibreNMS (10 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1715/",
+   "description": "De multiples vulnérabilités ont été découvertes dans LibreNMS. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données, une injection de code indirecte à distance (XSS) et un contournement de la politique de sécurité.",
+   "date": "2026-12-10T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
