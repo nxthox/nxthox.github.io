@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T14:43:52.795Z",
+ "updated": "2026-12-18T19:31:11.507Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -15,6 +15,27 @@
   }
  ],
  "items": [
+  {
+   "src": "ZATAZ",
+   "title": "Booking.com : alerte sur les données d’identité",
+   "link": "https://www.zataz.com/booking-com-alerte-sur-les-donnees-didentite/",
+   "description": "Booking.com alerte sur une fuite d’identités. Quels risques pour les voyageurs et comment se protéger ? Cet article Booking.com : alerte sur les données d’identité est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-18T15:25:28.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Alerte ZATAZ : attention à la fausse mise à jour Ledger",
+   "link": "https://www.zataz.com/alerte-zataz-attention-a-la-fausse-mise-a-jour-ledger/",
+   "description": "ZATAZ alerte sur une fausse mise à jour Ledger destinée à piéger les détenteurs de cryptomonnaies. Cet article Alerte ZATAZ : attention à la fausse mise à jour Ledger est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-18T15:10:38.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Paiement en ligne : cloisonner pour mieux se protéger",
+   "link": "https://www.zataz.com/paiement-en-ligne-cloisonner-pour-mieux-se-proteger/",
+   "description": "Carte prépayée : cloisonnez vos paiements en ligne pour limiter votre exposition aux risques de fraude. Cet article Paiement en ligne : cloisonner pour mieux se protéger est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-18T13:31:00.000Z"
+  },
   {
    "src": "ZATAZ",
    "title": "Cormeilles-en-Parisis : Majin diffuse 225 979 documents",
@@ -114,13 +135,6 @@
    "date": "2026-12-15T10:41:15.000Z"
   },
   {
-   "src": "ZATAZ",
-   "title": "Une vidéo pornographique publiée sur l’ENT d’un collège",
-   "link": "https://www.zataz.com/ecole-outil-video/",
-   "description": "Onze collégiens face à une vidéo porno sur la plateforme où ils consultent leurs devoirs. Bienvenue dans les 1ers outils pro des enfants ! Cet article Une vidéo pornographique publiée sur l’ENT d’un collège est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-15T10:16:54.000Z"
-  },
-  {
    "src": "IT-Connect",
    "title": "L’opération Dystopia frappe le ransomware Akira : plus de 300 serveurs saisis et un suspect arrêté",
    "link": "https://www.it-connect.fr/akira-ransomware-operation-dystopia/",
@@ -140,20 +154,6 @@
    "link": "https://www.it-connect.fr/ilovepdf-cyberattaque-noms-adresses-email/",
    "description": "iLovePDF confirme une cyberattaque survenue le 3 décembre 2026 : noms, prénoms et e-mails d'utilisateurs ont pu être copiés. Voici ce que l'on sait. Le post iLovePDF victime d’une cyberattaque : les noms et adresses e-mail d’utilisateurs ont pu être volés a été publié sur IT-Connect .",
    "date": "2026-12-14T18:13:32.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Rançongiciel Akira, une opération vise ses hébergeurs",
-   "link": "https://www.zataz.com/rancongiciel-akira-une-operation-vise-ses-hebergeurs/",
-   "description": "L’OFAC participe à l’opération contre le rançongiciel Akira. Un suspect arrêté et plus de 3 millions d’euros saisis. Cet article Rançongiciel Akira, une opération vise ses hébergeurs est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-14T17:44:50.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Main Square d’Arras, gare aux arnaques",
-   "link": "https://www.zataz.com/main-square-darras-gare-aux-arnaques/",
-   "description": "Main Square d’Arras, gare aux arnaques. ZATAZ vous décortique la conversation entre un escroc et une maman qui souhaite des billets. Cet article Main Square d’Arras, gare aux arnaques est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-14T14:01:04.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
@@ -185,13 +185,6 @@
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans Apache HTTP Server (10 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1714/",
-   "description": "De multiples vulnérabilités ont été découvertes dans Apache HTTP Server. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-   "date": "2026-12-10T00:00:00.000Z"
-  },
-  {
-   "src": "CERT-FR (ANSSI)",
    "title": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1719/",
    "description": "Une vulnérabilité a été découverte dans Cisco Secure Email Gateway. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Cisco indique que la vulnérabilité CVE-2026-131530 est activement exploitée. L'éditeur fournit un indicateur de compromission à rechercher dans...",
@@ -202,6 +195,13 @@
    "title": "Multiples vulnérabilités dans LibreNMS (10 décembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1715/",
    "description": "De multiples vulnérabilités ont été découvertes dans LibreNMS. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données, une injection de code indirecte à distance (XSS) et un contournement de la politique de sécurité.",
+   "date": "2026-12-10T00:00:00.000Z"
+  },
+  {
+   "src": "CERT-FR (ANSSI)",
+   "title": "Multiples vulnérabilités dans Traefik (10 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1717/",
+   "description": "De multiples vulnérabilités ont été découvertes dans Traefik. Elles permettent à un attaquant de provoquer un contournement de la politique de sécurité.",
    "date": "2026-12-10T00:00:00.000Z"
   },
   {
