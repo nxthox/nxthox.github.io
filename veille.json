@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:28:57.460Z",
+ "updated": "2026-12-19T15:42:16.169Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -15,6 +15,48 @@
   }
  ],
  "items": [
+  {
+   "src": "ZATAZ",
+   "title": "Leocare piraté : les données d’assurés dérobées",
+   "link": "https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/",
+   "description": "Leocare victime d'un piratage : données personnelles, IBAN et immatriculations dérobés. Cet article Leocare piraté : les données d&rsquo;assurés dérobées est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-19T13:38:13.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Jacquie et Michel : deux fuites affichées !",
+   "link": "https://www.zataz.com/jacquie-et-michel-deux-fuites-affichees/",
+   "description": "Jacquie et Michel : deux fuites revendiquées, avec des risques de sextorsion. Cet article Jacquie et Michel : deux fuites affichées ! est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-19T13:05:38.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Auchan et Waltio : la vengeance d’un pirate informatique",
+   "link": "https://www.zataz.com/pirate-informatique-waltio-auchan/",
+   "description": "Pirate informatique : Auchan et Waltio voient leurs données ressurgir, sur fond de règlement de comptes. Cet article Auchan et Waltio : la vengeance d’un pirate informatique est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-19T12:51:40.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Magic Box : quand les pirates jouent à la boîte mystère",
+   "link": "https://www.zataz.com/magic-box-quand-les-pirates-jouent-a-la-boite-mystere/",
+   "description": "Magic box : une boîte mystère cybercriminelle expose des données personnelles. Cet article Magic Box : quand les pirates jouent à la boîte mystère est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-19T12:29:11.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Banque alimentaire : une fuite de données revendiquée",
+   "link": "https://www.zataz.com/banque-alimentaire-pirate/",
+   "description": "Une fuite présumée expose des données personnelles et sociales attribuées aux bénéficiaires de la Banque alimentaire. Cet article Banque alimentaire : une fuite de données revendiquée est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-19T11:42:24.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Manifestations : les réseaux sociaux sous surveillance",
+   "link": "https://www.zataz.com/manifestations-les-reseaux-sociaux-sous-surveillance/",
+   "description": "Manifestations du 19 décembre : comment le cyber-renseignement détecte les appels à la violence sur les réseaux sociaux. Cet article Manifestations : les réseaux sociaux sous surveillance est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-19T11:19:45.000Z"
+  },
   {
    "src": "ZATAZ",
    "title": "Booking.com : alerte sur les données d’identité",
@@ -44,39 +86,11 @@
    "date": "2026-12-18T10:06:09.000Z"
   },
   {
-   "src": "ZATAZ",
-   "title": "Belgique : Cloudflare et OpenDNS arrêtent leurs DNS publics",
-   "link": "https://www.zataz.com/belgique-cloudflare-et-opendns-arretent-leurs-dns-publics/",
-   "description": "Cloudflare et OpenDNS quittent la Belgique, menaçant la connectivité des particuliers et des entreprises. Cet article Belgique : Cloudflare et OpenDNS arrêtent leurs DNS publics est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-17T17:08:28.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès Poussier-Winsback",
-   "link": "https://www.zataz.com/nis2-victimes-cyberattaques/",
-   "description": "NIS 2, cyberattaques et fuites de données : Marie-Agnès Poussier-Winsback répond aux questions de ZATAZ. Cet article NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès Poussier-Winsback est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-17T16:28:19.000Z"
-  },
-  {
    "src": "IT-Connect",
    "title": "FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates",
    "link": "https://www.it-connect.fr/fortiweb-cve-2026-142383-faille-exploitee/",
    "description": "La faille critique CVE-2026-142383 de FortiWeb est exploitée pour créer des comptes admins pirates, qui survivent au patch. Voici ce qu'il faut savoir. Le post FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates a été publié sur IT-Connect .",
    "date": "2026-12-17T15:08:21.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Ce que l’IA change dans le métier d’expert en cybersécurité",
-   "link": "https://www.zataz.com/expert-cybersecurite-intelligence-artificielle/",
-   "description": "L'intelligence artificielle transforme le métier d'expert en cybersécurité, ses outils, ses missions et ses compétences. Cet article Ce que l&rsquo;IA change dans le métier d&rsquo;expert en cybersécurité est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-17T15:00:09.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Vestiaire Collective : fuite de données d’anciens clients",
-   "link": "https://www.zataz.com/vestiaire-collective-fuite-de-donnees-danciens-clients/",
-   "description": "Vestiaire Collective révèle une fuite de données touchant les données personnelles d’anciens utilisateurs. Cet article Vestiaire Collective : fuite de données d&rsquo;anciens clients est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-17T13:34:28.000Z"
   },
   {
    "src": "IT-Connect",
@@ -114,25 +128,11 @@
    "date": "2026-12-16T05:53:40.000Z"
   },
   {
-   "src": "ZATAZ",
-   "title": "Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire",
-   "link": "https://www.zataz.com/retrospective-2026-cybercriminalite/",
-   "description": "Cybercriminalité 2026 : retour sur les piratages, fuites de données et sabotages qui ont marqué l’année. Cet article Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-15T15:00:04.000Z"
-  },
-  {
    "src": "IT-Connect",
    "title": "Hotd0g : cette faille zero-day permet à une app iPhone d’accéder aux données des autres applications",
    "link": "https://www.it-connect.fr/hotd0g-faille-zero-day-ios-iphone/",
    "description": "Hotd0g, une faille zero-day d'iOS publiée sur GitHub, permet à une app de lire et modifier les données des autres sur iPhone et iPad. Voici ce que l'on sait. Le post Hotd0g : cette faille zero-day permet à une app iPhone d’accéder aux données des autres applications a été publié sur IT-Connect .",
    "date": "2026-12-15T13:55:00.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "NIS2 et fuites de données : ce que change le texte",
-   "link": "https://www.zataz.com/nis2-et-fuites-de-donnees-ce-que-change-le-texte/",
-   "description": "Le projet de loi Résilience transpose NIS2 et précise l’information du public face aux risques après une fuite de données. Cet article NIS2 et fuites de données : ce que change le texte est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-15T10:41:15.000Z"
   },
   {
    "src": "IT-Connect",
