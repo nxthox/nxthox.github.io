@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:40:14.944Z",
+ "updated": "2026-12-20T14:07:04.465Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -15,6 +15,34 @@
   }
  ],
  "items": [
+  {
+   "src": "ZATAZ",
+   "title": "Faux iPhone 18 Pro Max : attention à l’arnaque",
+   "link": "https://www.zataz.com/faux-iphone-18-pro-max-attention-a-larnaque/",
+   "description": "ZATAZ détecte des ventes de faux iPhone 18 Pro Max. Découvrez les dangers et les recours possibles. Cet article Faux iPhone 18 Pro Max : attention à l&rsquo;arnaque est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-20T09:28:51.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Toyota France : 15 000 données B2B revendiquées par un pirate",
+   "link": "https://www.zataz.com/toyota-france-15-000-donnees-b2b-revendiquees-par-un-pirate/",
+   "description": "Toyota France visé par une revendication de fuite de 15 000 données personnelles, commerciales et transactionnelles. Cet article Toyota France : 15 000 données B2B revendiquées par un pirate est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-20T09:19:00.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Leboncoin : pourquoi changer votre mot de passe ?",
+   "link": "https://www.zataz.com/leboncoin-pourquoi-changer-votre-mot-de-passe/",
+   "description": "ZATAZ découvre une annonce cybercriminelle ciblant les utilisateurs de Leboncoin. Voici comment sécuriser votre compte. Cet article Leboncoin : pourquoi changer votre mot de passe ? est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-20T09:17:55.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Fuites de données : la NBA et la LNB dans le viseur",
+   "link": "https://www.zataz.com/fuites-de-donnees-la-nba-et-la-lnb-dans-le-viseur/",
+   "description": "NBA et LNB : des pirates revendiquent des documents confidentiels du basketball professionnel. Cet article Fuites de données : la NBA et la LNB dans le viseur est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-20T08:54:02.000Z"
+  },
   {
    "src": "ZATAZ",
    "title": "Leocare piraté : les données d’assurés dérobées",
@@ -56,34 +84,6 @@
    "link": "https://www.zataz.com/manifestations-les-reseaux-sociaux-sous-surveillance/",
    "description": "Manifestations du 19 décembre : comment le cyber-renseignement détecte les appels à la violence sur les réseaux sociaux. Cet article Manifestations : les réseaux sociaux sous surveillance est apparu en premier sur ZATAZ.COM .",
    "date": "2026-12-19T11:19:45.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Booking.com : alerte sur les données d’identité",
-   "link": "https://www.zataz.com/booking-com-alerte-sur-les-donnees-didentite/",
-   "description": "Booking.com alerte sur une fuite d’identités. Quels risques pour les voyageurs et comment se protéger ? Cet article Booking.com : alerte sur les données d’identité est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-18T15:25:28.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Alerte ZATAZ : attention à la fausse mise à jour Ledger",
-   "link": "https://www.zataz.com/alerte-zataz-attention-a-la-fausse-mise-a-jour-ledger/",
-   "description": "ZATAZ alerte sur une fausse mise à jour Ledger destinée à piéger les détenteurs de cryptomonnaies. Cet article Alerte ZATAZ : attention à la fausse mise à jour Ledger est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-18T15:10:38.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Paiement en ligne : cloisonner pour mieux se protéger",
-   "link": "https://www.zataz.com/paiement-en-ligne-cloisonner-pour-mieux-se-proteger/",
-   "description": "Carte prépayée : cloisonnez vos paiements en ligne pour limiter votre exposition aux risques de fraude. Cet article Paiement en ligne : cloisonner pour mieux se protéger est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-18T13:31:00.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Cormeilles-en-Parisis : Majin diffuse 225 979 documents",
-   "link": "https://www.zataz.com/cormeilles-en-parisis-majin-diffuse-225-979-documents/",
-   "description": "Cyberattaque à Cormeilles-en-Parisis : Majin revendique la diffusion de 225 979 documents dérobés à la mairie. Cet article Cormeilles-en-Parisis : Majin diffuse 225 979 documents est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-18T10:06:09.000Z"
   },
   {
    "src": "IT-Connect",
