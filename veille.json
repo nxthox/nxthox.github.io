@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:39:42.986Z",
+ "updated": "2026-12-21T21:29:07.481Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -15,6 +15,41 @@
   }
  ],
  "items": [
+  {
+   "src": "IT-Connect",
+   "title": "NetBird protège ses tunnels WireGuard avec un échange de clés post-quantique (ML-KEM)",
+   "link": "https://www.it-connect.fr/netbird-ml-kem-post-quantique-wireguard/",
+   "description": "NetBird 0.85 ajoute un échange de clés post-quantique ML-KEM à ses tunnels WireGuard. Voici comment activer cette option et ses limites actuelles. Le post NetBird protège ses tunnels WireGuard avec un échange de clés post-quantique (ML-KEM) a été publié sur IT-Connect .",
+   "date": "2026-12-21T20:28:07.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "Apache et mod_php : deux failles critiques vieilles de plus de 20 ans corrigées dans PHP",
+   "link": "https://www.it-connect.fr/faille-php-mod-php-cve-2026-151113-cve-2026-150630/",
+   "description": "Deux failles critiques de mod_php (CVE-2026-151113 et CVE-2026-150630) sont corrigées dans PHP. Voici comment savoir si votre serveur Apache est concerné. Le post Apache et mod_php : deux failles critiques vieilles de plus de 20 ans corrigées dans PHP a été publié sur IT-Connect .",
+   "date": "2026-12-21T19:07:00.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "Keycloak : la faille critique CVE-2026-127227 serait exploitée pour pirater des comptes",
+   "link": "https://www.it-connect.fr/keycloak-cve-2026-127227-faille-exploitee/",
+   "description": "La faille critique CVE-2026-127227 permet de prendre le contrôle de comptes Keycloak, admins compris, sans mot de passe ni MFA. Voici l'essentiel à savoir. Le post Keycloak : la faille critique CVE-2026-127227 serait exploitée pour pirater des comptes a été publié sur IT-Connect .",
+   "date": "2026-12-21T17:30:53.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Neuf mises en examen dans le piratage du Crédit Mutuel Arkéa",
+   "link": "https://www.zataz.com/piratage-du-credit-mutuel-arkea-neuf-mises-en-examen/",
+   "description": "Piratage du Crédit Mutuel Arkéa : neuf mises en examen. Des pirates d'à peine 20 ans, spécialistes de la crypto. Cet article Neuf mises en examen dans le piratage du Crédit Mutuel Arkéa est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-21T16:25:33.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Carte de presse : une fuite menace les journalistes",
+   "link": "https://www.zataz.com/carte-de-presse-une-fuite-menace-les-journalistes/",
+   "description": "Fuite de données de la CCIJP : 156 242 personnes exposées et de nouveaux risques pour les journalistes français. Cet article Carte de presse : une fuite menace les journalistes est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-21T15:45:30.000Z"
+  },
   {
    "src": "ZATAZ",
    "title": "Faux iPhone 18 Pro Max : attention à l’arnaque",
@@ -72,20 +107,6 @@
    "date": "2026-12-19T12:29:11.000Z"
   },
   {
-   "src": "ZATAZ",
-   "title": "Banque alimentaire : une fuite de données revendiquée",
-   "link": "https://www.zataz.com/banque-alimentaire-pirate/",
-   "description": "Une fuite présumée expose des données personnelles et sociales attribuées aux bénéficiaires de la Banque alimentaire. Cet article Banque alimentaire : une fuite de données revendiquée est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-19T11:42:24.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Manifestations : les réseaux sociaux sous surveillance",
-   "link": "https://www.zataz.com/manifestations-les-reseaux-sociaux-sous-surveillance/",
-   "description": "Manifestations du 19 décembre : comment le cyber-renseignement détecte les appels à la violence sur les réseaux sociaux. Cet article Manifestations : les réseaux sociaux sous surveillance est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-19T11:19:45.000Z"
-  },
-  {
    "src": "IT-Connect",
    "title": "FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates",
    "link": "https://www.it-connect.fr/fortiweb-cve-2026-142383-faille-exploitee/",
@@ -135,27 +156,6 @@
    "date": "2026-12-15T13:55:00.000Z"
   },
   {
-   "src": "IT-Connect",
-   "title": "L’opération Dystopia frappe le ransomware Akira : plus de 300 serveurs saisis et un suspect arrêté",
-   "link": "https://www.it-connect.fr/akira-ransomware-operation-dystopia/",
-   "description": "Le 9 décembre 2026, l'opération Dystopia a visé le ransomware Akira : un suspect arrêté en Roumanie et plus de 300 serveurs saisis. Voici l'essentiel à retenir. Le post L’opération Dystopia frappe le ransomware Akira : plus de 300 serveurs saisis et un suspect arrêté a été publié sur IT-Connect .",
-   "date": "2026-12-15T06:49:00.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "Faille Vite (CVE-2026-140097) : une porte dérobée cible les accès Claude Code et Codex",
-   "link": "https://www.it-connect.fr/faille-vite-cve-2026-140097-porte-derobee-claude-code/",
-   "description": "Une faille critique de Vite (CVE-2026-140097) sert à cacher une porte dérobée qui vole les accès à Claude Code, Codex et Antigravity. Voici ce que l'on sait. Le post Faille Vite (CVE-2026-140097) : une porte dérobée cible les accès Claude Code et Codex a été publié sur IT-Connect .",
-   "date": "2026-12-15T06:00:48.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "iLovePDF victime d’une cyberattaque : les noms et adresses e-mail d’utilisateurs ont pu être volés",
-   "link": "https://www.it-connect.fr/ilovepdf-cyberattaque-noms-adresses-email/",
-   "description": "iLovePDF confirme une cyberattaque survenue le 3 décembre 2026 : noms, prénoms et e-mails d'utilisateurs ont pu être copiés. Voici ce que l'on sait. Le post iLovePDF victime d’une cyberattaque : les noms et adresses e-mail d’utilisateurs ont pu être volés a été publié sur IT-Connect .",
-   "date": "2026-12-14T18:13:32.000Z"
-  },
-  {
    "src": "CERT-FR (ANSSI)",
    "title": "Multiples vulnérabilités dans MongoDB (10 décembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1720/",
@@ -192,13 +192,6 @@
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans LibreNMS (10 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1715/",
-   "description": "De multiples vulnérabilités ont été découvertes dans LibreNMS. Elles permettent à un attaquant de provoquer une atteinte à la confidentialité des données, une injection de code indirecte à distance (XSS) et un contournement de la politique de sécurité.",
-   "date": "2026-12-10T00:00:00.000Z"
-  },
-  {
-   "src": "CERT-FR (ANSSI)",
    "title": "Multiples vulnérabilités dans Traefik (10 décembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1717/",
    "description": "De multiples vulnérabilités ont été découvertes dans Traefik. Elles permettent à un attaquant de provoquer un contournement de la politique de sécurité.",
@@ -210,6 +203,13 @@
    "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
    "description": "[Mise à jour du 17 décembre 2026] Microsoft confirme la présence d'un vers informatique exploitant la vulnérabilité CVE-2026-142748 (NemesIIS) [4]. Ce dernier scannant d'autres machines vulnérables et établissant un mécanisme de persistance sur la/les machine(s) impactée(s). L'éditeur propose un...",
    "date": "2026-12-09T00:00:00.000Z"
+  },
+  {
+   "src": "CERT-FR (ANSSI)",
+   "title": "Multiples vulnérabilités dans Mitel MiCollab et MiVoice Business Solution Virtual Instance (02 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
+   "description": "**[Mise à jour du 21 décembre 2026]** Le 17 décembre 2026, Mitel a mis à jour son bulletin de sécurité MISA-2026-0015 dans lequel il mentionne les versions de correctif à appliquer aux logiciels vulnérables ainsi que les identifiants et le descriptif des vulnérabilités corrigées. L'éditeur...",
+   "date": "2026-12-02T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
