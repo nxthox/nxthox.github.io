@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:29:07.481Z",
+ "updated": "2026-12-22T03:03:06.821Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -15,6 +15,48 @@
   }
  ],
  "items": [
+  {
+   "src": "IT-Connect",
+   "title": "Ivanti ITSM : le Cloud suspendu après un vol d’identifiants, des tenants Microsoft 365 visés",
+   "link": "https://www.it-connect.fr/ivanti-itsm-cyberattaque-microsoft-365/",
+   "description": "Ivanti a suspendu son service ITSM dans le Cloud. Suite à une cyberattaque, des identifiants de clients ont été dérobés et utilisés contre Microsoft 365. Le post Ivanti ITSM : le Cloud suspendu après un vol d’identifiants, des tenants Microsoft 365 visés a été publié sur IT-Connect .",
+   "date": "2026-12-22T00:39:00.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Telegram : 7,6 millions de données sur les cadeaux échangés",
+   "link": "https://www.zataz.com/telegram-76-millions-de-donnees-sur-les-cadeaux-echanges/",
+   "description": "Telegram : 7,6 millions d'enregistrements exposent les échanges de cadeaux numériques entre utilisateurs. Cet article Telegram : 7,6 millions de données sur les cadeaux échangés est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-22T00:07:00.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "ShinyHunters : les révélations de la justice néerlandaise",
+   "link": "https://www.zataz.com/shinyhunters-les-revelations-de-la-justice-neerlandaise/",
+   "description": "ShinyHunters : un \"chef\" soupçonné de cyberattaques, de projets d'assassinat et d'une guerre de pouvoir. Cet article ShinyHunters : les révélations de la justice néerlandaise est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-21T23:38:19.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Cyberattaque : les données d’AlphaTango dérobées",
+   "link": "https://www.zataz.com/alphatango/",
+   "description": "AlphaTango piraté : les données personnelles, techniques et géographiques des exploitants de drones exposées. Cet article Cyberattaque : les données d&rsquo;AlphaTango dérobées est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-21T23:11:33.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source",
+   "link": "https://www.it-connect.fr/openai-gpt-6-2-cyber-firmwares/",
+   "description": "GPT-6.2 Cyber, la nouvelle IA d'OpenAI spécialisée en cybersécurité, trouve des failles dans des firmwares et les corrige sans le code source. Le post GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source a été publié sur IT-Connect .",
+   "date": "2026-12-21T22:34:02.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "ShinyHunters : deux Français inculpés aux États-Unis",
+   "link": "https://www.zataz.com/shinyhunters-deux-francais-inculpes-aux-etats-unis/",
+   "description": "ShinyHunters : deux Français inculpés aux États-Unis pour piratage, extorsion et exploitation de BreachForums. Cet article ShinyHunters : deux Français inculpés aux États-Unis est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-21T21:46:33.000Z"
+  },
   {
    "src": "IT-Connect",
    "title": "NetBird protège ses tunnels WireGuard avec un échange de clés post-quantique (ML-KEM)",
@@ -79,34 +121,6 @@
    "date": "2026-12-20T08:54:02.000Z"
   },
   {
-   "src": "ZATAZ",
-   "title": "Leocare piraté : les données d’assurés dérobées",
-   "link": "https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/",
-   "description": "Leocare victime d'un piratage : données personnelles, IBAN et immatriculations dérobés. Cet article Leocare piraté : les données d&rsquo;assurés dérobées est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-19T13:38:13.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Jacquie et Michel : deux fuites affichées !",
-   "link": "https://www.zataz.com/jacquie-et-michel-deux-fuites-affichees/",
-   "description": "Jacquie et Michel : deux fuites revendiquées, avec des risques de sextorsion. Cet article Jacquie et Michel : deux fuites affichées ! est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-19T13:05:38.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Auchan et Waltio : la vengeance d’un pirate informatique",
-   "link": "https://www.zataz.com/pirate-informatique-waltio-auchan/",
-   "description": "Pirate informatique : Auchan et Waltio voient leurs données ressurgir, sur fond de règlement de comptes. Cet article Auchan et Waltio : la vengeance d’un pirate informatique est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-19T12:51:40.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Magic Box : quand les pirates jouent à la boîte mystère",
-   "link": "https://www.zataz.com/magic-box-quand-les-pirates-jouent-a-la-boite-mystere/",
-   "description": "Magic box : une boîte mystère cybercriminelle expose des données personnelles. Cet article Magic Box : quand les pirates jouent à la boîte mystère est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-19T12:29:11.000Z"
-  },
-  {
    "src": "IT-Connect",
    "title": "FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates",
    "link": "https://www.it-connect.fr/fortiweb-cve-2026-142383-faille-exploitee/",
@@ -140,20 +154,6 @@
    "link": "https://www.it-connect.fr/nemesiis-autohunt-ver-serveurs-iis/",
    "description": "NemesIIS Autohunt, un ver repéré par ESET, exploite la faille CVE-2026-142748 pour pirater les serveurs IIS. La France fait partie de ses cibles prioritaires. Le post NemesIIS Autohunt : ce ver informatique pirate tout seul les serveurs IIS non patchés a été publié sur IT-Connect .",
    "date": "2026-12-16T06:58:00.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "ONLYOFFICE Workspace : la faille CVE-2026-142119 est exploitée pour pirater les serveurs Linux",
-   "link": "https://www.it-connect.fr/cve-2026-142119-onlyoffice-workspace-faille-exploitee/",
-   "description": "La faille CVE-2026-142119 d'ONLYOFFICE Workspace permet d'exécuter des commandes sans authentification sous Linux. Elle est exploitée : voici comment réagir. Le post ONLYOFFICE Workspace : la faille CVE-2026-142119 est exploitée pour pirater les serveurs Linux a été publié sur IT-Connect .",
-   "date": "2026-12-16T05:53:40.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "Hotd0g : cette faille zero-day permet à une app iPhone d’accéder aux données des autres applications",
-   "link": "https://www.it-connect.fr/hotd0g-faille-zero-day-ios-iphone/",
-   "description": "Hotd0g, une faille zero-day d'iOS publiée sur GitHub, permet à une app de lire et modifier les données des autres sur iPhone et iPad. Voici ce que l'on sait. Le post Hotd0g : cette faille zero-day permet à une app iPhone d’accéder aux données des autres applications a été publié sur IT-Connect .",
-   "date": "2026-12-15T13:55:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
