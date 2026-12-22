@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:50:23.389Z",
+ "updated": "2026-12-22T23:41:04.039Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -15,6 +15,27 @@
   }
  ],
  "items": [
+  {
+   "src": "IT-Connect",
+   "title": "Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312)",
+   "link": "https://www.it-connect.fr/proxmox-ve-cve-2026-157312-console-acces-root/",
+   "description": "Des failles critiques dans Proxmox VE permettent de devenir root sur l'hyperviseur à partir d'une simple console, dont la CVE-2026-157312. Les patchs sont là. Le post Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312) a été publié sur IT-Connect .",
+   "date": "2026-12-22T23:15:02.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "CCIJP : les adresses, photos et pseudos de journalistes dérobés lors d’une cyberattaque",
+   "link": "https://www.it-connect.fr/ccijp-cyberattaque-fuite-donnees-journalistes/",
+   "description": "La CCIJP confirme une cyberattaque : adresses, photos et pseudonymes de journalistes ont été volés. 156 839 comptes sont touchés, voici ce que l'on sait. Le post CCIJP : les adresses, photos et pseudos de journalistes dérobés lors d’une cyberattaque a été publié sur IT-Connect .",
+   "date": "2026-12-22T21:59:00.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "WhatsApp : Meta commence à déployer le chiffrement post-quantique pour vos messages",
+   "link": "https://www.it-connect.fr/whatsapp-chiffrement-post-quantique/",
+   "description": "Meta commence à intégrer le chiffrement post-quantique aux messages WhatsApp. Messages concernés, calendrier et raisons : voici ce qu'il faut savoir. Le post WhatsApp : Meta commence à déployer le chiffrement post-quantique pour vos messages a été publié sur IT-Connect .",
+   "date": "2026-12-22T19:32:00.000Z"
+  },
   {
    "src": "IT-Connect",
    "title": "OpenWrt : cette faille vieille de 13 ans permet de prendre le contrôle d’un routeur sans mot de passe",
@@ -93,20 +114,6 @@
    "date": "2026-12-21T20:28:07.000Z"
   },
   {
-   "src": "IT-Connect",
-   "title": "Apache et mod_php : deux failles critiques vieilles de plus de 20 ans corrigées dans PHP",
-   "link": "https://www.it-connect.fr/faille-php-mod-php-cve-2026-151113-cve-2026-150630/",
-   "description": "Deux failles critiques de mod_php (CVE-2026-151113 et CVE-2026-150630) sont corrigées dans PHP. Voici comment savoir si votre serveur Apache est concerné. Le post Apache et mod_php : deux failles critiques vieilles de plus de 20 ans corrigées dans PHP a été publié sur IT-Connect .",
-   "date": "2026-12-21T19:07:00.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "Keycloak : la faille critique CVE-2026-127227 serait exploitée pour pirater des comptes",
-   "link": "https://www.it-connect.fr/keycloak-cve-2026-127227-faille-exploitee/",
-   "description": "La faille critique CVE-2026-127227 permet de prendre le contrôle de comptes Keycloak, admins compris, sans mot de passe ni MFA. Voici l'essentiel à savoir. Le post Keycloak : la faille critique CVE-2026-127227 serait exploitée pour pirater des comptes a été publié sur IT-Connect .",
-   "date": "2026-12-21T17:30:53.000Z"
-  },
-  {
    "src": "ZATAZ",
    "title": "Neuf mises en examen dans le piratage du Crédit Mutuel Arkéa",
    "link": "https://www.zataz.com/piratage-du-credit-mutuel-arkea-neuf-mises-en-examen/",
@@ -147,13 +154,6 @@
    "link": "https://www.zataz.com/fuites-de-donnees-la-nba-et-la-lnb-dans-le-viseur/",
    "description": "NBA et LNB : des pirates revendiquent des documents confidentiels du basketball professionnel. Cet article Fuites de données : la NBA et la LNB dans le viseur est apparu en premier sur ZATAZ.COM .",
    "date": "2026-12-20T08:54:02.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates",
-   "link": "https://www.it-connect.fr/fortiweb-cve-2026-142383-faille-exploitee/",
-   "description": "La faille critique CVE-2026-142383 de FortiWeb est exploitée pour créer des comptes admins pirates, qui survivent au patch. Voici ce qu'il faut savoir. Le post FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates a été publié sur IT-Connect .",
-   "date": "2026-12-17T15:08:21.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
