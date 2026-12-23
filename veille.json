@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:41:04.039Z",
+ "updated": "2026-12-23T04:59:35.282Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -15,6 +15,13 @@
   }
  ],
  "items": [
+  {
+   "src": "IT-Connect",
+   "title": "DigiCert : un script voleur de cartes bancaires découvert sur la page de paiement du site officiel",
+   "link": "https://www.it-connect.fr/digicert-skimmer-cartes-bancaires-quickfetch/",
+   "description": "Un script voleur de cartes bancaires a été découvert dans le panier d'achat de DigiCert, via un service de traduction piégé. Voici ce que l'on sait. Le post DigiCert : un script voleur de cartes bancaires découvert sur la page de paiement du site officiel a été publié sur IT-Connect .",
+   "date": "2026-12-23T04:25:00.000Z"
+  },
   {
    "src": "IT-Connect",
    "title": "Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312)",
@@ -105,13 +112,6 @@
    "link": "https://www.zataz.com/shinyhunters-deux-francais-inculpes-aux-etats-unis/",
    "description": "ShinyHunters : deux Français inculpés aux États-Unis pour piratage, extorsion et exploitation de BreachForums. Cet article ShinyHunters : deux Français inculpés aux États-Unis est apparu en premier sur ZATAZ.COM .",
    "date": "2026-12-21T21:46:33.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "NetBird protège ses tunnels WireGuard avec un échange de clés post-quantique (ML-KEM)",
-   "link": "https://www.it-connect.fr/netbird-ml-kem-post-quantique-wireguard/",
-   "description": "NetBird 0.85 ajoute un échange de clés post-quantique ML-KEM à ses tunnels WireGuard. Voici comment activer cette option et ses limites actuelles. Le post NetBird protège ses tunnels WireGuard avec un échange de clés post-quantique (ML-KEM) a été publié sur IT-Connect .",
-   "date": "2026-12-21T20:28:07.000Z"
   },
   {
    "src": "ZATAZ",
