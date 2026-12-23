@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:09:04.438Z",
+ "updated": "2026-12-23T19:28:33.446Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -15,6 +15,13 @@
   }
  ],
  "items": [
+  {
+   "src": "IT-Connect",
+   "title": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
+   "link": "https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/",
+   "description": "548 CVE pour le noyau Linux en une seule journée, dont une faille vieille de 14 ans dans TUN et un bug iSCSI. Voici les versions à installer. Le post Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans a été publié sur IT-Connect .",
+   "date": "2026-12-23T18:20:00.000Z"
+  },
   {
    "src": "IT-Connect",
    "title": "RCS2Shell : des messages RCS piégés permettaient de pirater Google Messages, sans aucun clic",
@@ -77,13 +84,6 @@
    "link": "https://www.it-connect.fr/gpt-6-3-astra-documents-broyeur-reconstitues/",
    "description": "Un étudiant de Stanford a utilisé GPT-6.3 Astra pour reconstituer les papiers broyés d'Epstein, là où le FBI s'était arrêté à 22 %. Voici ce que l'on sait. Le post GPT-6.3 Astra a aidé un étudiant à reconstituer les papiers broyés d’Epstein a été publié sur IT-Connect .",
    "date": "2026-12-22T06:00:00.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "Ivanti ITSM : le Cloud suspendu après un vol d’identifiants, des tenants Microsoft 365 visés",
-   "link": "https://www.it-connect.fr/ivanti-itsm-cyberattaque-microsoft-365/",
-   "description": "Ivanti a suspendu son service ITSM dans le Cloud. Suite à une cyberattaque, des identifiants de clients ont été dérobés et utilisés contre Microsoft 365. Le post Ivanti ITSM : le Cloud suspendu après un vol d’identifiants, des tenants Microsoft 365 visés a été publié sur IT-Connect .",
-   "date": "2026-12-22T00:39:00.000Z"
   },
   {
    "src": "ZATAZ",
@@ -178,17 +178,10 @@
   },
   {
    "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans Siemens Desigo CC (11 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1723/",
-   "description": "De multiples vulnérabilités ont été découvertes dans Siemens Desigo CC. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité des données.",
+   "title": "Multiples vulnérabilités dans les produits Microsoft (11 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1732/",
+   "description": "De multiples vulnérabilités ont été découvertes dans les produits Microsoft. Elles permettent à un attaquant de provoquer une élévation de privilèges, un contournement de la politique de sécurité et un problème de sécurité non spécifié par l'éditeur.",
    "date": "2026-12-11T00:00:00.000Z"
-  },
-  {
-   "src": "CERT-FR (ANSSI)",
-   "title": "Multiples vulnérabilités dans Papercut (10 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1721/",
-   "description": "De multiples vulnérabilités ont été découvertes dans Papercut. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
-   "date": "2026-12-10T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
@@ -196,6 +189,13 @@
    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1718/",
    "description": "De multiples vulnérabilités ont été découvertes dans les produits Fortinet. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance. Fortinet indique que la vulnérabilité...",
    "date": "2026-12-10T00:00:00.000Z"
+  },
+  {
+   "src": "CERT-FR (ANSSI)",
+   "title": "Multiples vulnérabilités dans les produits Ivanti (09 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1704/",
+   "description": "De multiples vulnérabilités ont été découvertes dans les produits Ivanti. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injection SQL (SQLi).",
+   "date": "2026-12-09T00:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
