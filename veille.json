@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:39:18.804Z",
+ "updated": "2026-12-28T07:47:12.375Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -15,6 +15,13 @@
   }
  ],
  "items": [
+  {
+   "src": "IT-Connect",
+   "title": "authentik (CVE-2026-160086) : des exploits circulent, avez-vous installé le correctif de novembre ?",
+   "link": "https://www.it-connect.fr/faille-authentik-cve-2026-160086/",
+   "description": "Une faille critique dans authentik (CVE-2026-160086) permet d'accéder à une application protégée, sans compte. Voici les versions à installer. Le post authentik (CVE-2026-160086) : des exploits circulent, avez-vous installé le correctif de novembre ? a été publié sur IT-Connect .",
+   "date": "2026-12-28T05:00:00.000Z"
+  },
   {
    "src": "IT-Connect",
    "title": "Cette faille corrigée par iOS 27.3.1 permettait de pirater un iPhone via AirDrop",
@@ -98,13 +105,6 @@
    "link": "https://www.it-connect.fr/digicert-skimmer-cartes-bancaires-quickfetch/",
    "description": "Un script voleur de cartes bancaires a été découvert dans le panier d'achat de DigiCert, via un service de traduction piégé. Voici ce que l'on sait. Le post DigiCert : un script voleur de cartes bancaires découvert sur la page de paiement du site officiel a été publié sur IT-Connect .",
    "date": "2026-12-23T04:25:00.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312)",
-   "link": "https://www.it-connect.fr/proxmox-ve-cve-2026-157312-console-acces-root/",
-   "description": "Des failles critiques dans Proxmox VE permettent de devenir root sur l'hyperviseur à partir d'une simple console, dont la CVE-2026-157312. Les patchs sont là. Le post Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312) a été publié sur IT-Connect .",
-   "date": "2026-12-22T23:15:02.000Z"
   },
   {
    "src": "ZATAZ",
