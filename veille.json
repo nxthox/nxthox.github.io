@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:12:02.931Z",
+ "updated": "2026-12-29T10:29:51.954Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -15,6 +15,13 @@
   }
  ],
  "items": [
+  {
+   "src": "ZATAZ",
+   "title": "Cadastre piraté : 81 millions de lignes de données en vente",
+   "link": "https://www.zataz.com/cadastre-pirate-81-millions-de-lignes-de-donnees-en-vente/",
+   "description": "Cadastre piraté : un internaute revendique la vente de 81 millions de lignes cadastrales et de 524 902 comptes. Cet article Cadastre piraté : 81 millions de lignes de données en vente est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-29T10:23:17.000Z"
+  },
   {
    "src": "IT-Connect",
    "title": "Claude Desktop cachait un module capable de scanner votre PC, Anthropic le retire",
@@ -147,13 +154,6 @@
    "link": "https://www.zataz.com/shinyhunters-les-revelations-de-la-justice-neerlandaise/",
    "description": "ShinyHunters : un \"chef\" soupçonné de cyberattaques, de projets d'assassinat et d'une guerre de pouvoir. Cet article ShinyHunters : les révélations de la justice néerlandaise est apparu en premier sur ZATAZ.COM .",
    "date": "2026-12-21T23:38:19.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Cyberattaque : les données d’AlphaTango dérobées",
-   "link": "https://www.zataz.com/alphatango/",
-   "description": "AlphaTango piraté : les données personnelles, techniques et géographiques des exploitants de drones exposées. Cet article Cyberattaque : les données d&rsquo;AlphaTango dérobées est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-21T23:11:33.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
