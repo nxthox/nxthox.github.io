@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T10:29:51.954Z",
+ "updated": "2026-12-29T18:33:04.392Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -15,6 +15,41 @@
   }
  ],
  "items": [
+  {
+   "src": "ZATAZ",
+   "title": "France Alumni victime d’un vol de données personnelles",
+   "link": "https://www.zataz.com/france-alumni-victime-dun-vol-de-donnees-personnelles/",
+   "description": "France Alumni victime d’une cyberattaque : des données personnelles et des mots de passe ont été compromis. Cet article France Alumni victime d&rsquo;un vol de données personnelles est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-29T18:29:52.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Akatsuki Cyber Team : dans les coulisses d’un pirate",
+   "link": "https://www.zataz.com/akatsuki-cyber-team-dans-les-coulisses-dun-pirate/",
+   "description": "Akatsuki Cyber Team : enquête sur Ryuga et les menaces contre la France aprés le vol de données à la GOdF. Cet article Akatsuki Cyber Team : dans les coulisses d&rsquo;un pirate est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-29T17:15:18.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "Citrix Endpoint Management piraté : les clients Cloud doivent renouveler tous leurs secrets",
+   "link": "https://www.it-connect.fr/citrix-endpoint-management-cyberattaque-cve-2026-90436/",
+   "description": "Un pirate a volé des données de clients dans Citrix Endpoint Management le 24 décembre 2026. Identifiants, certificats : voici les secrets à renouveler. Le post Citrix Endpoint Management piraté : les clients Cloud doivent renouveler tous leurs secrets a été publié sur IT-Connect .",
+   "date": "2026-12-29T15:16:20.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Cyberattaques bancaires : ZATAZ lance son observatoire",
+   "link": "https://www.zataz.com/cyberattaques-bancaires-zataz-lance-son-observatoire/",
+   "description": "Découvrez l'observatoire ZATAZ des cyberattaques bancaires, des fuites KYC et des risques pour votre identité numérique. Cet article Cyberattaques bancaires : ZATAZ lance son observatoire est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-29T12:02:00.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Grand Orient de France : le pirate présumé face aux juges",
+   "link": "https://www.zataz.com/grand-orient-de-france-le-pirate-presume-face-aux-juges/",
+   "description": "Piratage du Grand Orient de France : la DGSI interpelle un suspect de 22 ans, attendu devant la justice en janvier. Cet article Grand Orient de France : le pirate présumé face aux juges est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-29T10:57:58.000Z"
+  },
   {
    "src": "ZATAZ",
    "title": "Cadastre piraté : 81 millions de lignes de données en vente",
@@ -114,46 +149,11 @@
    "date": "2026-12-27T12:00:00.000Z"
   },
   {
-   "src": "IT-Connect",
-   "title": "Linux : une porte dérobée est restée cachée un an dans Anacron, êtes-vous concerné ?",
-   "link": "https://www.it-connect.fr/anacron-porte-derobee-linux-cve-2026-159651/",
-   "description": "Google a découvert une porte dérobée dans Anacron (CVE-2026-159651). Debian testing, Ubuntu 26.10 et Kali Linux sont touchés : êtes-vous concerné ? Le post Linux : une porte dérobée est restée cachée un an dans Anacron, êtes-vous concerné ? a été publié sur IT-Connect .",
-   "date": "2026-12-26T20:50:00.000Z"
-  },
-  {
    "src": "ZATAZ",
    "title": "MaQuestionMedicale : une fuite de données revendiquée",
    "link": "https://www.zataz.com/maquestionmedicale-une-fuite-de-donnees-revendiquee/",
    "description": "MaQuestionMedicale : un pirate revendique une fuite concernant 158 463 personnes et des pharmacies. Cet article MaQuestionMedicale : une fuite de données revendiquée est apparu en premier sur ZATAZ.COM .",
    "date": "2026-12-24T16:33:58.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Maty : près de deux millions de personnes ciblées par une fuite présumée",
-   "link": "https://www.zataz.com/maty-pres-de-deux-millions-de-personnes-ciblees-par-une-fuite-presumee/",
-   "description": "Un pirate revendique la vente de près de deux millions de fiches personnelles attribuées au bijoutier Maty. Cet article Maty : près de deux millions de personnes ciblées par une fuite présumée est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-24T16:12:01.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Amendes.gouv.fr : 2,7 millions d’amendes dans la nature ?",
-   "link": "https://www.zataz.com/amendes-gouv-fr-27-millions-damendes-dans-la-nature/",
-   "description": "Angel_Batista revendique la fuite de 2,7 millions d’amendes françaises et la divulgation d’informations bancaires. Cet article Amendes.gouv.fr : 2,7 millions d’amendes dans la nature ? est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-24T15:46:14.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Telegram : 7,6 millions de données sur les cadeaux échangés",
-   "link": "https://www.zataz.com/telegram-76-millions-de-donnees-sur-les-cadeaux-echanges/",
-   "description": "Telegram : 7,6 millions d'enregistrements exposent les échanges de cadeaux numériques entre utilisateurs. Cet article Telegram : 7,6 millions de données sur les cadeaux échangés est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-22T00:07:00.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "ShinyHunters : les révélations de la justice néerlandaise",
-   "link": "https://www.zataz.com/shinyhunters-les-revelations-de-la-justice-neerlandaise/",
-   "description": "ShinyHunters : un \"chef\" soupçonné de cyberattaques, de projets d'assassinat et d'une guerre de pouvoir. Cet article ShinyHunters : les révélations de la justice néerlandaise est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-21T23:38:19.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
