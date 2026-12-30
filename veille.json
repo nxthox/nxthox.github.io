@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:49:19.681Z",
+ "updated": "2026-12-30T21:50:18.802Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -15,6 +15,20 @@
   }
  ],
  "items": [
+  {
+   "src": "IT-Connect",
+   "title": "Des milliers d’iPhone infectés : le malware P7 cache ses serveurs dans les logos de Nike et Facebook",
+   "link": "https://www.it-connect.fr/malware-p7-iphone-logos-nike-facebook/",
+   "description": "Des milliers d'iPhone sont infectés, y compris en France. Le malware P7 cache ses serveurs dans les logos de Nike et Facebook : voici comment vous protéger. Le post Des milliers d’iPhone infectés : le malware P7 cache ses serveurs dans les logos de Nike et Facebook a été publié sur IT-Connect .",
+   "date": "2026-12-30T21:39:00.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "La fondation Apache piratée à cause d’une démo en ligne avec un accès administrateur",
+   "link": "https://www.it-connect.fr/fondation-apache-piratage-demo-syncope-cve-2026-149407/",
+   "description": "Un pirate est entré dans l'infrastructure de la fondation Apache via une démo publique de Syncope avec un accès administrateur. Voici l'essentiel à savoir. Le post La fondation Apache piratée à cause d’une démo en ligne avec un accès administrateur a été publié sur IT-Connect .",
+   "date": "2026-12-30T20:57:00.000Z"
+  },
   {
    "src": "IT-Connect",
    "title": "Assemblée nationale : le site piraté, 35 millions d’enregistrements seraient en vente",
@@ -140,20 +154,6 @@
    "link": "https://www.it-connect.fr/citrix-endpoint-management-cyberattaque-cve-2026-90436/",
    "description": "Un pirate a volé des données de clients dans Citrix Endpoint Management le 24 décembre 2026. Identifiants, certificats : voici les secrets à renouveler. Le post Citrix Endpoint Management piraté : les clients Cloud doivent renouveler tous leurs secrets a été publié sur IT-Connect .",
    "date": "2026-12-29T15:16:20.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "Claude Desktop cachait un module capable de scanner votre PC, Anthropic le retire",
-   "link": "https://www.it-connect.fr/claude-desktop-umber-finch-module-cache/",
-   "description": "Umber Finch, un module chiffré de Claude Desktop, pouvait inspecter votre ordinateur. Anthropic l'a retiré de son application : voici ce que l'on sait. Le post Claude Desktop cachait un module capable de scanner votre PC, Anthropic le retire a été publié sur IT-Connect .",
-   "date": "2026-12-28T22:54:00.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "Vim : un simple fichier texte peut exécuter des commandes à votre insu (CVE-2026-160591)",
-   "link": "https://www.it-connect.fr/vim-faille-cve-2026-160591-fichier-texte/",
-   "description": "Une faille dans Vim (CVE-2026-160591) permet à un simple fichier texte d'exécuter des commandes. Debian, Ubuntu, RHEL : voici comment vous protéger. Le post Vim : un simple fichier texte peut exécuter des commandes à votre insu (CVE-2026-160591) a été publié sur IT-Connect .",
-   "date": "2026-12-28T22:18:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
