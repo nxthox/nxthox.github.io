@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:08:59.795Z",
+ "updated": "2026-12-30T07:39:29.219Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -15,6 +15,48 @@
   }
  ],
  "items": [
+  {
+   "src": "ZATAZ",
+   "title": "Cyberattaque : le site de l’Assemblée nationale défiguré",
+   "link": "https://www.zataz.com/cyberattaque-le-site-de-lassemblee-nationale-defigure/",
+   "description": "Cyberattaque contre l’Assemblée nationale : un défaçage interroge sur un possible lien avec le piratage du cadastre. Cet article Cyberattaque : le site de l’Assemblée nationale défiguré est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-30T07:33:44.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "ARTEX : des agents IA testent en masse les mots de passe volés par des infostealers",
+   "link": "https://www.it-connect.fr/artex-infostealers-mots-de-passe-voles/",
+   "description": "Des agents IA ont reçu 181 899 identifiants à tester, en partie volés par des infostealers. Certains fonctionnaient encore : voici ce qu'il faut savoir. Le post ARTEX : des agents IA testent en masse les mots de passe volés par des infostealers a été publié sur IT-Connect .",
+   "date": "2026-12-30T06:00:00.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "QEMU : cette faille permet de s’échapper d’une VM et menace Proxmox VE, KVM et les VPS (CVE-2026-137688)",
+   "link": "https://www.it-connect.fr/qemu-cve-2026-137688-proxmox-evasion-vm/",
+   "description": "Une faille dans QEMU (CVE-2026-137688) permet de sortir d'une VM pour viser l'hôte. Proxmox VE, serveurs KVM, VPS : voici ce qu'il faut savoir. Le post QEMU : cette faille permet de s’échapper d’une VM et menace Proxmox VE, KVM et les VPS (CVE-2026-137688) a été publié sur IT-Connect .",
+   "date": "2026-12-30T05:00:00.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "Guerre des forums pirates : DarkForums pris pour cible",
+   "link": "https://www.zataz.com/guerre-des-forums-pirates-darkforums-pris-pour-cible/",
+   "description": "Guerre des forums pirates : DarkForums piraté, 165 723 comptes volés, rivalités et menaces numériques. Cet article Guerre des forums pirates : DarkForums pris pour cible est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-30T01:04:29.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "LEAKED.CX ferme après le vol de sa base de données",
+   "link": "https://www.zataz.com/leaked-cx-ferme-apres-le-vol-de-sa-base-de-donnees/",
+   "description": "LEAKED.CX ferme après une cyberattaque. Son administrateur hl3 confirme le vol intégral de la base de données. Cet article LEAKED.CX ferme après le vol de sa base de données est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-30T00:27:21.000Z"
+  },
+  {
+   "src": "ZATAZ",
+   "title": "TikTok Hunter, l’étrange chasse aux dollars",
+   "link": "https://www.zataz.com/tiktok-hunter-letrange-chasse-aux-dollars/",
+   "description": "TikTok Hunter promet des revenus grâce à l’IA et à l’automatisation. ZATAZ décrypte cette offre à 25€. Cet article TikTok Hunter, l’étrange chasse aux dollars est apparu en premier sur ZATAZ.COM .",
+   "date": "2026-12-30T00:19:01.000Z"
+  },
   {
    "src": "ZATAZ",
    "title": "Crypto.com, 2,9 millions d’adresses électroniques à vendre",
@@ -93,27 +135,6 @@
    "date": "2026-12-29T15:16:20.000Z"
   },
   {
-   "src": "ZATAZ",
-   "title": "Cyberattaques bancaires : ZATAZ lance son observatoire",
-   "link": "https://www.zataz.com/cyberattaques-bancaires-zataz-lance-son-observatoire/",
-   "description": "Découvrez l'observatoire ZATAZ des cyberattaques bancaires, des fuites KYC et des risques pour votre identité numérique. Cet article Cyberattaques bancaires : ZATAZ lance son observatoire est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-29T12:02:00.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Grand Orient de France : le pirate présumé face aux juges",
-   "link": "https://www.zataz.com/grand-orient-de-france-le-pirate-presume-face-aux-juges/",
-   "description": "Piratage du Grand Orient de France : la DGSI interpelle un suspect de 22 ans, attendu devant la justice en janvier. Cet article Grand Orient de France : le pirate présumé face aux juges est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-29T10:57:58.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Cadastre piraté : 81 millions de lignes de données en vente",
-   "link": "https://www.zataz.com/cadastre-pirate-81-millions-de-lignes-de-donnees-en-vente/",
-   "description": "Cadastre piraté : un internaute revendique la vente de 81 millions de lignes cadastrales et de 524 902 comptes. Cet article Cadastre piraté : 81 millions de lignes de données en vente est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-29T10:23:17.000Z"
-  },
-  {
    "src": "IT-Connect",
    "title": "Claude Desktop cachait un module capable de scanner votre PC, Anthropic le retire",
    "link": "https://www.it-connect.fr/claude-desktop-umber-finch-module-cache/",
@@ -133,27 +154,6 @@
    "link": "https://www.it-connect.fr/cyberattaque-mistral-ai-vibe/",
    "description": "Un pirate a accédé à des environnements de Mistral Vibe en novembre 2026. Code source, fichiers, clés API : voici ce que l'on sait et comment réagir. Le post Cyberattaque chez Mistral AI : le code et les secrets d’utilisateurs de Vibe potentiellement exposés a été publié sur IT-Connect .",
    "date": "2026-12-28T21:35:52.000Z"
-  },
-  {
-   "src": "ZATAZ",
-   "title": "Avantages Jeunes : 1,8 million de fiches revendiquées",
-   "link": "https://www.zataz.com/avantages-jeunes-18-million-de-fiches-revendiquees/",
-   "description": "Avantages Jeunes : un pirate revendique 1,8 million de fiches contenant notamment des données de mineurs. Cet article Avantages Jeunes : 1,8 million de fiches revendiquées est apparu en premier sur ZATAZ.COM .",
-   "date": "2026-12-28T17:02:42.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "Microsoft Teams : vous pouvez enfin choisir les extensions de fichiers à bloquer",
-   "link": "https://www.it-connect.fr/microsoft-teams-extensions-fichiers-bloquees/",
-   "description": "Microsoft Teams laisse enfin les administrateurs choisir les extensions de fichiers à bloquer dans les messages. Voici ce qu'il faut savoir avant d'y toucher. Le post Microsoft Teams : vous pouvez enfin choisir les extensions de fichiers à bloquer a été publié sur IT-Connect .",
-   "date": "2026-12-28T15:36:00.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "Adminer : cette faille critique permet d’exécuter du code depuis la page de connexion",
-   "link": "https://www.it-connect.fr/faille-critique-adminer-6-3-4/",
-   "description": "Une faille critique d'Adminer permet d'exécuter du code sur un serveur web, sans mot de passe. PHP, Docker, Debian : voici comment vous protéger. Le post Adminer : cette faille critique permet d’exécuter du code depuis la page de connexion a été publié sur IT-Connect .",
-   "date": "2026-12-28T10:00:00.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
