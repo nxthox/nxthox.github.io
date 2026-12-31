@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:50:18.802Z",
+ "updated": "2026-12-31T02:12:55.117Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -15,6 +15,13 @@
   }
  ],
  "items": [
+  {
+   "src": "IT-Connect",
+   "title": "VMware vCenter : une faille corrigée mi-décembre est désormais exploitée (CVE-2026-149566)",
+   "link": "https://www.it-connect.fr/vmware-vcenter-cve-2026-149566-faille-exploitee/",
+   "description": "Corrigée à la mi-décembre 2026 par Broadcom, la CVE-2026-149566 de VMware vCenter est désormais exploitée, d'après la CISA. Êtes-vous déjà protégé ? Le post VMware vCenter : une faille corrigée mi-décembre est désormais exploitée (CVE-2026-149566) a été publié sur IT-Connect .",
+   "date": "2026-12-30T22:39:00.000Z"
+  },
   {
    "src": "IT-Connect",
    "title": "Des milliers d’iPhone infectés : le malware P7 cache ses serveurs dans les logos de Nike et Facebook",
@@ -147,13 +154,6 @@
    "link": "https://www.zataz.com/akatsuki-cyber-team-dans-les-coulisses-dun-pirate/",
    "description": "Akatsuki Cyber Team : enquête sur Ryuga et les menaces contre la France aprés le vol de données à la GOdF. Cet article Akatsuki Cyber Team : dans les coulisses d&rsquo;un pirate est apparu en premier sur ZATAZ.COM .",
    "date": "2026-12-29T17:15:18.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "Citrix Endpoint Management piraté : les clients Cloud doivent renouveler tous leurs secrets",
-   "link": "https://www.it-connect.fr/citrix-endpoint-management-cyberattaque-cve-2026-90436/",
-   "description": "Un pirate a volé des données de clients dans Citrix Endpoint Management le 24 décembre 2026. Identifiants, certificats : voici les secrets à renouveler. Le post Citrix Endpoint Management piraté : les clients Cloud doivent renouveler tous leurs secrets a été publié sur IT-Connect .",
-   "date": "2026-12-29T15:16:20.000Z"
   },
   {
    "src": "CERT-FR (ANSSI)",
