@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:26:44.549Z",
+ "updated": "2027-01-01T00:01:41.864Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -15,6 +15,13 @@
   }
  ],
  "items": [
+  {
+   "src": "IT-Connect",
+   "title": "GitHub Actions au ralenti ? GitHub corrigeait en urgence une faille de sécurité !",
+   "link": "https://www.it-connect.fr/github-actions-faille-corrigee-perturbations/",
+   "description": "GitHub Actions a tourné au ralenti le 30 décembre 2026 : une faille de sécurité était corrigée en urgence. Faut-il renouveler vos secrets ? Voici l'essentiel. Le post GitHub Actions au ralenti ? GitHub corrigeait en urgence une faille de sécurité ! a été publié sur IT-Connect .",
+   "date": "2026-12-31T19:35:54.000Z"
+  },
   {
    "src": "IT-Connect",
    "title": "Parcoursup : le site d’information piraté, 2 millions d’enregistrements publiés par 0xRuby",
@@ -77,13 +84,6 @@
    "link": "https://www.it-connect.fr/fondation-apache-piratage-demo-syncope-cve-2026-149407/",
    "description": "Un pirate est entré dans l'infrastructure de la fondation Apache via une démo publique de Syncope avec un accès administrateur. Voici l'essentiel à savoir. Le post La fondation Apache piratée à cause d’une démo en ligne avec un accès administrateur a été publié sur IT-Connect .",
    "date": "2026-12-30T20:57:00.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "Assemblée nationale : le site piraté, 35 millions d’enregistrements seraient en vente",
-   "link": "https://www.it-connect.fr/assemblee-nationale-piratage-0xruby/",
-   "description": "Le site de l'Assemblée nationale a été piraté et 0xRuby affirme avoir volé 35 millions d'enregistrements. Voici ce que l'on sait sur cette cyberattaque. Le post Assemblée nationale : le site piraté, 35 millions d’enregistrements seraient en vente a été publié sur IT-Connect .",
-   "date": "2026-12-30T14:12:24.000Z"
   },
   {
    "src": "ZATAZ",
