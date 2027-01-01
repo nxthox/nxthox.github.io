@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:24:53.125Z",
+ "updated": "2027-01-01T22:33:33.023Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -15,6 +15,13 @@
   }
  ],
  "items": [
+  {
+   "src": "IT-Connect",
+   "title": "Caisse d’Épargne, Banque Populaire : des IBAN de pros potentiellement exposés suite à une cyberattaque",
+   "link": "https://www.it-connect.fr/caisse-epargne-banque-populaire-ipaidthat-iban/",
+   "description": "La Caisse d'Épargne et Banque Populaire alertent leurs clients pros : des IBAN ont pu être exposés chez iPaidThat. Risques, réflexes : voici l'essentiel. Le post Caisse d’Épargne, Banque Populaire : des IBAN de pros potentiellement exposés suite à une cyberattaque a été publié sur IT-Connect .",
+   "date": "2027-01-01T22:13:44.000Z"
+  },
   {
    "src": "IT-Connect",
    "title": "d0wnp0ur : ce kit de piratage cible les iPhone sous iOS 27 pour voler les cookies",
@@ -77,13 +84,6 @@
    "link": "https://www.it-connect.fr/nsa-algorithmes-fragilises-p-256-ed25519/",
    "description": "La NSA publie la liste des algorithmes fragilisés par l'IA, dont P-256 et Ed25519. Le NIST fixe leur fin à 2027 : voici ce qu'il faut savoir. Le post Chiffrement : la NSA nomme les algorithmes fragilisés par l’IA, dont P-256 et Ed25519 a été publié sur IT-Connect .",
    "date": "2026-12-31T02:24:41.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "VMware vCenter : une faille corrigée mi-décembre est désormais exploitée (CVE-2026-149566)",
-   "link": "https://www.it-connect.fr/vmware-vcenter-cve-2026-149566-faille-exploitee/",
-   "description": "Corrigée à la mi-décembre 2026 par Broadcom, la CVE-2026-149566 de VMware vCenter est désormais exploitée, d'après la CISA. Êtes-vous déjà protégé ? Le post VMware vCenter : une faille corrigée mi-décembre est désormais exploitée (CVE-2026-149566) a été publié sur IT-Connect .",
-   "date": "2026-12-30T22:39:00.000Z"
   },
   {
    "src": "ZATAZ",
