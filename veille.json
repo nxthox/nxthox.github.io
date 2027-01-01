@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:53:31.741Z",
+ "updated": "2027-01-01T16:24:53.125Z",
  "sources": [
   {
    "nom": "CERT-FR (ANSSI)",
@@ -15,6 +15,20 @@
   }
  ],
  "items": [
+  {
+   "src": "IT-Connect",
+   "title": "d0wnp0ur : ce kit de piratage cible les iPhone sous iOS 27 pour voler les cookies",
+   "link": "https://www.it-connect.fr/d0wnp0ur-kit-exploitation-ios-27-iphone/",
+   "description": "Le kit d0wnp0ur vise les iPhone sous iOS 27.0 à 27.2.1 pour voler les cookies de Safari. Versions à installer, sessions à fermer : voici l'essentiel à savoir. Le post d0wnp0ur : ce kit de piratage cible les iPhone sous iOS 27 pour voler les cookies a été publié sur IT-Connect .",
+   "date": "2027-01-01T15:32:00.000Z"
+  },
+  {
+   "src": "IT-Connect",
+   "title": "Nuclei piégé par les agents IA de son propre éditeur : un voleur d’identifiants dans les templates officiels",
+   "link": "https://www.it-connect.fr/nuclei-templates-agents-ia-projectdiscovery/",
+   "description": "Les agents IA de ProjectDiscovery ont glissé un voleur d'identifiants dans les templates Nuclei. Voici comment savoir si vos secrets sont exposés. Le post Nuclei piégé par les agents IA de son propre éditeur : un voleur d’identifiants dans les templates officiels a été publié sur IT-Connect .",
+   "date": "2027-01-01T14:46:15.000Z"
+  },
   {
    "src": "IT-Connect",
    "title": "GitHub Actions au ralenti ? GitHub corrigeait en urgence une faille de sécurité !",
@@ -70,20 +84,6 @@
    "link": "https://www.it-connect.fr/vmware-vcenter-cve-2026-149566-faille-exploitee/",
    "description": "Corrigée à la mi-décembre 2026 par Broadcom, la CVE-2026-149566 de VMware vCenter est désormais exploitée, d'après la CISA. Êtes-vous déjà protégé ? Le post VMware vCenter : une faille corrigée mi-décembre est désormais exploitée (CVE-2026-149566) a été publié sur IT-Connect .",
    "date": "2026-12-30T22:39:00.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "Des milliers d’iPhone infectés : le malware P7 cache ses serveurs dans les logos de Nike et Facebook",
-   "link": "https://www.it-connect.fr/malware-p7-iphone-logos-nike-facebook/",
-   "description": "Des milliers d'iPhone sont infectés, y compris en France. Le malware P7 cache ses serveurs dans les logos de Nike et Facebook : voici comment vous protéger. Le post Des milliers d’iPhone infectés : le malware P7 cache ses serveurs dans les logos de Nike et Facebook a été publié sur IT-Connect .",
-   "date": "2026-12-30T21:39:00.000Z"
-  },
-  {
-   "src": "IT-Connect",
-   "title": "La fondation Apache piratée à cause d’une démo en ligne avec un accès administrateur",
-   "link": "https://www.it-connect.fr/fondation-apache-piratage-demo-syncope-cve-2026-149407/",
-   "description": "Un pirate est entré dans l'infrastructure de la fondation Apache via une démo publique de Syncope avec un accès administrateur. Voici l'essentiel à savoir. Le post La fondation Apache piratée à cause d’une démo en ligne avec un accès administrateur a été publié sur IT-Connect .",
-   "date": "2026-12-30T20:57:00.000Z"
   },
   {
    "src": "ZATAZ",
